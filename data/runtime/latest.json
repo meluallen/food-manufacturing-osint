@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-11-28T18:24:08.518Z",
-      "hash": "668051dcfd07a8eacbd1fae257e9f9e84309c83345a2f60957b2d7af8acafe12",
-      "etag": "W/\"8ef687cb7ceff9d1438dbf35dd8a9a10\"",
+      "fetchedAt": "2026-11-28T20:21:59.342Z",
+      "hash": "ee6bad7c3e8ed13accaa5df822be6176c74e7b2f2e11e248cc1c7e5090f26208",
+      "etag": "W/\"4da3c336e5856b72e0c2da7213406f7e\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-11-28T18:24:08.518Z",
-      "hash": "5ed42c1d6ff4f95034226f6b5c8e9eb310085a5188b2616ac0f35c0fcb0892dc",
-      "etag": "W/\"1224f2be930532c2027774ccb7af54a1\"",
+      "fetchedAt": "2026-11-28T20:21:59.342Z",
+      "hash": "d4db107af84181db1866057112f02a5b07c331830586c6677764a1a7037b6c2a",
+      "etag": "W/\"9998d816ec5ada19e6b0f2bb1c27f183\"",
       "count": 0,
       "changed": true
     },
@@ -556,7 +556,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-11-28T16:22:24.644Z",
+      "fetchedAt": "2026-11-28T20:21:59.342Z",
       "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
       "count": 0,
@@ -648,38 +648,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-28T19:22:23.312Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-28T19:22:23.312Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 28 at 10:41AM CST until November 30 at 12:00AM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...West winds 15 to 20 mph with gusts up to 40 mph expected. * WHERE...Southern Illinois, southwest Indiana, western Kentucky, and southeast Missouri. * WHEN...From 9 AM CST /10 AM EST/ Sunday to midnight CST /1 AM EST/ Sunday Night. * IMPACTS...Gusty winds will blow around unsecured objects, such as outdoor Chris",
       "observedAt": "2026-11-28T10:41:00-06:00",
-      "retrievedAt": "2026-11-28T18:24:08.518Z",
+      "retrievedAt": "2026-11-28T20:21:59.342Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -809,6 +783,32 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-28T19:22:23.312Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-28T19:22:23.312Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "usgs:page-change",
@@ -35885,9 +35885,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-11-28T19:22:23.312Z",
+  "collectedAt": "2026-11-28T20:21:59.342Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -93317,7 +93317,7 @@
     },
     {
       "date": "2026-11-28",
-      "asOf": "2026-11-28T19:22:53.941Z",
+      "asOf": "2026-11-28T20:21:59.773Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
