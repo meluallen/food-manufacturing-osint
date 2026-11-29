@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-11-29T16:22:14.908Z",
-      "hash": "6c37c6c3980da26691bded277009ebc55e16995d06be975782e49b16ae801ba9",
-      "etag": "W/\"478910f6dfca91fc6ebb60710e4fc267\"",
+      "fetchedAt": "2026-11-29T18:24:28.943Z",
+      "hash": "5036840d7a08dde08b7ead042873a3df4004c95d9f288291b3e45fc94def4645",
+      "etag": "W/\"da88082716b90d6d57e882ca3cf04c5e\"",
       "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-11-29T16:22:14.908Z",
-      "hash": "7fbc486854614df067d07efe0c379cd17f9e55dab4d647ae80accd7a4913592c",
-      "etag": "W/\"f358c57724cf8edb1733fee2294e2b0a\"",
+      "fetchedAt": "2026-11-29T18:24:28.943Z",
+      "hash": "502b2c90be34ad044f4f8946ed05de87ec058ff80411dd7c5e8c0f437260b4a4",
+      "etag": "W/\"5df3b9d719c62752b9b4c2f390e61a8c\"",
       "count": 0,
       "changed": true
     },
@@ -642,25 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T17:21:58.598Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.49c4c675fcb14ee55feb8a63b4a69c76b48a75d0.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 29 at 12:57AM CST until November 30 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...North winds 15 to 25 mph with gusts up to 50 mph expected. * WHERE...Portions of east central and southeast Illinois. * WHEN...From 3 PM this afternoon to midnight CST tonight. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
       "observedAt": "2026-11-29T00:57:00-06:00",
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "retrievedAt": "2026-11-29T18:24:28.943Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -697,7 +684,7 @@
       "title": "Wind Advisory issued November 29 at 12:36AM CST until November 29 at 8:00PM CST by NWS St Louis MO",
       "summary": "Bond; Fayette; Clinton; Marion; Washington; Randolph; Madison; St. Clair; Monroe; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Northwest winds 15 to 25 mph with gusts up to 45 mph expected. * WHERE...Portions of south central and southwest Illinois and east central and southeast Missouri. * WHEN...From noon today to 8 PM CST this evening. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
       "observedAt": "2026-11-29T00:36:00-06:00",
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "retrievedAt": "2026-11-29T18:24:28.943Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -755,51 +742,12 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.269ecd5f88846e8f89678c25c09498ed625ad2fb.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 29 at 10:19AM CST until November 30 at 12:00AM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...West winds 15 to 25 mph with gusts up to 45 mph expected. The strongest gusts are forecast to occur late afternoon into the evening following a cold frontal passage. * WHERE...Portions of southern Illinois, southwest Indiana, western Kentucky, and southeast Missouri. * WHEN...Until midnight CST /1 AM EST/ tonig",
       "observedAt": "2026-11-29T10:19:00-06:00",
-      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "retrievedAt": "2026-11-29T18:24:28.943Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -929,6 +877,58 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T17:21:58.598Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T16:22:14.908Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.84f61fa48543ac3ab026928f0c520002b6841fd9.001.1",
@@ -35655,9 +35655,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 1,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-11-29T17:21:58.598Z",
+  "collectedAt": "2026-11-29T18:24:28.943Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -93878,7 +93878,7 @@
     },
     {
       "date": "2026-11-29",
-      "asOf": "2026-11-29T17:21:59.011Z",
+      "asOf": "2026-11-29T18:24:29.272Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
