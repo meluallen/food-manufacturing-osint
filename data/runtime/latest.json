@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-11-29T08:24:58.761Z",
-      "hash": "5d19cb5cd107a759f3cab84feece61264e18eb1d18bb43bea2f86ea64ba60412",
-      "etag": "W/\"eb2063bb0e4d36f83ac078807f6f4b41\"",
+      "fetchedAt": "2026-11-29T10:22:20.605Z",
+      "hash": "6593740b7dad864fb09d61cf7a9a4b5a284221997c97ca877a5fa6f7056e94f9",
+      "etag": "W/\"e0397856f797c059808e0ee95826e53a\"",
       "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-11-29T08:24:58.761Z",
-      "hash": "0cf8a807a4762b798fc9dc44c4e537c679741092c847d08f81bd5c05d4e0ef87",
-      "etag": "W/\"e73f5a09950c7b57043c805b033f6bef\"",
+      "fetchedAt": "2026-11-29T10:22:20.605Z",
+      "hash": "12d19522de57edf50abcba03325f8ac9750b45d8b37102cf886df18451a5f403",
+      "etag": "W/\"dc9c912af382a52e5b9de94a4b93173b\"",
       "count": 0,
       "changed": true
     },
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-11-29T06:31:36.445Z",
-      "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
+      "fetchedAt": "2026-11-29T10:22:20.605Z",
+      "hash": "6ae43129b500625667b7c08ad08aa0b52a65e1440d0b375d5383ff97fa6e24f3",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -644,51 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T09:22:33.780Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T09:22:33.780Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T09:22:33.780Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.49c4c675fcb14ee55feb8a63b4a69c76b48a75d0.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 29 at 12:57AM CST until November 30 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...North winds 15 to 25 mph with gusts up to 50 mph expected. * WHERE...Portions of east central and southeast Illinois. * WHEN...From 3 PM this afternoon to midnight CST tonight. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
       "observedAt": "2026-11-29T00:57:00-06:00",
-      "retrievedAt": "2026-11-29T08:24:58.761Z",
+      "retrievedAt": "2026-11-29T10:22:20.605Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -725,7 +686,7 @@
       "title": "Wind Advisory issued November 29 at 12:36AM CST until November 29 at 8:00PM CST by NWS St Louis MO",
       "summary": "Bond; Fayette; Clinton; Marion; Washington; Randolph; Madison; St. Clair; Monroe; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Northwest winds 15 to 25 mph with gusts up to 45 mph expected. * WHERE...Portions of south central and southwest Illinois and east central and southeast Missouri. * WHEN...From noon today to 8 PM CST this evening. * IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
       "observedAt": "2026-11-29T00:36:00-06:00",
-      "retrievedAt": "2026-11-29T08:24:58.761Z",
+      "retrievedAt": "2026-11-29T10:22:20.605Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -788,7 +749,7 @@
       "title": "Wind Advisory issued November 29 at 12:34AM CST until November 30 at 12:00AM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...West winds 15 to 25 mph with gusts up to 45 mph expected. The strongest gusts are forecast to occur late afternoon into the evening following a cold frontal passage. * WHERE...Portions of southern Illinois, southwest Indiana, western Kentucky, and southeast Missouri. * WHEN...From 9 AM CST /10 AM EST/ this morn",
       "observedAt": "2026-11-29T00:34:00-06:00",
-      "retrievedAt": "2026-11-29T08:24:58.761Z",
+      "retrievedAt": "2026-11-29T10:22:20.605Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -918,6 +879,58 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T10:22:20.605Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T09:22:33.780Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T09:22:33.780Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-29T09:22:33.780Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1",
@@ -2459,19 +2472,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-27T20:22:38.614Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.1e57568c1ca6b809e3e775fe70029031bc73d52d.001.1",
@@ -35579,9 +35579,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-11-29T09:22:33.780Z",
+  "collectedAt": "2026-11-29T10:22:20.605Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -93802,7 +93802,7 @@
     },
     {
       "date": "2026-11-29",
-      "asOf": "2026-11-29T09:22:40.998Z",
+      "asOf": "2026-11-29T10:22:20.882Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
