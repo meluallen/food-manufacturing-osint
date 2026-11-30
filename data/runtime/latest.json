@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-11-30T03:29:07.358Z",
-      "hash": "4742f1f0c3a8d0d87e742ed085982e4fff49fb19a2a077d11da013a49813478b",
-      "etag": "W/\"3deab218279a7c4276ac4d1acd581ce6\"",
-      "count": 2,
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
+      "hash": "1c51bf3eff22409c475eac7f97e8b0810c30c9327660356d810bef2191b930ec",
+      "etag": "W/\"c61bc37219e9db6a42f457848eddf496\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-11-30T03:29:07.358Z",
-      "hash": "475b8320bb5a18a2f756f8fa43a44782e2785f0f2ad88469784e8a03b6672423",
-      "etag": "W/\"e907acbe957f3ade11b6666081c7d053\"",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
+      "hash": "d1e963b46f30479aa6b70b6b5331eb4354373ebd0615accf8bd7876e4e8914c5",
+      "etag": "W/\"90a49804916bec07fa5b415bccb475f7\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "hash": "ef1d67feb24e02c013eb14782c609851ce437ff8d1d93318b06dc2dcb235b4e1",
       "etag": "W/\"1f0a3-KuhwhlvFYuKasihfpa5WOwzr2Wk\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "hash": "05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d",
       "etag": "\"1d0d56-66145df9db3e0\"",
       "count": 0,
@@ -75,16 +75,16 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
-      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
+      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
       "etag": "W/\"16539-1791225934719-gzip\"",
       "count": 0,
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
-      "hash": "2ea2f1b294801c2151a254879fc76d34be11bef23159350fd0793a34ff46536d",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
+      "hash": "c5abd01e1e0a8f90b15168d486e4208b003cbef0f00d65260623b5860631a485",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
-      "hash": "a8c74ec533513f7d0265ab1be0e8e1557dc617296bdd3b48a57da782a8c7b560",
-      "etag": "\"1795981600\"",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
+      "hash": "71672c2b50755ae7ec84ff859fcd2f1c19fce30d2059f1311320227ccc3602b5",
+      "etag": "\"1796016174\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "hash": "7aba869f2892ea05fc8c600e9218d3ac2a4a741ba25e794310bd1bfc67239223",
       "etag": null,
       "count": 0,
@@ -269,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-11-29T23:22:15.025Z",
+      "fetchedAt": "2026-11-30T05:25:43.205Z",
       "hash": "9d771c6dbce4765ef94bf6145b37f2949317224f23a7ede44d30949fd952214e",
       "etag": null,
       "count": 0,
@@ -642,25 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-30T04:27:33.065Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.269ecd5f88846e8f89678c25c09498ed625ad2fb.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 29 at 10:19AM CST until November 30 at 12:00AM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...West winds 15 to 25 mph with gusts up to 45 mph expected. The strongest gusts are forecast to occur late afternoon into the evening following a cold frontal passage. * WHERE...Portions of southern Illinois, southwest Indiana, western Kentucky, and southeast Missouri. * WHEN...Until midnight CST /1 AM EST/ tonig",
       "observedAt": "2026-11-29T10:19:00-06:00",
-      "retrievedAt": "2026-11-30T03:29:07.358Z",
+      "retrievedAt": "2026-11-30T05:25:43.205Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -790,6 +777,58 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-30T05:25:43.205Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-30T05:25:43.205Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-30T05:25:43.205Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-11-30T04:27:33.065Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.8ce59c21669b4b07ef646e959822d158a323742b.001.1",
@@ -1100,32 +1139,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T23:22:15.025Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T23:22:15.025Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.49c4c675fcb14ee55feb8a63b4a69c76b48a75d0.001.1",
       "sourceId": "nws-il",
       "title": "Wind Advisory issued November 29 at 12:57AM CST until November 30 at 12:00AM CST by NWS Lincoln IL",
@@ -1374,19 +1387,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-29T09:22:33.780Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1",
@@ -35658,9 +35658,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 1,
+  "attempted": 12,
   "remaining": 0,
-  "collectedAt": "2026-11-30T04:27:33.065Z",
+  "collectedAt": "2026-11-30T05:25:43.205Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -94672,7 +94672,7 @@
     },
     {
       "date": "2026-11-30",
-      "asOf": "2026-11-30T04:27:33.368Z",
+      "asOf": "2026-11-30T05:25:52.702Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
