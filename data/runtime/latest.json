@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-01T06:44:53.812Z",
-      "hash": "9c5f5e6fd574d96dc4a5cb4b4b8f4a6c2adec6807fb8a3dd63900d0cbc6cb2a4",
-      "etag": "W/\"2bb76fea32b2f9620c8e14009572ffd4\"",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
+      "hash": "a2c3ddbe168d08b2a41e66510c8b036f292587df0cac47326d1f955279f8eac2",
+      "etag": "W/\"3f82136ae2cc1de21aabf88a4ab58d7c\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-01T06:44:53.812Z",
-      "hash": "344abcabb5ec7d07ab53a8ba03f429c08d2c608af9a9e15fd687aaa352234155",
-      "etag": "W/\"1b11248345bc9302372d223447e7ea8a\"",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
+      "hash": "340409db9018c63eecec84a3d144e25a3e9edcccbfa97c4e1af7ea9bdf43a98f",
+      "etag": "W/\"55765e0dd019ea02ba69f1a865a32408\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "9769621062b339528f98441be81f846034d0c4f66713680d62956eb709a0fa67",
       "etag": "W/\"1f299-xCJaF7rT9KMjscusaBB57qnBMk8\"",
       "count": 60,
@@ -48,11 +48,11 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
       "etag": "\"1d1c39-66183a3f000a8\"",
-      "count": 44,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "drought",
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
       "count": 0,
@@ -84,9 +84,9 @@
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
-      "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
-      "etag": "W/\"16538-1791226471116-gzip\"",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
+      "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
+      "etag": "W/\"16539-1791225934719-gzip\"",
       "count": 1,
       "changed": true
     },
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
-      "hash": "de91b867a32d384c1b930e595b4e5d7ffb9d923c042845310af687dce210ccea",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
+      "hash": "87c29a5e624af60a01e330aeaedbc215dee1c75c0857dacbf4293b6ad38808ed",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
-      "hash": "df876d79d8bf3c842f8c45408a235436361991f16cd86b677aea23f8c40c97e9",
-      "etag": "\"1796078855\"",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
+      "hash": "63b9939a3995033b45f0468e4e9f8ad4575b0dde254107561afa58dc224f5b6f",
+      "etag": "\"1796078654\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "7aba869f2892ea05fc8c600e9218d3ac2a4a741ba25e794310bd1bfc67239223",
       "etag": null,
       "count": 0,
@@ -269,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,11 +534,11 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-01T01:36:14.562Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "86e933f9ea7323d30c2e371d4daf35609275d0741ce95603276c595dc1d9e34e",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "cisa-ransom",
@@ -552,7 +552,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-01T05:30:53.635Z",
+      "fetchedAt": "2026-12-01T08:34:29.276Z",
       "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
       "count": 0,
@@ -641,6 +641,45 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-01T08:34:29.276Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-01T08:34:29.276Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-01T08:34:29.276Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -1478,32 +1517,6 @@
       "scope": "Excessive heat, freeze, seasonal planting/harvest conditions"
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T01:36:14.562Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T01:36:14.562Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
       "id": "cisa-ics:page-change",
       "sourceId": "cisa-ics",
       "title": "ICS Advisories | CISA",
@@ -1515,19 +1528,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
       "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T01:36:14.562Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "cisa-kev:CVE-2026-119977",
@@ -35420,9 +35420,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-01T07:35:08.874Z",
+  "collectedAt": "2026-12-01T08:34:29.276Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -95225,7 +95225,7 @@
     },
     {
       "date": "2026-12-01",
-      "asOf": "2026-12-01T07:35:08.875Z",
+      "asOf": "2026-12-01T08:34:40.697Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
