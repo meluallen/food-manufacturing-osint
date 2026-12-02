@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-02T14:30:41.438Z",
-      "hash": "c39b0020fe6b26c5320e6c482f4c8729034726b2d0cc97dc8f3015b0c21d90c2",
-      "etag": "W/\"f3a963a7f2dd1743fc7a28da7e7dbdf3\"",
+      "fetchedAt": "2026-12-02T16:31:33.620Z",
+      "hash": "36eddc9198fa4df49a70812f268db56a3eb8b68b1c5b2ba510a5ea1469e14f9d",
+      "etag": "W/\"5fb54778aeccf64eade61ca183ba4541\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-02T14:30:41.438Z",
-      "hash": "2bf1a251942a438c9d3c47be122586c3d5fea3733de49b494183eeb2083e141f",
-      "etag": "W/\"fe65f539b84802cbea6d091d720d6125\"",
-      "count": 7,
+      "fetchedAt": "2026-12-02T16:31:33.620Z",
+      "hash": "c0fe35695ffdc87b2f243f31a3f2d124d3d6ff43013c663f349cf63c65b092c6",
+      "etag": "W/\"d9400de1106c647f02b8d38027f32d85\"",
+      "count": 3,
       "changed": true
     },
     {
@@ -642,6 +642,125 @@
   ],
   "candidates": [
     {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58b2f20acd59738833d189bc1c0b0641ce1ca874.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 2 at 7:57AM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Menominee; Northern Oconto County; Shawano; Waupaca; Outagamie; Brown; Kewaunee; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: Patchy dense, shallow fog is leading to visibilities as low as one quarter mile this morning. Additionally, sub-freezing temperatures may also result in the deposition of frost on untreated pavement, resulting in scattered icy patches on bridges and overpasses. Motorists should remain alert for sudden changes in visibility or icy patches. Any fog or slippery areas will diminish by 11 AM.",
+      "observedAt": "2026-12-02T07:57:00-06:00",
+      "retrievedAt": "2026-12-02T16:31:33.620Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-02T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085",
+          "055041",
+          "055037",
+          "055075",
+          "055078",
+          "055083",
+          "055115",
+          "055135",
+          "055087",
+          "055009",
+          "055061",
+          "055139",
+          "055015",
+          "055071"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010",
+          "WIZ011",
+          "WIZ012",
+          "WIZ013",
+          "WIZ020",
+          "WIZ021",
+          "WIZ031",
+          "WIZ037",
+          "WIZ038",
+          "WIZ039",
+          "WIZ040",
+          "WIZ048",
+          "WIZ049",
+          "WIZ050",
+          "WIZ073",
+          "WIZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.b2920245d1bf05c8c279c75b890c64281d59ea04.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 2 at 8:50AM CST until December 2 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Lincoln; Langlade; Marathon; Wood; Portage; Waushara: * WHAT...Visibility as low as a quarter of a mile in dense fog. Scattered icy spots may also be present on bridges and overpasses. * WHERE...Marathon, Portage, Waushara, Wood, Langlade, and Lincoln Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-02T08:50:00-06:00",
+      "retrievedAt": "2026-12-02T16:31:33.620Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-02T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055069",
+          "055067",
+          "055073",
+          "055141",
+          "055097",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ018",
+          "WIZ019",
+          "WIZ030",
+          "WIZ035",
+          "WIZ036",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.1844c225804ee2cc6b3cb25f6cb3e0d88ada089c.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 2 at 8:47AM CST until December 2 at 12:00PM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Sauk; Columbia; Iowa; Dane: * WHAT...Visibility down to one quarter mile in dense fog. * WHERE...Columbia, Dane, Green Lake, Iowa, Marquette, and Sauk Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-02T08:47:00-06:00",
+      "retrievedAt": "2026-12-02T16:31:33.620Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-02T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055111",
+          "055021",
+          "055049",
+          "055025"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ056",
+          "WIZ057",
+          "WIZ062",
+          "WIZ063"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.5d7d6bb498b88268e0ebee811e7a485d64daa070.001.1",
       "sourceId": "nws-wi",
       "title": "Dense Fog Advisory issued December 2 at 5:50AM CST until December 2 at 9:00AM CST by NWS La Crosse WI",
@@ -831,59 +950,6 @@
           "WIZ067",
           "WIZ068",
           "WIZ069"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58b2f20acd59738833d189bc1c0b0641ce1ca874.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued December 2 at 7:57AM CST by NWS Green Bay WI",
-      "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Menominee; Northern Oconto County; Shawano; Waupaca; Outagamie; Brown; Kewaunee; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: Patchy dense, shallow fog is leading to visibilities as low as one quarter mile this morning. Additionally, sub-freezing temperatures may also result in the deposition of frost on untreated pavement, resulting in scattered icy patches on bridges and overpasses. Motorists should remain alert for sudden changes in visibility or icy patches. Any fog or slippery areas will diminish by 11 AM.",
-      "observedAt": "2026-12-02T07:57:00-06:00",
-      "retrievedAt": "2026-12-02T14:30:41.438Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-02T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085",
-          "055041",
-          "055037",
-          "055075",
-          "055078",
-          "055083",
-          "055115",
-          "055135",
-          "055087",
-          "055009",
-          "055061",
-          "055139",
-          "055015",
-          "055071"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013",
-          "WIZ020",
-          "WIZ021",
-          "WIZ031",
-          "WIZ037",
-          "WIZ038",
-          "WIZ039",
-          "WIZ040",
-          "WIZ048",
-          "WIZ049",
-          "WIZ050",
-          "WIZ073",
-          "WIZ074"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35440,59 +35506,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d468ed114ba69923102255be651f9b2aeb540d3d.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 20 at 9:37AM CDT until September 22 at 3:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Racine, WI: ...The National Weather Service in Milwaukee/Sullivan has issued a Flood Warning for the following rivers in Wisconsin... Root River Canal At Raymond affecting Racine County. * WHAT...Minor flooding is forecast. * WHERE...Root River Canal at Raymond. * WHEN...Until late Monday night. * IMPACTS...At 9.0 feet, Water floods Koerber Park on 6 Mile Road. Flooding of rural land and agricultural land. * ADDITIONAL DETAILS... - At 9:00 AM CDT Sunday the stage was 8.8 feet. - Bankfull stage is 7.0 feet. - Forecast...The river is expected to rise above flood stage late this morning to a crest of 9.6 feet this evening. It will then fall below flood stage early tomorrow afternoon. - Flood stage is 9.0 feet. - Flood History...This crest compares to a previous crest of 9.6 feet on 02/25/1985. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T09:37:00-05:00",
-      "retrievedAt": "2026-09-20T19:30:48.333Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-20T21:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055101"
-        ],
-        "UGC": [
-          "WIC101"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.59d4a4222baa9398474395e5bb3f808c23c7e938.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 20 at 9:35AM CDT until September 23 at 3:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The National Weather Service in Milwaukee/Sullivan has issued a Flood Warning for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...From this evening to Wednesday afternoon. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 9:00 AM CDT Sunday the stage was 9.8 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above flood stage this evening to a crest of 11.9 feet early tomorrow afternoon. It will then fall below flood stage late Wednesda",
-      "observedAt": "2026-09-20T09:35:00-05:00",
-      "retrievedAt": "2026-09-20T19:30:48.333Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-20T21:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-02T15:27:59.707Z",
+  "collectedAt": "2026-12-02T16:31:33.620Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96086,7 +96104,7 @@
     },
     {
       "date": "2026-12-02",
-      "asOf": "2026-12-02T15:27:59.708Z",
+      "asOf": "2026-12-02T16:31:34.211Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
