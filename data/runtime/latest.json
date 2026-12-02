@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-02T08:34:22.496Z",
-      "hash": "07f2a377fe08ae6bfeb94de6987fba1f82bbb915f19d170553cc2a16d8d2c737",
-      "etag": "W/\"f31e535069472d9c298b068b37eca613\"",
-      "count": 0,
+      "fetchedAt": "2026-12-02T10:28:54.609Z",
+      "hash": "84a012ef6a94c34d92391b19eb141a690145c9d535930c22d18e3688b5e88867",
+      "etag": "W/\"14f6e045e5632b29e3b67c4a48882cd8\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-02T08:34:22.496Z",
-      "hash": "3e101c4c1baae737e22b144c305fd717d15eb0d194c0b1c26e6ad62990c63b86",
-      "etag": "W/\"711fd03b8bd512f50130c4621a1eebbd\"",
-      "count": 0,
+      "fetchedAt": "2026-12-02T10:28:54.609Z",
+      "hash": "fb891999f63eb7abc9f44612adfe0e78434c0174261cd66d33c52a4fdb3761bc",
+      "etag": "W/\"3917407d7c5d71174a9e1efc32bb5d95\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -645,6 +645,103 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.0b576ec6c520a15a89788140c0341af15cdc1ebb.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 2 at 3:50AM CST by NWS Quad Cities IA IL",
+      "summary": "Jackson; Clinton; Jo Daviess; Stephenson; Carroll; Whiteside: This early morning, dense fog as developed in low lying areas, and near rivers. Motorists should drive with extra caution and allow additional travel time. Use low beams, reduce speed, and allow for plenty of room between you and other cars.",
+      "observedAt": "2026-12-02T03:50:00-06:00",
+      "retrievedAt": "2026-12-02T10:28:54.609Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-02T07:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019097",
+          "019045",
+          "017085",
+          "017177",
+          "017015",
+          "017195"
+        ],
+        "UGC": [
+          "IAZ054",
+          "IAZ066",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007",
+          "ILZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.604511e783611e1ef6dd0a15b8d250930392f7ca.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 2 at 4:21AM CST until December 2 at 9:00AM CST by NWS La Crosse WI",
+      "summary": "Monroe; Juneau; Vernon; Richland: * WHAT...Visibility as low as a quarter of a mile in areas of dense freezing fog. * WHERE...Juneau, Richland, Vernon, and Monroe Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Slick spots could form on lesser traveled roads. * ADDITIONAL DETAILS...Visibilities may improve earlier than forecast depending on the impacts from high clouds.",
+      "observedAt": "2026-12-02T04:21:00-06:00",
+      "retrievedAt": "2026-12-02T10:28:54.609Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-02T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055081",
+          "055057",
+          "055123",
+          "055103"
+        ],
+        "UGC": [
+          "WIZ042",
+          "WIZ043",
+          "WIZ053",
+          "WIZ055"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.bf7f5994b8ea549f9423d938bdae25ec561954a3.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 2 at 4:18AM CST until December 2 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Sauk; Columbia; Iowa; Dane; Lafayette; Green; Rock: * WHAT...Visibility down to one quarter mile in dense fog. Freezing fog is also possible in isolated spots and may cause slick spots. * WHERE...Columbia, Dane, Green, Iowa, Lafayette, Rock, and Sauk Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Isolated slick spots from freezing fog. * ADDITIONAL DETAILS...There is the potential for freezing fog this morning given air temperatures in the upper 20s in some locations. Ground temperatures are sitting right around freezing over much of southern WI, so some slick spots can't be ruled out.",
+      "observedAt": "2026-12-02T04:18:00-06:00",
+      "retrievedAt": "2026-12-02T10:28:54.609Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-02T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055111",
+          "055021",
+          "055049",
+          "055025",
+          "055065",
+          "055045",
+          "055105"
+        ],
+        "UGC": [
+          "WIZ056",
+          "WIZ057",
+          "WIZ062",
+          "WIZ063",
+          "WIZ067",
+          "WIZ068",
+          "WIZ069"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -35347,86 +35444,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b5a3bd3fb5308f085e822a2a6a283861b6b47227.006.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 19 at 10:12PM CDT until September 24 at 6:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Muscatine; Rock Island: ...The National Weather Service in Quad Cities has issued a Flood Watch for the following rivers in Illinois...Iowa...Missouri... Mississippi River at Rock Island LD15 affecting Scott, Muscatine and Rock Island zones. Mississippi River at Muscatine affecting Mercer, Muscatine, Rock Island and Louisa Counties. Mississippi River at New Boston LD17 affecting Mercer and Louisa Counties. Mississippi River at Gladstone LD18 affecting Des Moines and Henderson Counties. Mississippi River at Keithsburg affecting Henderson, Des Moines, Louisa and Mercer Counties. Mississippi River at Ill. City LD16 affecting Muscatine and Rock Island zones. Mississippi River at Burlington affecting Hancock, Des Moines, Henderson and Lee Counties. Mississippi River at Gregory Landing affecting Hancock and Clark Counties. * WHAT...Flooding is ",
-      "observedAt": "2026-09-19T22:12:00-05:00",
-      "retrievedAt": "2026-09-20T12:27:31.700Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-20T22:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019139",
-          "017161"
-        ],
-        "UGC": [
-          "IAZ067",
-          "ILZ015"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b5a3bd3fb5308f085e822a2a6a283861b6b47227.008.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 19 at 10:12PM CDT until September 26 at 2:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Hancock; Clark: ...The National Weather Service in Quad Cities has issued a Flood Watch for the following rivers in Illinois...Iowa...Missouri... Mississippi River at Rock Island LD15 affecting Scott, Muscatine and Rock Island zones. Mississippi River at Muscatine affecting Mercer, Muscatine, Rock Island and Louisa Counties. Mississippi River at New Boston LD17 affecting Mercer and Louisa Counties. Mississippi River at Gladstone LD18 affecting Des Moines and Henderson Counties. Mississippi River at Keithsburg affecting Henderson, Des Moines, Louisa and Mercer Counties. Mississippi River at Ill. City LD16 affecting Muscatine and Rock Island zones. Mississippi River at Burlington affecting Hancock, Des Moines, Henderson and Lee Counties. Mississippi River at Gregory Landing affecting Hancock and Clark Counties. * WHAT...Flooding is possible",
-      "observedAt": "2026-09-19T22:12:00-05:00",
-      "retrievedAt": "2026-09-20T12:27:31.700Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-20T22:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017067",
-          "029045"
-        ],
-        "UGC": [
-          "ILZ034",
-          "MOZ010"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b5a3bd3fb5308f085e822a2a6a283861b6b47227.004.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 19 at 10:12PM CDT until September 26 at 11:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines; Henderson: ...The National Weather Service in Quad Cities has issued a Flood Watch for the following rivers in Illinois...Iowa...Missouri... Mississippi River at Rock Island LD15 affecting Scott, Muscatine and Rock Island zones. Mississippi River at Muscatine affecting Mercer, Muscatine, Rock Island and Louisa Counties. Mississippi River at New Boston LD17 affecting Mercer and Louisa Counties. Mississippi River at Gladstone LD18 affecting Des Moines and Henderson Counties. Mississippi River at Keithsburg affecting Henderson, Des Moines, Louisa and Mercer Counties. Mississippi River at Ill. City LD16 affecting Muscatine and Rock Island zones. Mississippi River at Burlington affecting Hancock, Des Moines, Henderson and Lee Counties. Mississippi River at Gregory Landing affecting Hancock and Clark Counties. * WHAT...Flooding is p",
-      "observedAt": "2026-09-19T22:12:00-05:00",
-      "retrievedAt": "2026-09-20T12:27:31.700Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-20T22:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "017071"
-        ],
-        "UGC": [
-          "IAZ089",
-          "ILZ025"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-02T09:31:02.726Z",
+  "collectedAt": "2026-12-02T10:28:54.609Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96020,7 +96042,7 @@
     },
     {
       "date": "2026-12-02",
-      "asOf": "2026-12-02T09:31:02.727Z",
+      "asOf": "2026-12-02T10:28:54.927Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
