@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "hash": "9769621062b339528f98441be81f846034d0c4f66713680d62956eb709a0fa67",
       "etag": "W/\"1f299-xCJaF7rT9KMjscusaBB57qnBMk8\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "hash": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
       "etag": "\"1d1c39-66183a3f000a8\"",
       "count": 0,
@@ -75,22 +75,20 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
-      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
+      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
       "etag": null,
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "usgs",
-      "status": "error",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
-      "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
-      "etag": "W/\"16540-1791226223891-gzip\"",
+      "status": "ok",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
+      "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
+      "etag": "W/\"16539-1791225934719-gzip\"",
       "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-01T22:27:43.058Z",
-      "error": "fetch failed"
+      "changed": true
     },
     {
       "sourceId": "ams-dairy",
@@ -145,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
-      "hash": "6e9bb7ef16f57730c9974439db9c4398a18baac704c63487bbcf9e11004371c0",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
+      "hash": "e5018cfe7abb45f92c6fc91ac51a8b3243eaeb6ce1964f5cfed3c1d3da462cb3",
       "etag": null,
       "count": 1,
       "changed": true
@@ -183,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -204,14 +202,12 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "error",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
-      "hash": "5578fb57d25dc23bca3ca2825a8bc42d84dd9f54339f8fefe91530f58baf6159",
-      "etag": "\"1796157317\"",
+      "status": "ok",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
+      "hash": "acae2c05d79587a7caebae62aceb025821b47d88905163e165d920bbe9bab96c",
+      "etag": "\"1796159631\"",
       "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-01T22:27:43.058Z",
-      "error": "HTTP 401"
+      "changed": true
     },
     {
       "sourceId": "fda-warning",
@@ -265,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "hash": "7aba869f2892ea05fc8c600e9218d3ac2a4a741ba25e794310bd1bfc67239223",
       "etag": null,
       "count": 0,
@@ -273,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -538,11 +534,11 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-02T04:32:10.296Z",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
       "hash": "8391541fb7b7c74713aa3dbdf0deb205984125f794eb3cdb63de808ebc692e87",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "cisa-ransom",
@@ -556,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-02T07:35:05.689Z",
-      "hash": "563d9f3b23927c285d352a4652ffdf6f0bcd82d88d5f4e140c1f94479ab583d6",
+      "fetchedAt": "2026-12-02T11:28:38.645Z",
+      "hash": "4668de8971f5da3bf1a4c4a94185117a421e1a24ea0beed93a52be8e3ea830c2",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -645,6 +641,71 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-02T11:28:38.645Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-02T11:28:38.645Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-02T11:28:38.645Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-02T11:28:38.645Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-02T11:28:38.645Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.0b576ec6c520a15a89788140c0341af15cdc1ebb.001.1",
       "sourceId": "nws-il",
@@ -743,19 +804,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-02T04:32:10.296Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
       "id": "cisa-ics:page-change",
       "sourceId": "cisa-ics",
       "title": "ICS Advisories | CISA",
@@ -767,19 +815,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
       "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-02T04:32:10.296Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "ustr:page-change",
@@ -1083,45 +1118,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/stopransomware",
       "scope": "Food-sector, ERP/cloud/identity and supply-chain incidents with explicit pathways"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T22:27:43.058Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T22:27:43.058Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-01T20:29:19.342Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "federal-register:2026-23797",
@@ -35446,9 +35442,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 2,
+  "attempted": 11,
   "remaining": 0,
-  "collectedAt": "2026-12-02T10:28:54.609Z",
+  "collectedAt": "2026-12-02T11:28:38.645Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96042,7 +96038,7 @@
     },
     {
       "date": "2026-12-02",
-      "asOf": "2026-12-02T10:28:54.927Z",
+      "asOf": "2026-12-02T11:28:49.214Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
