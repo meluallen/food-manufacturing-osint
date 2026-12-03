@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-03T10:29:06.279Z",
-      "hash": "be46c20369d4ea91787dc2405a55d8f0d110f3e285937f672753ffa2b709dd7c",
-      "etag": "W/\"8ac3d5455a4dd467c32f718c64502c63\"",
-      "count": 0,
+      "fetchedAt": "2026-12-03T12:38:07.760Z",
+      "hash": "1bf9dcbf3779072f1ad2fee61c3fe03e98f84ef8ad65856b7893088d5fe7d61d",
+      "etag": "W/\"e2141b0ea9699edf95b6682577876456\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-03T10:29:06.279Z",
-      "hash": "88ef4942fb6284f9b16843a6e9c34aa3af40963ed0ee0ac644b3ce3460c028b3",
-      "etag": "W/\"12c0f65e0624dba3f4e40fd8101b5cd3\"",
-      "count": 5,
+      "fetchedAt": "2026-12-03T12:38:07.760Z",
+      "hash": "47f6b7197846d716d768b491626bbbb58bb30e6f8811b61173a9906295a544c3",
+      "etag": "W/\"fba908997ca212cc903e9f9c50473342\"",
+      "count": 8,
       "changed": true
     },
     {
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-03T08:35:26.617Z",
-      "hash": "ca90118a5a1900132988ba6f1ced47911f0a42244aeb6f752fd96818d2e994fc",
+      "fetchedAt": "2026-12-03T12:38:07.760Z",
+      "hash": "7e08e0a99984c78cea1cd0b4e3e2b5b96627a1146621395b49aedc4741b99410",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -644,41 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4eeb90a7317e00fde1491cbf61d863a1ef41f22a.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 3 at 2:13AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
-      "summary": "Wood; Portage; Waupaca; Waushara: * WHAT...Visibility as low as a quarter mile in dense fog. * WHERE...Portage, Waushara, Wood, and Waupaca Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Dense fog may expand to bordering counties in the next couple hours, and potentially linger a little later into the morning.",
-      "observedAt": "2026-12-03T02:13:00-06:00",
-      "retrievedAt": "2026-12-03T10:29:06.279Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-03T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055141",
-          "055097",
-          "055135",
-          "055137"
-        ],
-        "UGC": [
-          "WIZ035",
-          "WIZ036",
-          "WIZ037",
-          "WIZ045"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.bd56baeab02c60a3cd0d2d68385b2ba375edaedb.001.1",
       "sourceId": "nws-wi",
       "title": "Special Weather Statement issued December 3 at 1:13AM CST by NWS Twin Cities/Chanhassen MN",
       "summary": "Morrison; Mille Lacs; Kanabec; Chisago; Polk; Barron; Rusk: Patchy fog has developed across portions of central MN and western WI this morning. Current surface temperatures are at or just below 32 degrees which could make for slippery road conditions where fog is present, especially on overpasses and elevated surfaces. Fog is expected to dissipate after sunrise.",
       "observedAt": "2026-12-03T01:13:00-06:00",
-      "retrievedAt": "2026-12-03T10:29:06.279Z",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -713,7 +684,7 @@
       "title": "Special Weather Statement issued December 3 at 4:07AM CST by NWS Green Bay WI",
       "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Lincoln; Langlade; Northern Oconto County; Door; Southern Marinette County: Shallow fog is leading to visibilities as low as one mile this morning, with some patchy dense fog creating a few pockets of 1/4 mile or less. Additionally, sub- freezing temperatures may also result in the deposition of frost on untreated pavement, resulting in scattered icy patches on bridges and overpasses. Motorists should remain alert for sudden changes in visibility or icy patches. Any fog or slippery areas will diminish by 10 AM.",
       "observedAt": "2026-12-03T04:07:00-06:00",
-      "retrievedAt": "2026-12-03T10:29:06.279Z",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -753,7 +724,7 @@
       "title": "Special Weather Statement issued December 3 at 4:07AM CST by NWS Green Bay WI",
       "summary": "Menominee; Marathon; Shawano; Outagamie; Brown; Kewaunee; Winnebago; Calumet; Manitowoc; Southern Oconto County: Shallow fog is leading to visibilities as low as one mile this morning, with some patchy dense fog creating a few pockets of 1/2 mile or less. Motorists should remain alert for sudden changes in visibility. Any fog will diminish by 10 AM.",
       "observedAt": "2026-12-03T04:07:00-06:00",
-      "retrievedAt": "2026-12-03T10:29:06.279Z",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -794,7 +765,7 @@
       "title": "Dense Fog Advisory issued December 3 at 3:47AM CST until December 3 at 8:00AM CST by NWS Twin Cities/Chanhassen MN",
       "summary": "Polk; Barron; Rusk: * WHAT...Visibility less than one-quarter mile in dense fog. * WHERE...Barron, Polk, and Rusk Counties. * WHEN...Until 8 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Temperatures near freezing could create for slippery surfaces, especially on overpasses.",
       "observedAt": "2026-12-03T03:47:00-06:00",
-      "retrievedAt": "2026-12-03T10:29:06.279Z",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -811,6 +782,240 @@
           "WIZ014",
           "WIZ015",
           "WIZ016"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2dcddb3f0d55c1aa7453a6c224e3a137acf0dce9.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 3 at 5:47AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Carroll: Patchy dense fog is possible this morning, mainly north of Highway 30. Motorists should drive with extra caution and allow additional travel time. Use low beams, reduce speed, and allow for plenty of room between you and other cars.",
+      "observedAt": "2026-12-03T05:47:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-03T08:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.45a0409f2ebb0342e899e546d2597c7257af1463.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 3 at 5:36AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Carroll: Patchy dense fog is possible this morning, mainly north of Highway 30. Motorists should drive with extra caution and allow additional travel time. Use low beams, reduce speed, and allow for plenty of room between you and other cars.",
+      "observedAt": "2026-12-03T05:36:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-03T07:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.626e2df14ef663576ba87c726c75a0b1d6c2d822.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:28AM CST until December 3 at 9:00AM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron; Burnett; Washburn; Sawyer; Price: * WHAT...Visibility one quarter to one half mile in dense fog. * WHERE...Price, southern Ashland, Burnett, southern Iron, Sawyer, and Washburn Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In areas where temperatures are near or below freezing, the fog could result in icy roads, sidewalks, and other surfaces.",
+      "observedAt": "2026-12-03T05:28:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051",
+          "055013",
+          "055129",
+          "055113",
+          "055099"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008",
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c2b0576f25580e2275d3d23f45c5c6ada147661e.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS La Crosse WI",
+      "summary": "Taylor: * WHAT...Visibility as low as a quarter of a mile in areas of dense freezing fog. * WHERE...Taylor County. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Slick spots could form on lesser traveled roads.",
+      "observedAt": "2026-12-03T05:21:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119"
+        ],
+        "UGC": [
+          "WIZ017"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.5216e0279e08bdd56c7add2b56214abfdfef29a1.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Wood; Portage; Waupaca; Waushara: * WHAT...Patchy, dense fog. Visibility as low as a quarter mile in dense fog. * WHERE...Portage, Waushara, Wood, and Waupaca Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-03T05:21:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055141",
+          "055097",
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.5216e0279e08bdd56c7add2b56214abfdfef29a1.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida; Lincoln; Marathon: * WHAT...Patchy, dense fog. Visibility as low as a quarter mile in dense fog. Scattered icy spots may also be present, especially on bridges and overpasses. * WHERE...Marathon, Lincoln, Oneida, and Vilas Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Scattered slick spots from freezing fog.",
+      "observedAt": "2026-12-03T05:21:00-06:00",
+      "retrievedAt": "2026-12-03T12:38:07.760Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085",
+          "055069",
+          "055073"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010",
+          "WIZ018",
+          "WIZ030"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4eeb90a7317e00fde1491cbf61d863a1ef41f22a.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 2:13AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Wood; Portage; Waupaca; Waushara: * WHAT...Visibility as low as a quarter mile in dense fog. * WHERE...Portage, Waushara, Wood, and Waupaca Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Dense fog may expand to bordering counties in the next couple hours, and potentially linger a little later into the morning.",
+      "observedAt": "2026-12-03T02:13:00-06:00",
+      "retrievedAt": "2026-12-03T10:29:06.279Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055141",
+          "055097",
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ045"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -1689,19 +1894,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-02T18:35:15.569Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.58b2f20acd59738833d189bc1c0b0641ce1ca874.001.1",
@@ -35144,160 +35336,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.eaa0840df4af88466423d58a92549a7ebd22bd66.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 11:18AM CDT until September 25 at 10:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Louisa; Des Moines; Mercer; Henderson: ...The Flood Watch continues for the following rivers in Illinois... Iowa... Mississippi River at Keithsburg affecting Louisa, Des Moines, Mercer and Henderson Counties. Mississippi River at Gladstone LD18 affecting Des Moines and Henderson Counties. Mississippi River at Burlington affecting Hancock, Des Moines, Lee and Henderson Counties. .Additional rainfall from today through Monday night is expected to be considerably lighter than what fell Thursday through Saturday night. This helps provide higher confidence in these river forecasts compared to 24 hours ago. * WHAT...Flooding is possible. * WHERE...Mississippi River at Keithsburg. * WHEN...From Tuesday evening to Friday morning. * ADDITIONAL DETAILS... - At 10:30 AM CDT Sunday the stage was 8.9 feet and rising. - Forecast...Flood stage may be re",
-      "observedAt": "2026-09-20T11:18:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T11:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019115",
-          "019057",
-          "017131",
-          "017071"
-        ],
-        "UGC": [
-          "IAZ078",
-          "IAZ089",
-          "ILZ024",
-          "ILZ025"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.116107305967b40c33162630a47659776803043b.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 10:20AM CDT until September 23 at 10:00AM CDT by NWS Chicago IL",
-      "summary": "Bureau; Putnam; La Salle: ...The National Weather Service in Chicago has issued a Flood Watch for the following rivers in Illinois... Illinois River at La Salle affecting Putnam, La Salle and Bureau counties. For the Illinois River (Upper)...including Morris, Ottawa, La Salle...flooding is possible. * WHAT...Flooding is possible. * WHERE...Illinois River from Starved Rock Lock and Dam downstream to confluence with Big Bureau Creek, including the La Salle gauge. * WHEN...From Monday morning to Wednesday morning. * ADDITIONAL DETAILS... - At 9:45 AM CDT Sunday the stage was 13.4 feet. - Forecast...Flood stage may be reached Monday afternoon. - Flood stage is 20.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T10:20:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T04:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017011",
-          "017155",
-          "017099"
-        ],
-        "UGC": [
-          "ILZ017",
-          "ILZ018",
-          "ILZ019"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.f1cfa38f00c794713fcddf4f5019abefb9c4c385.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 9:28AM CDT until September 23 at 1:00AM CDT by NWS Chicago IL",
-      "summary": "La Salle, IL: ...The Flood Warning is extended for the following rivers in Illinois... Fox River at Dayton affecting La Salle County. * WHAT...Moderate flooding is forecast. * WHERE...Fox River from Millington downstream to confluence with the Illinois River, including the Dayton gauge. * WHEN...From this afternoon to late Tuesday night. * IMPACTS...At 14.5 feet, Low-lying agricultural land inundated near Norway. * ADDITIONAL DETAILS... - At 8:45 AM CDT Sunday the stage was 9.6 feet. - Forecast...The river is expected to rise above flood stage this afternoon to a crest of 14.9 feet Monday morning. It will then fall below flood stage Tuesday afternoon. - Flood stage is 12.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T09:28:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T03:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017099"
-        ],
-        "UGC": [
-          "ILC099"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fbad13d091c48f5b8e253596a6738490a8f6c56.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 9:28AM CDT until September 21 at 7:00PM CDT by NWS Chicago IL",
-      "summary": "Northern Will; Southern Will: ...The Flood Watch is extended for the following rivers in Illinois... Du Page River at Shorewood affecting Will County. For the Du Page River...including Shorewood...flooding is possible. * WHAT...Flooding is possible. * WHERE...Du Page River from IL-59 in Plainfield downstream to confluence with Des Plaines River, including the Shorewood gauge. * WHEN...From late this afternoon to Monday evening. * IMPACTS...At 16.0 feet, Clark Drive threatened in Shorewood. * ADDITIONAL DETAILS... - At 8:45 AM CDT Sunday the stage was 13.8 feet. - Forecast...Flood stage may be reached based on the latest forecast information. - Flood stage is 15.5 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T09:28:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T03:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017197"
-        ],
-        "UGC": [
-          "ILZ106",
-          "ILZ107"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.17fc4d914e2741a6e86e1309b1903635a9b435da.005.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 9:14AM CDT until September 25 at 4:00AM CDT by NWS Chicago IL",
-      "summary": "Lake: ...The Flood Watch is replaced with a River Flood Warning for the following rivers in Illinois... Des Plaines River near Russell affecting Lake County. ...The Flood Watch continues for the following rivers in Illinois... Des Plaines River near Gurnee affecting Lake County. ...The Flood Watch is has been cancelled for the following rivers in Illinois... Des Plaines River at Lincolnshire affecting Lake and Cook County. Des Plaines River near Des Plaines affecting Cook County. Des Plaines River at Riverside affecting Cook County. * WHAT...Flooding is possible. * WHERE...Des Plaines River from US-41 in Gurnee downstream to Townline Road in Vernon Hills, including the Gurnee gauge. * WHEN...Until late Thursday night. * ADDITIONAL DETAILS... - At 8:30 AM CDT Sunday the stage was 5.2 feet. - Forecast...Flood stage may be reached early Mond",
-      "observedAt": "2026-09-20T09:14:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T03:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILZ006"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.023d56d87685b261f608048266eb5ead72063253.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 9:14AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The National Weather Service in Chicago has issued a Flood Warning for the following rivers in Illinois... Des Plaines River near Russell affecting Lake County. * WHAT...Minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...From this afternoon until further notice. * IMPACTS...At 8.0 feet, Agricultural and park land is inundated near the river. Residential property is threatened near the river. * ADDITIONAL DETAILS... - At 8:30 AM CDT Sunday the stage was 6.5 feet. - Forecast...The river is expected to rise above flood stage late this afternoon to a crest of 8.2 feet early Tuesday morning. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T09:14:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T03:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-03T11:28:09.756Z",
+  "collectedAt": "2026-12-03T12:38:07.760Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96682,7 +96725,7 @@
     },
     {
       "date": "2026-12-03",
-      "asOf": "2026-12-03T11:28:09.757Z",
+      "asOf": "2026-12-03T12:38:08.198Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
