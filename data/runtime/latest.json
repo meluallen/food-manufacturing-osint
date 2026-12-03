@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-03T06:45:42.552Z",
-      "hash": "16038f8a1d8d0362ed4e9677aed8aac7ddc586caadb182aad374f3566f70ea21",
-      "etag": "W/\"7bef30fd11aad0f92fb061249dc48cf6\"",
+      "fetchedAt": "2026-12-03T08:35:26.617Z",
+      "hash": "709ab99674a84bef9518f3476969c3015fcf1dc6f6d9ec3bff38b1729b2fd38d",
+      "etag": "W/\"d3f221283ea468b640d28f05eb3fcef5\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-03T06:45:42.552Z",
-      "hash": "ce5f2385ca24b8a18918ef1ed85a422d2f98ee130acaac491a90cc41438c25d4",
-      "etag": "W/\"49fcb305d337ee09692254560206cce4\"",
-      "count": 0,
+      "fetchedAt": "2026-12-03T08:35:26.617Z",
+      "hash": "a2832a0d89ba0541544b49558d61ebf51fda9526b753d9227f8956d25b7ff4d1",
+      "etag": "W/\"d441d34d527d366d56907477f53dc511\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -554,7 +554,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-03T05:30:53.435Z",
+      "fetchedAt": "2026-12-03T08:35:26.617Z",
       "hash": "ca90118a5a1900132988ba6f1ced47911f0a42244aeb6f752fd96818d2e994fc",
       "etag": null,
       "count": 0,
@@ -643,6 +643,70 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4eeb90a7317e00fde1491cbf61d863a1ef41f22a.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 2:13AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Wood; Portage; Waupaca; Waushara: * WHAT...Visibility as low as a quarter mile in dense fog. * WHERE...Portage, Waushara, Wood, and Waupaca Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Dense fog may expand to bordering counties in the next couple hours, and potentially linger a little later into the morning.",
+      "observedAt": "2026-12-03T02:13:00-06:00",
+      "retrievedAt": "2026-12-03T08:35:26.617Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055141",
+          "055097",
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.bd56baeab02c60a3cd0d2d68385b2ba375edaedb.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 3 at 1:13AM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Morrison; Mille Lacs; Kanabec; Chisago; Polk; Barron; Rusk: Patchy fog has developed across portions of central MN and western WI this morning. Current surface temperatures are at or just below 32 degrees which could make for slippery road conditions where fog is present, especially on overpasses and elevated surfaces. Fog is expected to dissipate after sunrise.",
+      "observedAt": "2026-12-03T01:13:00-06:00",
+      "retrievedAt": "2026-12-03T08:35:26.617Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T08:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027097",
+          "027095",
+          "027065",
+          "027025",
+          "055095",
+          "055005",
+          "055107"
+        ],
+        "UGC": [
+          "MNZ043",
+          "MNZ044",
+          "MNZ045",
+          "MNZ053",
+          "WIZ014",
+          "WIZ015",
+          "WIZ016"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -35194,60 +35258,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.97f76372252a10ae3e638f636048ea9242e9ce19.001.1",
-      "sourceId": "nws-il",
-      "title": "Beach Hazards Statement issued September 20 at 2:55PM CDT until September 23 at 7:00PM CDT by NWS Chicago IL",
-      "summary": "Lake; Northern Cook; Central Cook: * WHAT...High wave action and dangerous currents expected at Lake Michigan beaches. Waves 6 to 9 ft expected. * WHERE...Lake IL, Northern Cook and Central Cook Counties. * WHEN...Through Wednesday evening. * IMPACTS...Swimming conditions will be life threatening, especially for inexperienced swimmers.",
-      "observedAt": "2026-09-20T14:55:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-20T23:00:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "017031"
-        ],
-        "UGC": [
-          "ILZ006",
-          "ILZ103",
-          "ILZ104"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ba5468cad89bb448c63c8b92f42ded5067564e42.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 20 at 3:35PM CDT until September 22 at 2:30AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Racine, WI: ...The Flood Warning continues for the following rivers in Wisconsin...Illinois... Root River Canal At Raymond affecting Racine County. Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Root River Canal at Raymond. * WHEN...Until late Monday night. * IMPACTS...At 9.0 feet, Water floods Koerber Park on 6 Mile Road. Flooding of rural land and agricultural land. * ADDITIONAL DETAILS... - At 3:00 PM CDT Sunday the stage was 9.3 feet. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 3:00 PM CDT Sunday was 9.3 feet. - Forecast...The river is expected to rise to a crest of 9.6 feet this evening. It will then fall below flood stage early tomorrow afternoon. - Flood stage is 9.0 feet. - F",
-      "observedAt": "2026-09-20T15:35:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-21T03:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055101"
-        ],
-        "UGC": [
-          "WIC101"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-03T07:35:10.693Z",
+  "collectedAt": "2026-12-03T08:35:26.617Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96632,7 +96647,7 @@
     },
     {
       "date": "2026-12-03",
-      "asOf": "2026-12-03T07:35:15.915Z",
+      "asOf": "2026-12-03T08:35:26.877Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
