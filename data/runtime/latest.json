@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-03T12:38:07.760Z",
-      "hash": "1bf9dcbf3779072f1ad2fee61c3fe03e98f84ef8ad65856b7893088d5fe7d61d",
-      "etag": "W/\"e2141b0ea9699edf95b6682577876456\"",
-      "count": 2,
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "6feb913fa10df27a9f3228474382b3639a09b01f83fdbd5949e6d3d8b183f7b3",
+      "etag": "W/\"946c63ad9e9c1d421042933a484e6840\"",
+      "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-03T12:38:07.760Z",
-      "hash": "47f6b7197846d716d768b491626bbbb58bb30e6f8811b61173a9906295a544c3",
-      "etag": "W/\"fba908997ca212cc903e9f9c50473342\"",
-      "count": 8,
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "0b69c74961db885ec23085bbfb1595d72ecab6bd9e3660e65cd1d9a42c5ed795",
+      "etag": "W/\"63c2793b3553ebc42c35fe2924d9f306\"",
+      "count": 3,
       "changed": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "hash": "9769621062b339528f98441be81f846034d0c4f66713680d62956eb709a0fa67",
       "etag": "W/\"1f299-xCJaF7rT9KMjscusaBB57qnBMk8\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "hash": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
       "etag": "\"1d1c39-66183a3f000a8\"",
       "count": 0,
@@ -75,22 +75,20 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
-      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "usgs",
-      "status": "error",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
       "etag": "W/\"16540-1791226223891-gzip\"",
-      "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-03T00:57:44.536Z",
-      "error": "fetch failed"
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "ams-dairy",
@@ -145,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
-      "hash": "5fc1e85f234d87150c2bb6701af1a8ff34b927344708ecc329487418faa95c7c",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "7def78801247478905b26f4ebcc8dde700a2917c544bc87216954d23a864ea74",
       "etag": null,
       "count": 1,
       "changed": true
@@ -183,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -205,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
-      "hash": "815084720183d1625fedbad91a5471e0ced045a88a32ea16b52450394a9ba54e",
-      "etag": "\"1796226464\"",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "a40f1d5c5214d655f37babe7c875532346207adb03746db208c5ddf167e29287",
+      "etag": "\"1796304387\"",
       "count": 1,
       "changed": true
     },
@@ -263,15 +261,15 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
-      "hash": "7aba869f2892ea05fc8c600e9218d3ac2a4a741ba25e794310bd1bfc67239223",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
+      "hash": "db2ef74dc96dbd85136414f8557ecfd6759dcfb44f78a85f55069f465661bb04",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -536,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-03T07:35:10.693Z",
+      "fetchedAt": "2026-12-03T14:29:58.881Z",
       "hash": "afeded55c848a24f98b64b46a39021233dcaa00015cd49cdab3efc7edb4ea96d",
       "etag": null,
       "count": 0,
@@ -643,6 +641,141 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.626e2df14ef663576ba87c726c75a0b1d6c2d822.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:28AM CST until December 3 at 9:00AM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron; Burnett; Washburn; Sawyer; Price: * WHAT...Visibility one quarter to one half mile in dense fog. * WHERE...Price, southern Ashland, Burnett, southern Iron, Sawyer, and Washburn Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In areas where temperatures are near or below freezing, the fog could result in icy roads, sidewalks, and other surfaces.",
+      "observedAt": "2026-12-03T05:28:00-06:00",
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051",
+          "055013",
+          "055129",
+          "055113",
+          "055099"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008",
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c2b0576f25580e2275d3d23f45c5c6ada147661e.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS La Crosse WI",
+      "summary": "Taylor: * WHAT...Visibility as low as a quarter of a mile in areas of dense freezing fog. * WHERE...Taylor County. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Slick spots could form on lesser traveled roads.",
+      "observedAt": "2026-12-03T05:21:00-06:00",
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119"
+        ],
+        "UGC": [
+          "WIZ017"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "cdc:page-change",
+      "sourceId": "cdc",
+      "title": "Current Outbreaks | Foodborne Outbreaks | CDC",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
+      "scope": "Category signals only until company/lot exposure is verified"
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.acca9705eb8affe481037e5cadb08419c374ee95.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 8:11AM CST until December 3 at 11:00AM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida; Lincoln: * WHAT...Patchy, dense fog. Visibility as low as a quarter mile in dense fog. Scattered icy spots may also be present, especially on bridges and overpasses. * WHERE...Lincoln, Oneida, and Vilas Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Scattered slick spots from freezing fog.",
+      "observedAt": "2026-12-03T08:11:00-06:00",
+      "retrievedAt": "2026-12-03T14:29:58.881Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085",
+          "055069"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010",
+          "WIZ018"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.bd56baeab02c60a3cd0d2d68385b2ba375edaedb.001.1",
       "sourceId": "nws-wi",
@@ -878,62 +1011,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.626e2df14ef663576ba87c726c75a0b1d6c2d822.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 3 at 5:28AM CST until December 3 at 9:00AM CST by NWS Duluth MN",
-      "summary": "Ashland; Iron; Burnett; Washburn; Sawyer; Price: * WHAT...Visibility one quarter to one half mile in dense fog. * WHERE...Price, southern Ashland, Burnett, southern Iron, Sawyer, and Washburn Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In areas where temperatures are near or below freezing, the fog could result in icy roads, sidewalks, and other surfaces.",
-      "observedAt": "2026-12-03T05:28:00-06:00",
-      "retrievedAt": "2026-12-03T12:38:07.760Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-03T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055003",
-          "055051",
-          "055013",
-          "055129",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "WIZ003",
-          "WIZ004",
-          "WIZ006",
-          "WIZ007",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c2b0576f25580e2275d3d23f45c5c6ada147661e.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS La Crosse WI",
-      "summary": "Taylor: * WHAT...Visibility as low as a quarter of a mile in areas of dense freezing fog. * WHERE...Taylor County. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Slick spots could form on lesser traveled roads.",
-      "observedAt": "2026-12-03T05:21:00-06:00",
-      "retrievedAt": "2026-12-03T12:38:07.760Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-03T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055119"
-        ],
-        "UGC": [
-          "WIZ017"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.5216e0279e08bdd56c7add2b56214abfdfef29a1.002.1",
       "sourceId": "nws-wi",
       "title": "Dense Fog Advisory issued December 3 at 5:21AM CST until December 3 at 9:00AM CST by NWS Green Bay WI",
@@ -1019,32 +1096,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-03T07:35:10.693Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-03T07:35:10.693Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "ustr:page-change",
@@ -2396,19 +2447,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-02T11:28:38.645Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.604511e783611e1ef6dd0a15b8d250930392f7ca.001.1",
@@ -6657,19 +6695,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "cdc:page-change",
-      "sourceId": "cdc",
-      "title": "Current Outbreaks | Foodborne Outbreaks | CDC",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-11-25T12:29:34.288Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "scope": "Category signals only until company/lot exposure is verified"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.337ec74b656be98cdcf765bacdd0376ce111822e.001.1",
@@ -35307,40 +35332,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.eaa0840df4af88466423d58a92549a7ebd22bd66.003.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 11:18AM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines; Lee; Henderson; Hancock: ...The Flood Watch continues for the following rivers in Illinois... Iowa... Mississippi River at Keithsburg affecting Louisa, Des Moines, Mercer and Henderson Counties. Mississippi River at Gladstone LD18 affecting Des Moines and Henderson Counties. Mississippi River at Burlington affecting Hancock, Des Moines, Lee and Henderson Counties. .Additional rainfall from today through Monday night is expected to be considerably lighter than what fell Thursday through Saturday night. This helps provide higher confidence in these river forecasts compared to 24 hours ago. * WHAT...Flooding is possible. * WHERE...Mississippi River at Burlington. * WHEN...From Wednesday morning to Friday afternoon. * ADDITIONAL DETAILS... - At 10:00 AM CDT Sunday the stage was 10.0 feet and rising. - Forecast...Flood stage may be",
-      "observedAt": "2026-09-20T11:18:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T11:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "019111",
-          "017071",
-          "017067"
-        ],
-        "UGC": [
-          "IAZ089",
-          "IAZ099",
-          "ILZ025",
-          "ILZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 12,
   "remaining": 0,
-  "collectedAt": "2026-12-03T13:30:09.015Z",
+  "collectedAt": "2026-12-03T14:29:58.881Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96725,7 +96721,7 @@
     },
     {
       "date": "2026-12-03",
-      "asOf": "2026-12-03T13:30:09.015Z",
+      "asOf": "2026-12-03T14:30:10.282Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
