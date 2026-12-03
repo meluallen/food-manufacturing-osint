@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-03T14:29:58.881Z",
-      "hash": "6feb913fa10df27a9f3228474382b3639a09b01f83fdbd5949e6d3d8b183f7b3",
-      "etag": "W/\"946c63ad9e9c1d421042933a484e6840\"",
+      "fetchedAt": "2026-12-03T16:31:56.568Z",
+      "hash": "bccb43169f02c382ebb3397075dcde91bc653a452e529b39e41f4a79e8c081b5",
+      "etag": "W/\"81f40426895ce7cf9505eb1a18791e38\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-03T14:29:58.881Z",
-      "hash": "0b69c74961db885ec23085bbfb1595d72ecab6bd9e3660e65cd1d9a42c5ed795",
-      "etag": "W/\"63c2793b3553ebc42c35fe2924d9f306\"",
-      "count": 3,
+      "fetchedAt": "2026-12-03T16:31:56.568Z",
+      "hash": "b2905c6c486f1de81ba472c7b68841df0d8d364fd60ee6ee882994bbfdada35e",
+      "etag": "W/\"1d8ca7de31bb78d1e01af3c800393e48\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -552,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-03T12:38:07.760Z",
-      "hash": "7e08e0a99984c78cea1cd0b4e3e2b5b96627a1146621395b49aedc4741b99410",
+      "fetchedAt": "2026-12-03T16:31:56.568Z",
+      "hash": "7a2d88cc60004fa124cb892a8f19d82edcf9cc7b44000e7127c67b96c351b3d9",
       "etag": null,
       "count": 1,
       "changed": true
@@ -641,6 +641,46 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.acca9705eb8affe481037e5cadb08419c374ee95.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 3 at 8:11AM CST until December 3 at 11:00AM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida; Lincoln: * WHAT...Patchy, dense fog. Visibility as low as a quarter mile in dense fog. Scattered icy spots may also be present, especially on bridges and overpasses. * WHERE...Lincoln, Oneida, and Vilas Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Scattered slick spots from freezing fog.",
+      "observedAt": "2026-12-03T08:11:00-06:00",
+      "retrievedAt": "2026-12-03T16:31:56.568Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-03T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085",
+          "055069"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010",
+          "WIZ018"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-03T16:31:56.568Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.626e2df14ef663576ba87c726c75a0b1d6c2d822.001.1",
       "sourceId": "nws-wi",
@@ -748,33 +788,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
       "scope": "Category signals only until company/lot exposure is verified"
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.acca9705eb8affe481037e5cadb08419c374ee95.002.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 3 at 8:11AM CST until December 3 at 11:00AM CST by NWS Green Bay WI",
-      "summary": "Vilas; Oneida; Lincoln: * WHAT...Patchy, dense fog. Visibility as low as a quarter mile in dense fog. Scattered icy spots may also be present, especially on bridges and overpasses. * WHERE...Lincoln, Oneida, and Vilas Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. Scattered slick spots from freezing fog.",
-      "observedAt": "2026-12-03T08:11:00-06:00",
-      "retrievedAt": "2026-12-03T14:29:58.881Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-03T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085",
-          "055069"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010",
-          "WIZ018"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.bd56baeab02c60a3cd0d2d68385b2ba375edaedb.001.1",
@@ -918,19 +931,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-03T12:38:07.760Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.2dcddb3f0d55c1aa7453a6c224e3a137acf0dce9.001.1",
@@ -35334,9 +35334,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-03T15:29:17.315Z",
+  "collectedAt": "2026-12-03T16:31:56.568Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -96721,7 +96721,7 @@
     },
     {
       "date": "2026-12-03",
-      "asOf": "2026-12-03T15:29:17.316Z",
+      "asOf": "2026-12-03T16:31:57.055Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
