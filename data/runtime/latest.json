@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-04T12:29:17.010Z",
-      "hash": "a8176e7b3fed93f5b035488c7c1761ff8faa6d043f99a169c24006f162429ea8",
-      "etag": "W/\"5f92ee5dc45e51da95c8cf9bec015de9\"",
-      "count": 0,
+      "fetchedAt": "2026-12-04T14:24:04.803Z",
+      "hash": "99bc9049d3fd48c7619bbc8ba014380e1783c1d7ae3c4a59c09570358d143da9",
+      "etag": "W/\"2d9dadae6594b6464b2f421db8f83014\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-04T12:29:17.010Z",
-      "hash": "f51e7bdedc601381dfea06f6e3685a8a652c09848658e546db357ab2924be2da",
-      "etag": "W/\"d6f42632ca26d4cf7917bee4432026d9\"",
+      "fetchedAt": "2026-12-04T14:24:04.803Z",
+      "hash": "545c064cee2c31e3e5817038abf41adbb3b489f97db4ac68c5291eba22a8b080",
+      "etag": "W/\"e7e1bfc7e545d26ef03354719a3fe550\"",
       "count": 0,
       "changed": true
     },
@@ -552,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-04T11:22:48.592Z",
-      "hash": "126d30ff1d9af35fb21b11cc2b3db9adefedcd6c0eceebbec3dca567620a7a36",
+      "fetchedAt": "2026-12-04T14:24:04.803Z",
+      "hash": "1dc08776878499d8caa009f150f4cf42ea490ff53b381abc9699911ecb40d195",
       "etag": null,
       "count": 1,
       "changed": true
@@ -647,12 +647,47 @@
       "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-04T11:22:48.592Z",
+      "retrievedAt": "2026-12-04T14:24:04.803Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.152082f593ad64874da2e06c67bb0407eb03986c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 4 at 8:12AM CST by NWS Lincoln IL",
+      "summary": "Stark; Peoria; Marshall; Woodford; Fulton; Tazewell; Mason: Patchy dense fog has formed across portions of central Illinois near the Illinois River Valley in the last couple of hours. Visibility may fall below one-quarter mile at times through the morning, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-04T08:12:00-06:00",
+      "retrievedAt": "2026-12-04T14:24:04.803Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-04T10:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017175",
+          "017143",
+          "017123",
+          "017203",
+          "017057",
+          "017179",
+          "017125"
+        ],
+        "UGC": [
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031",
+          "ILZ036",
+          "ILZ037",
+          "ILZ041"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "thrive:page-change",
@@ -35209,36 +35244,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.69f21065f710f8bae810d299e7ce775146e3c0f9.004.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 11:48AM CDT until September 27 at 3:00AM CDT by NWS St Louis MO",
-      "summary": "Adams, IL; Lewis, MO: ...The National Weather Service in St Louis has issued a Flood Warning for the following rivers in Missouri...Illinois... Mississippi River at Canton. Mississippi River at Clarksville. Mississippi River at Saverton. Mississippi River at LaGrange. Mississippi River at Hannibal. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at LaGrange. * WHEN...From Wednesday evening to late Saturday night. * IMPACTS...At 18.0 feet, The entrance to the lower parking lot at the Mark Twain Casino begins flooding near this height, requiring the use of an alternate entrance. * ADDITIONAL DETAILS... - At 11:00 AM CDT Sunday the stage was 8.6 feet. - Forecast...The river is expected to rise ",
-      "observedAt": "2026-09-20T11:48:00-05:00",
-      "retrievedAt": "2026-09-21T01:11:28.229Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T00:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017001",
-          "029111"
-        ],
-        "UGC": [
-          "ILC001",
-          "MOC111"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-04T13:23:31.707Z",
+  "collectedAt": "2026-12-04T14:24:04.803Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -97414,7 +97424,7 @@
     },
     {
       "date": "2026-12-04",
-      "asOf": "2026-12-04T13:23:31.708Z",
+      "asOf": "2026-12-04T14:24:05.282Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
