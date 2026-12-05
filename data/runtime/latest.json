@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-05T06:30:48.476Z",
-      "hash": "eb17e7a8e3137a96045f8c5e814afea4b010f235f5ba527df4f41c14a10bda1d",
-      "etag": "W/\"1a33ce2cbe568542d092ebbce5e38444\"",
+      "fetchedAt": "2026-12-05T08:24:06.166Z",
+      "hash": "1856da5aca8327b7aaad957fc7de38461224c03c3ab7550ec88e9e1b9a086572",
+      "etag": "W/\"b1903b846b050f4eba4a6abec157b95c\"",
       "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-05T06:30:48.476Z",
-      "hash": "d820456d86c44b8158ffeab90daf274556679ab912a3869e474e328f7f1cc0dc",
-      "etag": "W/\"febe050ef160e79246cc96f6b915721e\"",
+      "fetchedAt": "2026-12-05T08:24:06.166Z",
+      "hash": "519fdbe323a570d20dc948837a0cb6d9ab205c9798bd00fd328a8de58d8ca586",
+      "etag": "W/\"7118475a68791a6659c9b74006022ab4\"",
       "count": 0,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-05T04:24:01.085Z",
+      "fetchedAt": "2026-12-05T08:24:06.166Z",
       "hash": "84e361d47bf916933d84f25021f8cee8e44edf5c85076d2867e529cd52dc13b0",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -642,59 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.6f9de7fb64de1e04e97f80cd3cce9d2b82c52085.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 4 at 9:14PM CST by NWS Lincoln IL",
-      "summary": "Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Patchy dense fog is expected over eastern and southeast Illinois overnight. Visibility may fall below one-quarter mile at times through early morning, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
-      "observedAt": "2026-12-04T21:14:00-06:00",
-      "retrievedAt": "2026-12-05T06:30:48.476Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-05T02:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017139",
-          "017041",
-          "017029",
-          "017045",
-          "017173",
-          "017035",
-          "017023",
-          "017049",
-          "017079",
-          "017033",
-          "017025",
-          "017159",
-          "017101"
-        ],
-        "UGC": [
-          "ILZ054",
-          "ILZ055",
-          "ILZ056",
-          "ILZ057",
-          "ILZ061",
-          "ILZ062",
-          "ILZ063",
-          "ILZ066",
-          "ILZ067",
-          "ILZ068",
-          "ILZ071",
-          "ILZ072",
-          "ILZ073"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.92807354a5ab5f466b051cfdf8730b6d02e9cf92.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 4 at 9:02PM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: Patchy fog has developed across parts of the area with a few areas seeing locally dense fog at times. The dense fog will result in visibilities briefly dropping as low as one-quarter mile at times. If traveling through early Saturday morning, please remember to slow down, use your low- beam headlights and allow extra ti",
       "observedAt": "2026-12-04T21:02:00-06:00",
-      "retrievedAt": "2026-12-05T06:30:48.476Z",
+      "retrievedAt": "2026-12-05T08:24:06.166Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -821,6 +774,106 @@
           "MOZ111",
           "MOZ112",
           "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.4652344ec4b458930ccb584184a04076fcbb8b88.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 5 at 1:58AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Patchy dense fog is expected over eastern and southeast Illinois overnight. Visibility may fall below one-quarter mile at times through early morning, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-05T01:58:00-06:00",
+      "retrievedAt": "2026-12-05T08:24:06.166Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-05T08:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.6f9de7fb64de1e04e97f80cd3cce9d2b82c52085.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 4 at 9:14PM CST by NWS Lincoln IL",
+      "summary": "Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Patchy dense fog is expected over eastern and southeast Illinois overnight. Visibility may fall below one-quarter mile at times through early morning, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-04T21:14:00-06:00",
+      "retrievedAt": "2026-12-05T06:30:48.476Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-05T02:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35130,40 +35183,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.da07eb3e65d97929ea90904595ba1bf754394392.003.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 9:07PM CDT until September 25 at 11:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines; Lee; Henderson; Hancock: ...The Flood Watch is extended for the following rivers in Illinois...Iowa... Mississippi River at Keithsburg affecting Louisa, Henderson, Mercer and Des Moines Counties. Mississippi River at Gladstone LD18 affecting Henderson and Des Moines Counties. Mississippi River at Burlington affecting Henderson, Lee, Des Moines and Hancock Counties. ...The Flood Watch continues for the following rivers in Missouri... Illinois... Mississippi River at Gregory Landing affecting Clark and Hancock Counties. * WHAT...Flooding is possible. * WHERE...Mississippi River at Burlington. * WHEN...From late Tuesday night to Friday evening. * ADDITIONAL DETAILS... - At 8:00 PM CDT Sunday the stage was 11.4 feet. - Forecast...Flood stage may be reached early Wednesday morning. - Flood stage is 15.0 feet.",
-      "observedAt": "2026-09-20T21:07:00-05:00",
-      "retrievedAt": "2026-09-21T14:16:57.549Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T21:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "019111",
-          "017071",
-          "017067"
-        ],
-        "UGC": [
-          "IAZ089",
-          "IAZ099",
-          "ILZ025",
-          "ILZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-05T07:22:33.746Z",
+  "collectedAt": "2026-12-05T08:24:06.166Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -98130,7 +98154,7 @@
     },
     {
       "date": "2026-12-05",
-      "asOf": "2026-12-05T07:22:33.747Z",
+      "asOf": "2026-12-05T08:24:06.510Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
