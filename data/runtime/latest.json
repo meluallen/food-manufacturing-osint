@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-06T10:22:46.658Z",
-      "hash": "0307184fb51017b254646d638e84034d9d0f169376987e75d921aa6c54afd2d5",
-      "etag": "W/\"a07dd235a73ebf64a5827305ba67288d\"",
-      "count": 4,
+      "fetchedAt": "2026-12-06T12:26:33.453Z",
+      "hash": "667486cb47139f07859c55a54c7bae32c21320e4cc13c496011f92fe753e8544",
+      "etag": "W/\"de721f261ea262b7eacb7ba38f8c554f\"",
+      "count": 6,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-06T10:22:46.658Z",
-      "hash": "588e965897152dfc6780c4397ffb8bd182471829d745bc2eb78c20547a1dccbe",
-      "etag": "W/\"0ca5c6f7c29621839ececc3600faa222\"",
-      "count": 1,
+      "fetchedAt": "2026-12-06T12:26:33.453Z",
+      "hash": "9cc200bf630bee17ff20a9e6b64399a84ec40454cba2a1a6115c432765656719",
+      "etag": "W/\"d959018bfaa02f3bd145d93f4bafb387\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -647,7 +647,7 @@
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -766,7 +766,7 @@
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -795,7 +795,7 @@
       "title": "Dense Fog Advisory issued December 6 at 1:05AM CST until December 6 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
       "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee; Iowa; Dane; Jefferson; Waukesha; Milwaukee; Lafayette; Green; Rock; Walworth; Racine; Kenosha: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central, south central, and southeast Wisconsin. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
       "observedAt": "2026-12-06T01:05:00-06:00",
-      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -851,25 +851,12 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T10:22:46.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.bc56fb21cb31059af45a15cf79f22a176fea748c.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 6 at 4:06AM CST by NWS Quad Cities IA IL",
       "summary": "Buchanan; Delaware; Dubuque; Jo Daviess: Webcams and observations indicate fog continuing along portions of the U.S. Highway 20 corridor. Some of the fog is dense, particularly around Dubuque, reducing visibilities to around a quarter mile. When encountering dense fog use low beams, reduce speed, and allow for extra braking distance. Visibility will likely improve above 1 mile by around daybreak, as rain overspreads the area.",
       "observedAt": "2026-12-06T04:06:00-06:00",
-      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -891,6 +878,135 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.00f11d68f0754b448e025ffc2508f52aed4b248a.001.1",
+      "sourceId": "nws-il",
+      "title": "Flash Flood Warning issued December 6 at 6:04AM CST until December 6 at 11:00AM CST by NWS Paducah KY",
+      "summary": "Alexander, IL; Cape Girardeau, MO; Scott, MO; Stoddard, MO: At 604 AM CST, Scott County Sheriffs office has reported flooding of numerous roads in Scott City. Between 2 and 3 inches of rain have fallen. Additional rainfall amounts up to 1 inch are possible in the warned area. Flash flooding is ongoing or expected to begin shortly. HAZARD...Flash flooding caused by thunderstorms. SOURCE...Law enforcement reported. IMPACT...Flash flooding of small creeks and streams, urban areas, highways, streets and underpasses as well as other poor drainage and low-lying areas. Some locations that will experience flash flooding include... Cape Girardeau, Jackson, Scott City, Chaffee, Oran, Benton, Kelso, Bell City, Delta, Gordonville, Dutchtown, Cape Girardeau Airport, Thebes, Allenville, Commerce, Lambert and East Cape Girardeau. This includes the follo",
+      "observedAt": "2026-12-06T06:04:00-06:00",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T11:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017003",
+          "029031",
+          "029201",
+          "029207"
+        ],
+        "UGC": [
+          "ILC003",
+          "MOC031",
+          "MOC201",
+          "MOC207"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.bd533fcefb33931db51da4600161693ad0ee84c3.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Advisory issued December 6 at 5:53AM CST until December 6 at 8:45AM CST by NWS Paducah KY",
+      "summary": "Massac, IL; Pope, IL; Ballard, KY; Livingston, KY; McCracken, KY: * WHAT...Flooding caused by excessive rainfall continues. * WHERE...Massac County in southern Illinois... Pope County in southern Illinois... Ballard County in western Kentucky... Livingston County in western Kentucky... McCracken County in western Kentucky... * WHEN...Until 845 AM CST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. Dangerous flows over low-water crossings. * ADDITIONAL DETAILS... - At 551 AM CST, Doppler radar indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1 and 2 inches of rain have fallen. - Additional rainfall amounts of 1 to 2 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flood",
+      "observedAt": "2026-12-06T05:53:00-06:00",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T08:45:00-06:00",
+      "severity": "Minor",
+      "geocodes": {
+        "SAME": [
+          "017127",
+          "017151",
+          "021007",
+          "021139",
+          "021145"
+        ],
+        "UGC": [
+          "ILC127",
+          "ILC151",
+          "KYC007",
+          "KYC139",
+          "KYC145"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.f3c76f15dc8aee5d141ce1e28518bbe684231d1e.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Advisory issued December 6 at 5:46AM CST until December 6 at 8:45AM CST by NWS Paducah KY",
+      "summary": "Johnson, IL; Union, IL; Williamson, IL: * WHAT...Urban area and small stream flooding caused by excessive rainfall is expected. * WHERE...Northwestern Johnson County in southern Illinois... Union County in southern Illinois... Williamson County in southern Illinois... * WHEN...Until 845 AM CST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. Some low-water crossings may become impassable. Ponding of water in urban or other areas is occurring or is imminent. * ADDITIONAL DETAILS... - At 545 AM CST, Doppler radar indicated heavy rain due to thunderstorms. This will cause urban and small stream flooding. Between 1 and 2.5 inches of rain have fallen. - Additional rainfall amounts of 1 to 2 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding incl",
+      "observedAt": "2026-12-06T05:46:00-06:00",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T08:45:00-06:00",
+      "severity": "Minor",
+      "geocodes": {
+        "SAME": [
+          "017087",
+          "017181",
+          "017199"
+        ],
+        "UGC": [
+          "ILC087",
+          "ILC181",
+          "ILC199"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.75b29daee2197c5fc469036beb7b526ea47ac7c9.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 6 at 6:14AM CST by NWS Green Bay WI",
+      "summary": "Outagamie; Brown; Winnebago; Calumet: Visibilities have been gradually deteriorating over the Fox Valley down to 1/4 mile during the last 1 to 3 hours. Surrounding observations suggest the fog, in mist and drizzle, is patchy. Nonetheless, motorists should remain alert for sudden changes in visibility over the Fox Valley. Improvements to the visibility are forecast to occur late this morning.",
+      "observedAt": "2026-12-06T06:14:00-06:00",
+      "retrievedAt": "2026-12-06T12:26:33.453Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-06T10:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055087",
+          "055009",
+          "055139",
+          "055015"
+        ],
+        "UGC": [
+          "WIZ038",
+          "WIZ039",
+          "WIZ048",
+          "WIZ049"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.6c27660699e8574c5e3ce51613f9cdc047f60690.001.1",
@@ -35495,81 +35611,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.257d216bc579990141551d2537c68c040030cf2b.001.1",
-      "sourceId": "nws-wi",
-      "title": "Beach Hazards Statement issued September 21 at 12:28PM CDT until September 23 at 7:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Sheboygan; Ozaukee; Milwaukee; Racine; Kenosha: * WHAT...Life threatening waves of 4 to 8 feet and dangerous currents are expected. * WHERE...Sheboygan, Ozaukee, Milwaukee, Racine and Kenosha Counties. * WHEN...Through early Wednesday evening. * IMPACTS...Dangerous swimming conditions are expected due to high waves and onshore winds.",
-      "observedAt": "2026-09-21T12:28:00-05:00",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-21T20:30:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055117",
-          "055089",
-          "055079",
-          "055101",
-          "055059"
-        ],
-        "UGC": [
-          "WIZ052",
-          "WIZ060",
-          "WIZ066",
-          "WIZ071",
-          "WIZ072"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-18888",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Hawaii SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Hawaii's demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18888/supplemental-nutrition-assistance-program-state-of-hawaii-snap-demonstration-project",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-18887",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Florida SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Florida's demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18887/supplemental-nutrition-assistance-program-state-of-florida-snap-demonstration-project",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-18886",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Arkansas SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Arkansas' demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18886/supplemental-nutrition-assistance-program-state-of-arkansas-snap-demonstration-project",
-      "ruleStage": "Notice"
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-06T11:22:14.432Z",
+  "collectedAt": "2026-12-06T12:26:33.453Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -99327,7 +99373,7 @@
     },
     {
       "date": "2026-12-06",
-      "asOf": "2026-12-06T11:22:14.433Z",
+      "asOf": "2026-12-06T12:26:33.680Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
