@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-06T00:43:50.709Z",
-      "hash": "f7a80daa22498d99e5766e44e9eb14bf33cfc376eb628247c172cbfaf13d1050",
-      "etag": "W/\"9b3f9d3845faec783899bcd94230d056\"",
-      "count": 1,
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "da1355edd477c1b656e59aba98c807c705a9ce84a2c853e2ada1da9c09d12ffe",
+      "etag": "W/\"cc705d52a6bfad5ccea215f12dc03df4\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-06T00:43:50.709Z",
-      "hash": "eee3ee342ee63069003e9b3a9230bd653c280502c15245ccd024e47c0d84ed87",
-      "etag": "W/\"59d9e403dd13c52a15978429bc2c1d9f\"",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "53d73a0018c218a9b16761d4e2a353e0d67c8d526876708ea8fc4adebc9e0ce2",
+      "etag": "W/\"00838fac2649e06bf7a1d493c9b64c9b\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "hash": "9769621062b339528f98441be81f846034d0c4f66713680d62956eb709a0fa67",
       "etag": "W/\"1f299-xCJaF7rT9KMjscusaBB57qnBMk8\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "hash": "ae395f250f83324e35fc64c4622d654a16646d6e0de9db652c7c74efc796d7e6",
       "etag": "\"1d3986-661d3554f6fd8\"",
       "count": 0,
@@ -75,18 +75,18 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
-      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
-      "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
-      "etag": "W/\"16540-1791226223891-gzip\"",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
+      "etag": "W/\"16539-1791225934719-gzip\"",
       "count": 1,
       "changed": true
     },
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
-      "hash": "79134b24e89967b765cea09083836b6ab3e9caecf6727dd87976bb63e2ae7c26",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "1e21a2103b090ad963d3133bee65a25b35263e1759695d70e1cc0efb9127af29",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
-      "hash": "57c245fbeb9c5bb65f338a4a7891e4ee280c877eca9c281fdfc5d378bba7905e",
-      "etag": "\"1796479868\"",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
+      "hash": "c3b4f1ac555574acf47fd27983d0d6bd674960091b805dc8f47008ebd67d0013",
+      "etag": "\"1796479127\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "hash": "db2ef74dc96dbd85136414f8557ecfd6759dcfb44f78a85f55069f465661bb04",
       "etag": null,
       "count": 0,
@@ -269,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-05T19:22:08.304Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "hash": "922660cb3e625038f7b52e9ac72b08f11e860dfaf64b7f2848bbca64d56f8ea9",
       "etag": null,
       "count": 0,
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:22:05.782Z",
+      "fetchedAt": "2026-12-06T02:26:55.457Z",
       "hash": "e4e4c2ad36f6d53079fbf98362fa09fd0ca419f0079f7cbf4e345b0935f768e2",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,280 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.9e85e76d768e30680d158898b6667e08512c00cc.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 5 at 8:18PM CST until December 6 at 4:00AM CST by NWS Lincoln IL",
+      "summary": "Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...Visibility one quarter to one half mile in dense fog. * WHERE...Portions of east central and southeast Illinois. * WHEN...Until 4 AM CST Sunday. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-05T20:18:00-06:00",
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
+      "sourceId": "nws-il",
+      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
+      "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
+      "observedAt": "2026-12-05T19:54:00-06:00",
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017193",
+          "017199",
+          "017165",
+          "017059",
+          "017181",
+          "017087",
+          "017151",
+          "017069",
+          "017003",
+          "017153",
+          "017127",
+          "018051",
+          "018125",
+          "018129",
+          "018163",
+          "018173",
+          "018147",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "021157",
+          "021035",
+          "021055",
+          "021143",
+          "021221",
+          "021033",
+          "021225",
+          "021233",
+          "021107",
+          "021047",
+          "021101",
+          "021059",
+          "021149",
+          "021177",
+          "021219",
+          "029017",
+          "029031",
+          "029223",
+          "029035",
+          "029181",
+          "029023",
+          "029207",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ083",
+          "ILZ085",
+          "ILZ086",
+          "ILZ087",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ091",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "INZ081",
+          "INZ082",
+          "INZ085",
+          "INZ086",
+          "INZ087",
+          "INZ088",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
+          "KYZ008",
+          "KYZ009",
+          "KYZ010",
+          "KYZ011",
+          "KYZ012",
+          "KYZ013",
+          "KYZ014",
+          "KYZ015",
+          "KYZ016",
+          "KYZ017",
+          "KYZ018",
+          "KYZ019",
+          "KYZ020",
+          "KYZ021",
+          "KYZ022",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107",
+          "MOZ108",
+          "MOZ109",
+          "MOZ110",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
+      "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
+      "observedAt": "2026-12-05T19:54:00-06:00",
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017055",
+          "017065",
+          "017077",
+          "029157"
+        ],
+        "UGC": [
+          "ILZ081",
+          "ILZ082",
+          "ILZ084",
+          "MOZ076"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.4ef62be956bc2b7b1c263090e3fa90c45fbd6b58.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 5 at 6:45PM CST by NWS Lincoln IL",
+      "summary": "Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Patchy dense fog has formed across portions of southeast Illinois. Visibility may fall below one-quarter mile at times through late tonight, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-05T18:45:00-06:00",
+      "retrievedAt": "2026-12-06T02:26:55.457Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.b886a04396ddafd1c8cec68d68662b96b0f7954b.001.1",
       "sourceId": "nws-il",
@@ -772,45 +1046,6 @@
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-05T19:22:08.304Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-05T19:22:08.304Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-05T19:22:08.304Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.64257cd87dc81925e28105317211f4afda6fba33.001.1",
@@ -1189,19 +1424,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-05T12:26:51.640Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.3fcb9dff651ab6e10a505f5341ddaad65f9f5649.001.1",
@@ -35347,111 +35569,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.9b5aa4b907ab1be9b718ea177d393f997ef1ae86.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 7:47PM CDT until September 25 at 12:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Henry, IL; Rock Island, IL: ...The Flood Warning is extended for the following rivers in Illinois... Rock River near Joslin affecting Whiteside, Rock Island and Henry IL Counties. ...The Flood Warning continues for the following rivers in Illinois... Rock River at Moline affecting Rock Island and Henry IL Counties. * WHAT...Moderate flooding is forecast. * WHERE...Rock River at Moline. * WHEN...From Monday evening to late Thursday night. * IMPACTS...At 13.2 feet, Water affects 60th Street south of John Deere Road in Moline and 56th Ave from Green Valley Park 48th St. Water is on Canal Road in Big Island. Smith's Island is affected by flood waters. * ADDITIONAL DETAILS... - At 7:30 PM CDT Sunday the stage was 9.9 feet. - Forecast...The river is expected to rise above flood stage tomorrow evening to a crest of 13.2 feet Tuesday evening. It ",
-      "observedAt": "2026-09-20T19:47:00-05:00",
-      "retrievedAt": "2026-09-21T14:16:57.549Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T20:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017073",
-          "017161"
-        ],
-        "UGC": [
-          "ILC073",
-          "ILC161"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b7169c37789138a85156d5b571a2e61bf3f1859f.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 7:10PM CDT until September 21 at 11:00AM CDT by NWS Chicago IL",
-      "summary": "Lee, IL: * WHAT...Flooding caused by excessive rainfall on the Green River and nearby tributaries continues. * WHERE...Portions of Lee County in north central Illinois... * WHEN...Until 1100 AM CDT Monday. * IMPACTS...Creeks and streams have risen out of their banks. Roads and streets are flooded. Flooding of structures is occurring. High water may be slow to recede from flooded areas. * ADDITIONAL DETAILS... - At 654 PM CDT, emergency management officials reported that flooding was ongoing along the Green River. Multiple structures at and near O'Connell's RV Campground remain surrounded by flood waters as of 700 PM CDT on Sunday, September 20th, and some roads in the area are still flooded as well. - Some locations that will experience flooding include... Amboy. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T19:10:00-05:00",
-      "retrievedAt": "2026-09-21T14:16:57.549Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T11:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017103"
-        ],
-        "UGC": [
-          "ILC103"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.e06ffb7641854d68b5c353b32b438a353657b64a.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 20 at 9:21PM CDT until September 28 at 5:00PM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Saverton. Mississippi River at Winfield. Mississippi River at Hannibal. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...From late Wednesday night to Monday, September 28. * IMPACTS...At 27.2 feet, Silo Park just northwest of Clarksville off Highway 79 begins flooding. * ADDITIONAL DETAILS... - At 9:00 PM CDT Sunday the stage was 18.4 feet. - Forecast...The river is expected to rise above flood stage early Thursday morning to a crest of 27.3 feet Friday evening. It will then fall below flood stage Sunday, Septemb",
-      "observedAt": "2026-09-20T21:21:00-05:00",
-      "retrievedAt": "2026-09-21T14:16:57.549Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T09:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.bf70c75ae5f499c2913346f3511aa0007bbc4ec1.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued September 20 at 9:21PM CDT until September 23 at 10:00AM CDT by NWS Chicago IL",
-      "summary": "Bureau; Putnam; La Salle: ...The Flood Watch continues for the following rivers in Illinois... Illinois River at La Salle affecting La Salle, Putnam and Bureau zones. * WHAT...Flooding is possible. * WHERE...Illinois River from Starved Rock Lock and Dam downstream to confluence with Big Bureau Creek, including the La Salle gauge. * WHEN...From Monday morning to Wednesday morning. * ADDITIONAL DETAILS... - At 8:45 PM CDT Sunday the stage was 16.0 feet. - Forecast...Rises on the river are possible the next few days. The river may reach flood stage. - Flood stage is 20.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-20T21:21:00-05:00",
-      "retrievedAt": "2026-09-21T14:16:57.549Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-21T15:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017011",
-          "017155",
-          "017099"
-        ],
-        "UGC": [
-          "ILZ017",
-          "ILZ018",
-          "ILZ019"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-06T01:21:51.346Z",
+  "collectedAt": "2026-12-06T02:26:55.457Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -99209,7 +99331,7 @@
     },
     {
       "date": "2026-12-06",
-      "asOf": "2026-12-06T01:21:51.346Z",
+      "asOf": "2026-12-06T02:27:08.186Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
