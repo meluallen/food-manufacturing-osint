@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-06T04:23:58.466Z",
-      "hash": "ecc9980956cbeb4ff3a6e9bd13926d8b0546147f589843b5150dc3222502d9cf",
-      "etag": "W/\"6e6b7a34edc74ab43277eec3c468618a\"",
+      "fetchedAt": "2026-12-06T06:30:37.684Z",
+      "hash": "c65299c65455839e5907f63f92fb028984b4578c8ff2c56e67b81e33d79dcd25",
+      "etag": "W/\"3552435249b03685ea54054e35c6e324\"",
       "count": 5,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-06T04:23:58.466Z",
-      "hash": "642cec7e8e44df6355e043c61605732146f7ec54cae422cab9553107e48ee3ed",
-      "etag": "W/\"b49e50889b013b1954409e89332c161f\"",
+      "fetchedAt": "2026-12-06T06:30:37.684Z",
+      "hash": "d209a5d7e0b3f96849b58ed9855a7a0ac048175b1fdad863104e2dfbc491797d",
+      "etag": "W/\"d8bf776b85df4ce601b52f90e55e3a68\"",
       "count": 0,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-06T02:26:55.457Z",
-      "hash": "e4e4c2ad36f6d53079fbf98362fa09fd0ca419f0079f7cbf4e345b0935f768e2",
+      "fetchedAt": "2026-12-06T06:30:37.684Z",
+      "hash": "09c5af7155ebae4ec8c0eea284bb5c2bd393c199bffccf19167be3f7d204c763",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,244 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
+      "sourceId": "nws-il",
+      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
+      "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
+      "observedAt": "2026-12-05T19:54:00-06:00",
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017193",
+          "017199",
+          "017165",
+          "017059",
+          "017181",
+          "017087",
+          "017151",
+          "017069",
+          "017003",
+          "017153",
+          "017127",
+          "018051",
+          "018125",
+          "018129",
+          "018163",
+          "018173",
+          "018147",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "021157",
+          "021035",
+          "021055",
+          "021143",
+          "021221",
+          "021033",
+          "021225",
+          "021233",
+          "021107",
+          "021047",
+          "021101",
+          "021059",
+          "021149",
+          "021177",
+          "021219",
+          "029017",
+          "029031",
+          "029223",
+          "029035",
+          "029181",
+          "029023",
+          "029207",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ083",
+          "ILZ085",
+          "ILZ086",
+          "ILZ087",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ091",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "INZ081",
+          "INZ082",
+          "INZ085",
+          "INZ086",
+          "INZ087",
+          "INZ088",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
+          "KYZ008",
+          "KYZ009",
+          "KYZ010",
+          "KYZ011",
+          "KYZ012",
+          "KYZ013",
+          "KYZ014",
+          "KYZ015",
+          "KYZ016",
+          "KYZ017",
+          "KYZ018",
+          "KYZ019",
+          "KYZ020",
+          "KYZ021",
+          "KYZ022",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107",
+          "MOZ108",
+          "MOZ109",
+          "MOZ110",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
+      "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
+      "observedAt": "2026-12-05T19:54:00-06:00",
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017055",
+          "017065",
+          "017077",
+          "029157"
+        ],
+        "UGC": [
+          "ILZ081",
+          "ILZ082",
+          "ILZ084",
+          "MOZ076"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.3049c769da7650dee18608cb671af7736c8e5e5a.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 5 at 9:49PM CST by NWS Chicago IL",
+      "summary": "Winnebago; Boone; McHenry: Webcams and observations from greater Rockford to western McHenry County indicate areas of fog. Some of the fog is locally dense with visibility of one quarter mile or less in spots. Visibility may improve some overnight, though the timing of improvement is a bit uncertain. Motorists are advised to be alert for rapidly changing visibility. Keep a safe following distance and use low beams when driving in dense fog.",
+      "observedAt": "2026-12-05T21:49:00-06:00",
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T01:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017201",
+          "017007",
+          "017111"
+        ],
+        "UGC": [
+          "ILZ003",
+          "ILZ004",
+          "ILZ005"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.0ac5957ac1bdda4fee28a6ba7c271d54b7d03efe.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 5 at 11:48PM CST by NWS Lincoln IL",
+      "summary": "Edgar: Patchy dense fog has formed across Edgar County in the last couple of hours. Visibility may fall below one-quarter mile at times through 2 AM, leading to potentially hazardous travel conditions. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-05T23:48:00-06:00",
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T02:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017045"
+        ],
+        "UGC": [
+          "ILZ057"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.266e7942e08ec26e653d83f16b9c4a71ccb77658.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 5 at 11:45PM CST until December 6 at 4:00AM CST by NWS Lincoln IL",
+      "summary": "Clark; Crawford; Lawrence: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central and southeast Illinois. * WHEN...Until 4 AM CST Sunday. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-05T23:45:00-06:00",
+      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017023",
+          "017033",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ063",
+          "ILZ068",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -1433,154 +1671,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
-      "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
-      "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T04:23:58.466Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-06T12:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017193",
-          "017199",
-          "017165",
-          "017059",
-          "017181",
-          "017087",
-          "017151",
-          "017069",
-          "017003",
-          "017153",
-          "017127",
-          "018051",
-          "018125",
-          "018129",
-          "018163",
-          "018173",
-          "018147",
-          "021075",
-          "021105",
-          "021039",
-          "021007",
-          "021145",
-          "021083",
-          "021139",
-          "021157",
-          "021035",
-          "021055",
-          "021143",
-          "021221",
-          "021033",
-          "021225",
-          "021233",
-          "021107",
-          "021047",
-          "021101",
-          "021059",
-          "021149",
-          "021177",
-          "021219",
-          "029017",
-          "029031",
-          "029223",
-          "029035",
-          "029181",
-          "029023",
-          "029207",
-          "029201",
-          "029133",
-          "029143"
-        ],
-        "UGC": [
-          "ILZ083",
-          "ILZ085",
-          "ILZ086",
-          "ILZ087",
-          "ILZ088",
-          "ILZ089",
-          "ILZ090",
-          "ILZ091",
-          "ILZ092",
-          "ILZ093",
-          "ILZ094",
-          "INZ081",
-          "INZ082",
-          "INZ085",
-          "INZ086",
-          "INZ087",
-          "INZ088",
-          "KYZ001",
-          "KYZ002",
-          "KYZ003",
-          "KYZ004",
-          "KYZ005",
-          "KYZ006",
-          "KYZ007",
-          "KYZ008",
-          "KYZ009",
-          "KYZ010",
-          "KYZ011",
-          "KYZ012",
-          "KYZ013",
-          "KYZ014",
-          "KYZ015",
-          "KYZ016",
-          "KYZ017",
-          "KYZ018",
-          "KYZ019",
-          "KYZ020",
-          "KYZ021",
-          "KYZ022",
-          "MOZ086",
-          "MOZ087",
-          "MOZ100",
-          "MOZ107",
-          "MOZ108",
-          "MOZ109",
-          "MOZ110",
-          "MOZ111",
-          "MOZ112",
-          "MOZ114"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
-      "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
-      "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T04:23:58.466Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-06T12:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017055",
-          "017065",
-          "017077",
-          "029157"
-        ],
-        "UGC": [
-          "ILZ081",
-          "ILZ082",
-          "ILZ084",
-          "MOZ076"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4ef62be956bc2b7b1c263090e3fa90c45fbd6b58.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 5 at 6:45PM CST by NWS Lincoln IL",
@@ -1613,33 +1703,6 @@
           "ILZ071",
           "ILZ072",
           "ILZ073"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.3049c769da7650dee18608cb671af7736c8e5e5a.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 5 at 9:49PM CST by NWS Chicago IL",
-      "summary": "Winnebago; Boone; McHenry: Webcams and observations from greater Rockford to western McHenry County indicate areas of fog. Some of the fog is locally dense with visibility of one quarter mile or less in spots. Visibility may improve some overnight, though the timing of improvement is a bit uncertain. Motorists are advised to be alert for rapidly changing visibility. Keep a safe following distance and use low beams when driving in dense fog.",
-      "observedAt": "2026-12-05T21:49:00-06:00",
-      "retrievedAt": "2026-12-06T04:23:58.466Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-06T01:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017201",
-          "017007",
-          "017111"
-        ],
-        "UGC": [
-          "ILZ003",
-          "ILZ004",
-          "ILZ005"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -1814,19 +1877,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-05T23:22:05.782Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.64257cd87dc81925e28105317211f4afda6fba33.001.1",
@@ -35428,59 +35478,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a4964a7b411580b5d52b38cac5d212c1bfc696ea.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 21 at 3:43PM CDT until September 25 at 11:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning is extended for the following rivers in Wisconsin... Root River Canal At Raymond affecting Racine County. ...The Flood Warning continues for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Friday morning. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 3:00 PM CDT Monday the stage was 12.2 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 3:00 PM CDT M",
-      "observedAt": "2026-09-21T15:43:00-05:00",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T03:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.c4da5c00c21fcc60982ff087b27b64a6fcaeaeb1.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 21 at 3:05PM CDT until September 22 at 7:00AM CDT by NWS Chicago IL",
-      "summary": "La Salle, IL: ...The Flood Warning continues for the following rivers in Illinois... Fox River at Dayton affecting La Salle County. For the Fox River (Illinois)...including Dayton...Minor flooding is occurring. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River from Millington downstream to confluence with the Illinois River, including the Dayton gauge. * WHEN...Until Tuesday morning. * IMPACTS...At 12.0 feet, Water overflows low-lying banks in Wedron and Sheridan. * ADDITIONAL DETAILS... - At 2:45 PM CDT Monday the stage was 12.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 2:45 PM CDT Monday was 12.7 feet. - Forecast...The river is expected to fall below flood stage tonight. - Flood stage is 12.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-21T15:05:00-05:00",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T07:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017099"
-        ],
-        "UGC": [
-          "ILC099"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 40,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-06T05:22:44.957Z",
+  "collectedAt": "2026-12-06T06:30:37.684Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -99238,7 +99240,7 @@
     },
     {
       "date": "2026-12-06",
-      "asOf": "2026-12-06T05:23:04.570Z",
+      "asOf": "2026-12-06T06:30:38.228Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
