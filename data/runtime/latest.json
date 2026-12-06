@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-06T08:24:15.624Z",
-      "hash": "3cd39a45104aa254e69b720aca0ad30cd5410268f304577d5f904ee0b4b92848",
-      "etag": "W/\"a1b08a1b3ed94e9b0ca75620c6d5ae77\"",
-      "count": 3,
+      "fetchedAt": "2026-12-06T10:22:46.658Z",
+      "hash": "0307184fb51017b254646d638e84034d9d0f169376987e75d921aa6c54afd2d5",
+      "etag": "W/\"a07dd235a73ebf64a5827305ba67288d\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-06T08:24:15.624Z",
-      "hash": "2dc4b943979d6164ccb4e7b67798a8fc8b98eeb78a565f0664805edfe0590517",
-      "etag": "W/\"6513a0be8c125f675ab2e222f237e896\"",
+      "fetchedAt": "2026-12-06T10:22:46.658Z",
+      "hash": "588e965897152dfc6780c4397ffb8bd182471829d745bc2eb78c20547a1dccbe",
+      "etag": "W/\"0ca5c6f7c29621839ececc3600faa222\"",
       "count": 1,
       "changed": true
     },
@@ -552,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-06T06:30:37.684Z",
-      "hash": "09c5af7155ebae4ec8c0eea284bb5c2bd393c199bffccf19167be3f7d204c763",
+      "fetchedAt": "2026-12-06T10:22:46.658Z",
+      "hash": "66894ad8c683104d6a5819555a6b65ad580e5b12f34f512dbb096b84815751f6",
       "etag": null,
       "count": 1,
       "changed": true
@@ -642,64 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T09:22:47.574Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T09:22:47.574Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T09:22:47.574Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T09:22:47.574Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
       "sourceId": "nws-il",
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -818,7 +766,7 @@
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -842,43 +790,12 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.fb25bc5a64ed2e44ed38ddb6686a56a180a0e780.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 6 at 1:29AM CST by NWS Quad Cities IA IL",
-      "summary": "Buchanan; Delaware; Dubuque; Jo Daviess; Stephenson: Webcams and observations indicate fog along the Highway 20 corridor from Independence to Freeport. Some of the fog is dense, reducing visibilities to around a quarter mile. Some improvement may occur prior to daybreak, as rain begins to overspread the area. Until then, if you are planning to travel early this morning along and north of the Highway 20 corridor be prepared to encounter fog and reduced visibility. Use low beams, reduce speed, and give yourself extra braking distance.",
-      "observedAt": "2026-12-06T01:29:00-06:00",
-      "retrievedAt": "2026-12-06T08:24:15.624Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-06T04:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019019",
-          "019055",
-          "019061",
-          "017085",
-          "017177"
-        ],
-        "UGC": [
-          "IAZ040",
-          "IAZ041",
-          "IAZ042",
-          "ILZ001",
-          "ILZ002"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.260308326b3836225817eebabac17bca00b82145.001.1",
       "sourceId": "nws-wi",
       "title": "Dense Fog Advisory issued December 6 at 1:05AM CST until December 6 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
       "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee; Iowa; Dane; Jefferson; Waukesha; Milwaukee; Lafayette; Green; Rock; Walworth; Racine; Kenosha: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central, south central, and southeast Wisconsin. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
       "observedAt": "2026-12-06T01:05:00-06:00",
-      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -934,6 +851,162 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.bc56fb21cb31059af45a15cf79f22a176fea748c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 6 at 4:06AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Jo Daviess: Webcams and observations indicate fog continuing along portions of the U.S. Highway 20 corridor. Some of the fog is dense, particularly around Dubuque, reducing visibilities to around a quarter mile. When encountering dense fog use low beams, reduce speed, and allow for extra braking distance. Visibility will likely improve above 1 mile by around daybreak, as rain overspreads the area.",
+      "observedAt": "2026-12-06T04:06:00-06:00",
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T07:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "017085"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "ILZ001"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.6c27660699e8574c5e3ce51613f9cdc047f60690.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Advisory issued December 6 at 3:52AM CST until December 6 at 6:45AM CST by NWS Paducah KY",
+      "summary": "Massac, IL; Pope, IL; Ballard, KY; Livingston, KY; McCracken, KY: * WHAT...Flooding caused by excessive rainfall is expected. * WHERE...Massac County in southern Illinois... Pope County in southern Illinois... Ballard County in western Kentucky... Livingston County in western Kentucky... McCracken County in western Kentucky... * WHEN...Until 645 AM CST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. Dangerous flows over low-water crossings. * ADDITIONAL DETAILS... - At 352 AM CST, Doppler radar indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1 and 2 inches of rain have fallen. - Additional rainfall amounts of 2 to 3 inches are expected over the area. This additional rain will result in minor flooding.",
+      "observedAt": "2026-12-06T03:52:00-06:00",
+      "retrievedAt": "2026-12-06T10:22:46.658Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T06:45:00-06:00",
+      "severity": "Minor",
+      "geocodes": {
+        "SAME": [
+          "017127",
+          "017151",
+          "021007",
+          "021139",
+          "021145"
+        ],
+        "UGC": [
+          "ILC127",
+          "ILC151",
+          "KYC007",
+          "KYC139",
+          "KYC145"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T09:22:47.574Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T09:22:47.574Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T09:22:47.574Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-06T09:22:47.574Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.fb25bc5a64ed2e44ed38ddb6686a56a180a0e780.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 6 at 1:29AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Jo Daviess; Stephenson: Webcams and observations indicate fog along the Highway 20 corridor from Independence to Freeport. Some of the fog is dense, reducing visibilities to around a quarter mile. Some improvement may occur prior to daybreak, as rain begins to overspread the area. Until then, if you are planning to travel early this morning along and north of the Highway 20 corridor be prepared to encounter fog and reduced visibility. Use low beams, reduce speed, and give yourself extra braking distance.",
+      "observedAt": "2026-12-06T01:29:00-06:00",
+      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "017085",
+          "017177"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "ILZ001",
+          "ILZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.3049c769da7650dee18608cb671af7736c8e5e5a.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 5 at 9:49PM CST by NWS Chicago IL",
@@ -959,19 +1032,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T06:30:37.684Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.0ac5957ac1bdda4fee28a6ba7c271d54b7d03efe.001.1",
@@ -35505,37 +35565,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18886/supplemental-nutrition-assistance-program-state-of-arkansas-snap-demonstration-project",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-18885",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Texas SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Texas' demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18885/supplemental-nutrition-assistance-program-state-of-texas-snap-demonstration-project",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-18884",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Missouri SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Missouri's demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18884/supplemental-nutrition-assistance-program-state-of-missouri-snap-demonstration-project",
-      "ruleStage": "Notice"
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-06T09:22:47.574Z",
+  "collectedAt": "2026-12-06T10:22:46.658Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -99293,7 +99327,7 @@
     },
     {
       "date": "2026-12-06",
-      "asOf": "2026-12-06T09:22:53.183Z",
+      "asOf": "2026-12-06T10:22:46.965Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
