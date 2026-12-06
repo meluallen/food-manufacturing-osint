@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-06T06:30:37.684Z",
-      "hash": "c65299c65455839e5907f63f92fb028984b4578c8ff2c56e67b81e33d79dcd25",
-      "etag": "W/\"3552435249b03685ea54054e35c6e324\"",
-      "count": 5,
+      "fetchedAt": "2026-12-06T08:24:15.624Z",
+      "hash": "3cd39a45104aa254e69b720aca0ad30cd5410268f304577d5f904ee0b4b92848",
+      "etag": "W/\"a1b08a1b3ed94e9b0ca75620c6d5ae77\"",
+      "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-06T06:30:37.684Z",
-      "hash": "d209a5d7e0b3f96849b58ed9855a7a0ac048175b1fdad863104e2dfbc491797d",
-      "etag": "W/\"d8bf776b85df4ce601b52f90e55e3a68\"",
-      "count": 0,
+      "fetchedAt": "2026-12-06T08:24:15.624Z",
+      "hash": "2dc4b943979d6164ccb4e7b67798a8fc8b98eeb78a565f0664805edfe0590517",
+      "etag": "W/\"6513a0be8c125f675ab2e222f237e896\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -647,7 +647,7 @@
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "White; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...All of west Kentucky and southwest Indiana, as well as, portions of southeast Missouri and southern Illinois generally along and north of Interstate 64. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone location",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "retrievedAt": "2026-12-06T08:24:15.624Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -766,7 +766,7 @@
       "title": "Flood Watch issued December 5 at 7:54PM CST until December 6 at 12:00PM CST by NWS Paducah KY",
       "summary": "Franklin; Hamilton; Jackson; Perry: * WHAT...Flash flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Illinois, including the following areas, Franklin, Hamilton and Jackson and southeast Missouri, including the following area, Perry MO. * WHEN...Through Sunday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. * ADDITIONAL DETAILS... - Widespread thunderstorms with torrential rain are expected to sweep northeastward across the region through Sunday morning. Extreme rainfall rates of greater than 2 inches per hour could overwhelm drainage systems, resulting in flash flooding. Rainfall totals of 2 to 4 inches are expected, with some locally higher amounts possible.",
       "observedAt": "2026-12-05T19:54:00-06:00",
-      "retrievedAt": "2026-12-06T06:30:37.684Z",
+      "retrievedAt": "2026-12-06T08:24:15.624Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -785,6 +785,98 @@
           "ILZ082",
           "ILZ084",
           "MOZ076"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.fb25bc5a64ed2e44ed38ddb6686a56a180a0e780.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 6 at 1:29AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Jo Daviess; Stephenson: Webcams and observations indicate fog along the Highway 20 corridor from Independence to Freeport. Some of the fog is dense, reducing visibilities to around a quarter mile. Some improvement may occur prior to daybreak, as rain begins to overspread the area. Until then, if you are planning to travel early this morning along and north of the Highway 20 corridor be prepared to encounter fog and reduced visibility. Use low beams, reduce speed, and give yourself extra braking distance.",
+      "observedAt": "2026-12-06T01:29:00-06:00",
+      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-06T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "017085",
+          "017177"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "ILZ001",
+          "ILZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.260308326b3836225817eebabac17bca00b82145.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 6 at 1:05AM CST until December 6 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee; Iowa; Dane; Jefferson; Waukesha; Milwaukee; Lafayette; Green; Rock; Walworth; Racine; Kenosha: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central, south central, and southeast Wisconsin. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-06T01:05:00-06:00",
+      "retrievedAt": "2026-12-06T08:24:15.624Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-06T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055039",
+          "055117",
+          "055111",
+          "055021",
+          "055027",
+          "055131",
+          "055089",
+          "055049",
+          "055025",
+          "055055",
+          "055133",
+          "055079",
+          "055065",
+          "055045",
+          "055105",
+          "055127",
+          "055101",
+          "055059"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ051",
+          "WIZ052",
+          "WIZ056",
+          "WIZ057",
+          "WIZ058",
+          "WIZ059",
+          "WIZ060",
+          "WIZ062",
+          "WIZ063",
+          "WIZ064",
+          "WIZ065",
+          "WIZ066",
+          "WIZ067",
+          "WIZ068",
+          "WIZ069",
+          "WIZ070",
+          "WIZ071",
+          "WIZ072"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35439,50 +35531,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18884/supplemental-nutrition-assistance-program-state-of-missouri-snap-demonstration-project",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-18882",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Wyoming SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Wyoming's demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18882/supplemental-nutrition-assistance-program-state-of-wyoming-snap-demonstration-project",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.9b7c11ce9585db62481d1522fbb56691cc848967.001.1",
-      "sourceId": "nws-il",
-      "title": "Beach Hazards Statement issued September 21 at 4:09PM CDT until September 23 at 7:00PM CDT by NWS Chicago IL",
-      "summary": "Lake; Northern Cook; Central Cook: * WHAT...High wave action and dangerous currents expected at Lake Michigan beaches. Waves 5 to 8 ft expected. * WHERE...Lake IL, Northern Cook, and Central Cook Counties. * WHEN...Through Wednesday evening. * IMPACTS...Swimming conditions will be life threatening, especially for inexperienced swimmers.",
-      "observedAt": "2026-09-21T16:09:00-05:00",
-      "retrievedAt": "2026-09-21T23:21:04.497Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T00:15:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "017031"
-        ],
-        "UGC": [
-          "ILZ006",
-          "ILZ103",
-          "ILZ104"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-06T07:22:50.622Z",
+  "collectedAt": "2026-12-06T08:24:15.624Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -99240,7 +99293,7 @@
     },
     {
       "date": "2026-12-06",
-      "asOf": "2026-12-06T07:22:50.623Z",
+      "asOf": "2026-12-06T08:24:15.904Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
