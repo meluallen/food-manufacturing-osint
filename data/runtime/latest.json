@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-07T01:23:34.412Z",
-      "hash": "a6c1d49028d85c3910f95827412a9f17aee6dc416758587a2c1a62cd79479a1d",
+      "fetchedAt": "2026-12-07T04:27:19.163Z",
+      "hash": "b9059bd323b6d782360af91a59fd6b62d852c1773663c3f08266f7e723778bd6",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,19 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-07T04:27:19.163Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.8c1564dede87995e720975d49b872bda0ef4f58f.002.1",
       "sourceId": "nws-il",
@@ -955,19 +968,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-06T22:22:03.092Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1",
@@ -35673,9 +35673,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 2,
+  "attempted": 1,
   "remaining": 0,
-  "collectedAt": "2026-12-07T03:28:15.236Z",
+  "collectedAt": "2026-12-07T04:27:19.163Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -100224,7 +100224,7 @@
     },
     {
       "date": "2026-12-07",
-      "asOf": "2026-12-07T03:28:15.739Z",
+      "asOf": "2026-12-07T04:27:19.453Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
