@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-10T12:35:34.301Z",
-      "hash": "9dab457d72672590199d8dae19c3c88a69696ca85318c702560ab18ab7eea701",
-      "etag": "W/\"df1e3433d216cae62b0423eda04ec1ff\"",
+      "fetchedAt": "2026-12-10T14:27:06.690Z",
+      "hash": "e28170e803cc24bd8526bcc61e388323447102976b5f40ce7b0411abde998d54",
+      "etag": "W/\"8787ea21eaee3088a86a8ded746b70e4\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-10T12:35:34.301Z",
-      "hash": "084f47777c64d087feb50f6d7e6d90b1749024e578080c4a9c1c8362936e1b23",
-      "etag": "W/\"7fb0b49088ee1a96dbc335ee72ec5512\"",
-      "count": 0,
+      "fetchedAt": "2026-12-10T14:27:06.690Z",
+      "hash": "ce04debf126ac8ad901fac8d56a2b4c0f8c6e26a335edfedb590da1be0868aa6",
+      "etag": "W/\"795406bd2c2a8754d8e4141562be57f3\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -641,6 +641,76 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.df8bc5f081901b89595464a799cb4936f8934a6c.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 10 at 7:56AM CST by NWS Green Bay WI",
+      "summary": "Kewaunee; Manitowoc: A narrow band of light freezing rain and rain will move east across Manitowoc and Kewaunee counties this morning, possibly mixed with a little snow at times. The precipitation should exit the area between 9 AM and 10 AM. Spotty stretches of icy roads are possible through 10 AM. Motorists should slow down and allow extra time to reach your destination.",
+      "observedAt": "2026-12-10T07:56:00-06:00",
+      "retrievedAt": "2026-12-10T14:27:06.690Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-10T10:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055061",
+          "055071"
+        ],
+        "UGC": [
+          "WIZ040",
+          "WIZ050"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.252c86c41da178e661fdbab4a4086f10522a4937.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 10 at 7:42AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Fond Du Lac; Sheboygan; Dodge; Washington; Ozaukee; Dane; Jefferson; Waukesha; Lafayette; Green; Rock; Walworth: A narrow band of light freezing rain and rain will move east to southeast across portions of south central and southeast Wisconsin this morning. Spotty stretches of icy roads are possible through 10 AM CST. Motorists should slow down and drive defensively.",
+      "observedAt": "2026-12-10T07:42:00-06:00",
+      "retrievedAt": "2026-12-10T14:27:06.690Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-10T09:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055039",
+          "055117",
+          "055027",
+          "055131",
+          "055089",
+          "055025",
+          "055055",
+          "055133",
+          "055065",
+          "055045",
+          "055105",
+          "055127"
+        ],
+        "UGC": [
+          "WIZ051",
+          "WIZ052",
+          "WIZ058",
+          "WIZ059",
+          "WIZ060",
+          "WIZ063",
+          "WIZ064",
+          "WIZ065",
+          "WIZ067",
+          "WIZ068",
+          "WIZ069",
+          "WIZ070"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-ilx-outlook:page-change",
       "sourceId": "nws-ilx-outlook",
@@ -35125,41 +35195,11 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-06-25",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1252-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class I: Whole Foods Spicy Guacamole Dip, Keep Refrigerated. Packed in various sized clear plastic containers. Product is weighed and a finished product label is applied. Products contain the following PLU Cods located under label bar code:",
-      "summary": "WFM Purchasing, LP: Salsa and Guacamole products were made with jalapenos that may be contaminated with Salmonella.. Distribution: AR, IA, IL, IN, KY, LA, MI, MN, MO, OH, OK, TX, WI",
-      "observedAt": "2026-08-26",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-08-07",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1231-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class II: Protein Cereal Cocoa Crunch. Shelf stable, ready to eat cereal product. 25-year shelf life, metalized poly pillow pouch. Net wt.8.9 oz (252g). 1 pillow pouch per kit. Nutrient, 110 Woodland Ave Reno, NV 89523. No UPC Not for indiv",
-      "summary": "Nutrient Foods, LLC: Soy not declared in the contains statement.. Distribution: Product was distributed to the following states: FL, IN, MD, MA, MO, NJ, NC, OK, PA, and TX.",
-      "observedAt": "2026-08-26",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-08-03",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-10T13:27:20.379Z",
+  "collectedAt": "2026-12-10T14:27:06.690Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -102081,7 +102121,7 @@
     },
     {
       "date": "2026-12-10",
-      "asOf": "2026-12-10T13:27:20.381Z",
+      "asOf": "2026-12-10T14:27:06.971Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
