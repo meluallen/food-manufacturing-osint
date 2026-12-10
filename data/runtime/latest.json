@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-10T18:30:04.723Z",
-      "hash": "f2969bc5351fb4d84e1ddc092db521ff5d3461f7fc977cbf4fad9731b0d4500d",
-      "etag": "W/\"47d975d7aac9e4dede698befaec39b11\"",
+      "fetchedAt": "2026-12-10T20:24:38.460Z",
+      "hash": "bb74f8852b52b963c7031c75388500d15ba2473106ad3680ae5e40026b30bd22",
+      "etag": "W/\"a38109e18e2abd52c0068a65706172a3\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-10T18:30:04.723Z",
-      "hash": "e982c679e916b12d6c47658591df77af7a6d46a517b20f329a7876ab812f06b9",
-      "etag": "W/\"e04ecd4239cb1b0101882dcf67568887\"",
+      "fetchedAt": "2026-12-10T20:24:38.460Z",
+      "hash": "84d287d4cf38e6319e28f68a225386d7ea78cb1fc5705709c0285c8557bdbfae",
+      "etag": "W/\"03618059ba313c73df7fbbc68f44b455\"",
       "count": 0,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-10T16:26:06.239Z",
-      "hash": "c6c488c78758f161284c72e15753468b6d6b6a4cd212e9cd2e4be32f2ac7aa5d",
+      "fetchedAt": "2026-12-10T20:24:38.460Z",
+      "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,19 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-10T20:24:38.460Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -1438,19 +1451,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-10T12:35:34.301Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "ustr:page-change",
@@ -35191,9 +35191,9 @@
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-10T19:24:19.281Z",
+  "collectedAt": "2026-12-10T20:24:38.460Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -102115,7 +102115,7 @@
     },
     {
       "date": "2026-12-10",
-      "asOf": "2026-12-10T19:24:19.282Z",
+      "asOf": "2026-12-10T20:24:38.875Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
