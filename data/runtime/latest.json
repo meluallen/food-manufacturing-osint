@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-11T08:30:33.083Z",
-      "hash": "823aaf11260e87e29857336e1614fa76359ffad2951c6de69b0e20c44bc9fae3",
-      "etag": "W/\"965c021d75f236401af93808eb1f7f0f\"",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
+      "hash": "f0b132bc6dc295d4c4fcc6574388e964239738015b8a92abccbc262256550ee4",
+      "etag": "W/\"00bedb70232a852c2a1eeaa7e70df286\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-11T08:30:33.083Z",
-      "hash": "0c3bd92b04141ade39fecac91be22cabf7f7d52a6dd5ebd74a06bac8c41e6524",
-      "etag": "W/\"8d4eb692a15ab0885f646674646b23e1\"",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
+      "hash": "a1eaf84f2913612a932d75e3804ea8230d2992731dc93c0159695083b409765b",
+      "etag": "W/\"8a88827ba89aef30fb1724ac3330e1f7\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "553a8d367a13b9b1d11092f161ec4095776906c23679188ee27ebde37514a0f3",
       "etag": "W/\"1faaa-AHjXTu3PdQ6GdRKW3i35UBEZRBg\"",
       "count": 60,
@@ -48,11 +48,11 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "3753f7a53e2c032812b82e8ba137e4be7b97785ac9fa0c7f10cc93a9c2efd97f",
       "etag": "\"1d8914-6624db2e42178\"",
-      "count": 46,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "drought",
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
       "count": 0,
@@ -84,11 +84,11 @@
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
       "etag": "W/\"16540-1791226223891-gzip\"",
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
-      "hash": "94baf7251e997c13ab89da7f4e362f197358ddc54c20aa19257fe17053c156aa",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
+      "hash": "f785a5cfc55bc511e3685ef6b348e6cc4553b3c792b1b77512e3a7b88c13d5c0",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
-      "hash": "e6e408fbb48afca468cbd3fea4ed9d0d4db8365d5f40b11a672cbf70c0319af8",
-      "etag": "\"1796945921\"",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
+      "hash": "203fcdfa018ce428d2c24ecc794a4fb363fb4f7bcc555561fe0d9fa2fe19b522",
+      "etag": "\"1796945595\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "41f7c4baf8d8d59878f03386f0163e670e02c5bf9601656da9639c122dbde267",
       "etag": null,
       "count": 0,
@@ -269,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,11 +534,11 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-11T03:30:51.098Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "31ae67d8f582115d0f5dccb8fa2966c8c77be365f6b4261ea73e27ca5784a98c",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "cisa-ransom",
@@ -552,7 +552,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-11T06:39:55.711Z",
+      "fetchedAt": "2026-12-11T10:26:17.889Z",
       "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
       "count": 0,
@@ -641,6 +641,32 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-11T10:26:17.889Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-11T10:26:17.889Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -1489,32 +1515,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
       "ruleStage": "Rule"
-    },
-    {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-11T03:30:51.098Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-11T03:30:51.098Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "usgs:page-change",
@@ -35177,9 +35177,9 @@
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-11T09:27:51.581Z",
+  "collectedAt": "2026-12-11T10:26:17.889Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -102892,7 +102892,7 @@
     },
     {
       "date": "2026-12-11",
-      "asOf": "2026-12-11T09:27:51.582Z",
+      "asOf": "2026-12-11T10:26:29.403Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
