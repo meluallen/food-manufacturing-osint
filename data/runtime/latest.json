@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-13T16:25:46.596Z",
-      "hash": "7eaa3d0c2bdd8619b715da153ed1ca13289a4d1f992c5850d4c659c214a5b6ef",
-      "etag": "W/\"b121c3c0a4a2c64fcb1de93f1e5fa217\"",
-      "count": 2,
+      "fetchedAt": "2026-12-13T18:28:02.060Z",
+      "hash": "80c7c4f0a37b6eee09d4a497969266aeca8deaeeb97bf94abd37897e71efec03",
+      "etag": "W/\"ee1075f8ef0078a1c05c539683c96456\"",
+      "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-13T16:25:46.596Z",
-      "hash": "12b046318a2a2dbfbe128fcd0720da72e7f762cb011e118588fe207ec3a94d49",
-      "etag": "W/\"964cbb23ea96b02d8a8df060e06bb85e\"",
+      "fetchedAt": "2026-12-13T18:28:02.060Z",
+      "hash": "a321dbfa4e4252c109fb3602cafece36ea08259806de5e940d5c5f14a6840734",
+      "etag": "W/\"a008b9d5c41e7590e2257b8c662eb667\"",
       "count": 0,
       "changed": true
     },
@@ -655,7 +655,7 @@
       "title": "Winter Weather Advisory issued December 13 at 1:44AM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T01:44:00-06:00",
-      "retrievedAt": "2026-12-13T16:25:46.596Z",
+      "retrievedAt": "2026-12-13T18:28:02.060Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -692,6 +692,106 @@
           "ILZ061",
           "ILZ062",
           "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.5692590d6f734a401bf5d0fb43aceeff6f89813f.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
+      "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
+      "observedAt": "2026-12-13T12:13:00-06:00",
+      "retrievedAt": "2026-12-13T18:28:02.060Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T03:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017117",
+          "017135",
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189",
+          "017157",
+          "017083",
+          "017119",
+          "017163",
+          "017133",
+          "029151",
+          "029073",
+          "029183",
+          "029071",
+          "029189",
+          "029510",
+          "029099",
+          "029055",
+          "029221",
+          "029187",
+          "029186",
+          "029093",
+          "029123",
+          "029179"
+        ],
+        "UGC": [
+          "ILZ059",
+          "ILZ060",
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074",
+          "ILZ079",
+          "ILZ099",
+          "ILZ100",
+          "ILZ101",
+          "ILZ102",
+          "MOZ049",
+          "MOZ059",
+          "MOZ061",
+          "MOZ062",
+          "MOZ063",
+          "MOZ064",
+          "MOZ065",
+          "MOZ072",
+          "MOZ073",
+          "MOZ074",
+          "MOZ075",
+          "MOZ084",
+          "MOZ085",
+          "MOZ099"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.5692590d6f734a401bf5d0fb43aceeff6f89813f.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
+      "summary": "Greene; Calhoun; Lincoln: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...In Illinois, Calhoun IL and Greene IL Counties. In Missouri, Lincoln MO County. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
+      "observedAt": "2026-12-13T12:13:00-06:00",
+      "retrievedAt": "2026-12-13T18:28:02.060Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T03:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017061",
+          "017013",
+          "029113"
+        ],
+        "UGC": [
+          "ILZ058",
+          "ILZ098",
+          "MOZ052"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35525,41 +35625,11 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-08-05",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1326-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class II: Bread Pudding with Vanilla Sauce NET WT 13.8 OZ (39g) UPC 7 22515 28044 8 Ukrop's Homestyle Foods, LLC Richmond, VA 23230",
-      "summary": "Ukrop's Homestyle Foods LLC: Foreign object: metal fragments. Distribution: Product was shipped to the following states: KY, NC, VA & WVA.",
-      "observedAt": "2026-09-09",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-07-30",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1309-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class I: THE HAMPTON GROCER brand; Lacnola; SMALL BATCH LACTATION GRANOLA, 8oz, stand up pouches; NUTRIENT DENSE INGREDIENTS + MORINGA; SUPPORTS + PROMOTES HEALTHY LACTATION; INGREDIENTS Organic Gluten Free Oats Organic Maple Syrup Organic ",
-      "summary": "THE HAMPTON GROCER: Product may be contaminated with Salmonella.. Distribution: Nationwide",
-      "observedAt": "2026-09-09",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-08-14",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-13T17:23:30.413Z",
+  "collectedAt": "2026-12-13T18:28:02.060Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -104854,7 +104924,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "2026-12-13T17:23:30.414Z",
+      "asOf": "2026-12-13T18:28:02.605Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
