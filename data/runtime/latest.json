@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-13T14:24:21.729Z",
-      "hash": "bd76a49f7bcc3009bc94faad95c6f23d8e9cf212b80d4f8b52916020e4b30baa",
-      "etag": "W/\"f61dc2623b91de833f032102f30508f4\"",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
+      "hash": "82b67e900873b2b978548be7161b2af0baa73f7dc2d52bc823d2f5181af3070a",
+      "etag": "W/\"ec7816575bd41024d86603f13975b3f4\"",
       "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-13T14:24:21.729Z",
-      "hash": "1aec3d86517d871567978e3b867308c4e28d2c8c9c3f4991710652a0e1cdbb19",
-      "etag": "W/\"5a327e9cbb0362f9a9ac081d3718d2f6\"",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
+      "hash": "6ecbab2e5d9e94f69e1bdc908fd2a4ea6f57a4299fbafc2ae744288cc760d2fd",
+      "etag": "W/\"127995697c79a640852e18dcffe7ea97\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "hash": "553a8d367a13b9b1d11092f161ec4095776906c23679188ee27ebde37514a0f3",
       "etag": "W/\"1faaa-AHjXTu3PdQ6GdRKW3i35UBEZRBg\"",
       "count": 60,
@@ -50,7 +50,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "hash": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
       "etag": "\"1d9073-6626165dd4288\"",
       "count": 0,
@@ -77,22 +77,20 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
-      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
+      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "usgs",
-      "status": "error",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
-      "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
-      "etag": "W/\"16540-1791226223891-gzip\"",
+      "status": "ok",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
+      "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
+      "etag": "W/\"16538-1791226471116-gzip\"",
       "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-13T01:29:36.153Z",
-      "error": "fetch failed"
+      "changed": true
     },
     {
       "sourceId": "ams-dairy",
@@ -147,8 +145,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
-      "hash": "b5cf3a1ff12c983e0f48c01e358b22d216a71e4f39709f0faeb96e09d35a8a65",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
+      "hash": "81875c2a1bb5416ce147e386877ec422503427feeed722b669fb21db2d762e2c",
       "etag": null,
       "count": 1,
       "changed": true
@@ -185,7 +183,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -206,14 +204,12 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "error",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "hash": "2248da74a5692ddbe16687655d12e729c6671174ac2f5808b63bd6d0525c81b1",
       "etag": "\"1797107313\"",
-      "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-13T01:29:36.153Z",
-      "error": "HTTP 401"
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "fda-warning",
@@ -273,7 +269,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "hash": "41f7c4baf8d8d59878f03386f0163e670e02c5bf9601656da9639c122dbde267",
       "etag": null,
       "count": 0,
@@ -281,7 +277,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -546,7 +542,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-13T08:29:36.961Z",
+      "fetchedAt": "2026-12-13T15:24:28.372Z",
       "hash": "d804f894ef95b26e0ccfc37eb5710a2bf452884028ef14d94e900e5f86682ffa",
       "etag": null,
       "count": 0,
@@ -659,7 +655,7 @@
       "title": "Winter Weather Advisory issued December 13 at 1:44AM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T01:44:00-06:00",
-      "retrievedAt": "2026-12-13T14:24:21.729Z",
+      "retrievedAt": "2026-12-13T15:24:28.372Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -706,7 +702,7 @@
       "title": "Winter Weather Advisory issued December 13 at 1:30AM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T01:30:00-06:00",
-      "retrievedAt": "2026-12-13T14:24:21.729Z",
+      "retrievedAt": "2026-12-13T15:24:28.372Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -774,25 +770,12 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T12:32:09.978Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-13T08:29:36.961Z",
+      "retrievedAt": "2026-12-13T15:24:28.372Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Energy / utilities",
@@ -805,12 +788,38 @@
       "title": "National Water Prediction Service - NOAA",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-13T08:29:36.961Z",
+      "retrievedAt": "2026-12-13T15:24:28.372Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Transportation / logistics",
       "sourceUrl": "https://water.noaa.gov/",
       "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T15:24:28.372Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T12:32:09.978Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "ustr:page-change",
@@ -1617,19 +1626,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T01:29:36.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.d1ddd2ecc39ef4806d9a46ae9b06528fe2ad4e4b.002.1",
@@ -35561,9 +35557,9 @@
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 2,
+  "attempted": 12,
   "remaining": 0,
-  "collectedAt": "2026-12-13T14:24:21.729Z",
+  "collectedAt": "2026-12-13T15:24:28.372Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -104858,7 +104854,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "2026-12-13T14:24:21.944Z",
+      "asOf": "2026-12-13T15:24:35.550Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
