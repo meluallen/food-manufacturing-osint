@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-13T00:52:05.700Z",
-      "hash": "de5bfa2b412f4b01ac0fd86861256bc2fc63d43ba42a77fe9a2769e963229058",
-      "etag": "W/\"4f0860bfd1c896f6ebf7107a646261cc\"",
+      "fetchedAt": "2026-12-13T02:31:35.069Z",
+      "hash": "52327d31520ebe2b17c50c117fb5af010a01383d31317713449d3ad1a3da30fb",
+      "etag": "W/\"5b7536c4906106a680b45ab2382a18d0\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-13T00:52:05.700Z",
-      "hash": "944f69156f879b05861845e9a35d460a22106d39acd9744dc51623621b19d8aa",
-      "etag": "W/\"42146fb3d7256555726e46331f5104ab\"",
+      "fetchedAt": "2026-12-13T02:31:35.069Z",
+      "hash": "eaefeec7682df99c62c4f278fae5f6c2bad92409a481e613a3cba36c8225ba5f",
+      "etag": "W/\"d2cf27ccfe7ccbee1ece628f31c978a6\"",
       "count": 1,
       "changed": true
     },
@@ -642,64 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T01:29:36.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T01:29:36.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T01:29:36.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T01:29:36.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.1550fb3ddba36b0cb3ef54c618f608db53ec9ec7.001.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 12 at 12:45PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations of 1 to 3 inches with very localized amounts up to 5 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight Sunday Night to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-12T12:45:00-06:00",
-      "retrievedAt": "2026-12-13T00:52:05.700Z",
+      "retrievedAt": "2026-12-13T02:31:35.069Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -765,6 +713,89 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c555dec821660b08629197e38cca0a1b9958c4b0.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 12 at 8:02PM CST until December 13 at 12:00AM CST by NWS Duluth MN",
+      "summary": "Northern Cook/Northern Lake; Southern Cook/North Shore; Ashland; Iron; Price: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...In Minnesota, Northern Cook and Lake and Southern Cook Counties. In Wisconsin, Price, Ashland, and Iron Counties. * WHEN...Until midnight CST tonight. * IMPACTS...Plan on slippery road conditions.",
+      "observedAt": "2026-12-12T20:02:00-06:00",
+      "retrievedAt": "2026-12-13T02:31:35.069Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-13T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027031",
+          "027075",
+          "055003",
+          "055051",
+          "055099"
+        ],
+        "UGC": [
+          "MNZ012",
+          "MNZ021",
+          "WIZ003",
+          "WIZ004",
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T01:29:36.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T01:29:36.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T01:29:36.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T01:29:36.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-ilx-outlook:page-change",
@@ -35434,26 +35465,11 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-08-07",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1324-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class III: Wonton Specialist Inc. Dumpling Skin, 16 oz - packaged in foam tray overwrapped with clear plastic",
-      "summary": "Wonton Specialists: Undeclared FD&C Red No. 40. Distribution: NY, NJ, PA",
-      "observedAt": "2026-09-09",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-07-28",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-13T01:29:36.153Z",
+  "collectedAt": "2026-12-13T02:31:35.069Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -104748,7 +104764,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "2026-12-13T01:29:47.481Z",
+      "asOf": "2026-12-13T02:31:35.243Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
