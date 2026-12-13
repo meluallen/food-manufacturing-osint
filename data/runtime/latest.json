@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-13T03:31:46.217Z",
-      "hash": "39ada20ff8f1cc804993fe1164be0e2ab8f9a92908e6ded7920b5400474c4338",
-      "etag": "W/\"af7a8d0ee3db67c1e6c6eb49d34420bc\"",
+      "fetchedAt": "2026-12-13T05:25:47.060Z",
+      "hash": "67f0539d13d8e6ddb6377de0ecd25db1bc88977ec3c443a5908c68e5efba1f1a",
+      "etag": "W/\"62d0e4f76f87ce94bd4a64b7c1392357\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-13T03:31:46.217Z",
-      "hash": "50d30248a0ac2a61936207e2580bb510113f34cac54c0eacc13268bef8ecea4d",
-      "etag": "W/\"b0159b627ecc152f6a14724eee18ff3d\"",
-      "count": 1,
+      "fetchedAt": "2026-12-13T05:25:47.060Z",
+      "hash": "151cc0bd85b636c2bf7dc2927c9bfea54e5268601fe1da4cd98417974cd1181f",
+      "etag": "W/\"9b1315e1e8098abe8b0844706e6951ce\"",
+      "count": 0,
       "changed": true
     },
     {
@@ -642,25 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T04:28:37.931Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.1550fb3ddba36b0cb3ef54c618f608db53ec9ec7.001.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 12 at 12:45PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations of 1 to 3 inches with very localized amounts up to 5 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight Sunday Night to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-12T12:45:00-06:00",
-      "retrievedAt": "2026-12-13T03:31:46.217Z",
+      "retrievedAt": "2026-12-13T05:25:47.060Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -726,6 +713,19 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T04:28:37.931Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.c555dec821660b08629197e38cca0a1b9958c4b0.002.1",
@@ -35467,9 +35467,9 @@
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 1,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-13T04:28:37.931Z",
+  "collectedAt": "2026-12-13T05:25:47.060Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -104764,7 +104764,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "2026-12-13T04:28:38.797Z",
+      "asOf": "2026-12-13T05:25:47.271Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
