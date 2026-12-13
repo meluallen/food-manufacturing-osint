@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-13T18:28:02.060Z",
-      "hash": "80c7c4f0a37b6eee09d4a497969266aeca8deaeeb97bf94abd37897e71efec03",
-      "etag": "W/\"ee1075f8ef0078a1c05c539683c96456\"",
+      "fetchedAt": "2026-12-13T20:25:43.476Z",
+      "hash": "159b454c8e0cea2a1342773678e988f5d56901e6ed1012a58046b196688f2ff4",
+      "etag": "W/\"5f30341463a16d28a7900b1cc8c83494\"",
       "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-13T18:28:02.060Z",
-      "hash": "a321dbfa4e4252c109fb3602cafece36ea08259806de5e940d5c5f14a6840734",
-      "etag": "W/\"a008b9d5c41e7590e2257b8c662eb667\"",
+      "fetchedAt": "2026-12-13T20:25:43.476Z",
+      "hash": "843eaabcc94143a2ec7a19e9ae1e1e54e64149398fcb17683c4a8f016fab5c49",
+      "etag": "W/\"b67046ec8f44ea9da4206383d844c2ef\"",
       "count": 0,
       "changed": true
     },
@@ -560,11 +560,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-13T16:25:46.596Z",
-      "hash": "84440c7f65989100fad796507ca50b4e86283fca74fa33d7076513fdb60285d3",
+      "fetchedAt": "2026-12-13T20:25:43.476Z",
+      "hash": "a08c93ab2b168518c19f979e5b6ac45373ca24582a070d4ab937e41abf2b9ee9",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -650,59 +650,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8c2d3750c921a16a1e2b22b7a71e74273ef9929b.001.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 13 at 1:44AM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
-      "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
-      "observedAt": "2026-12-13T01:44:00-06:00",
-      "retrievedAt": "2026-12-13T18:28:02.060Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-13T16:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017147",
-          "017019",
-          "017183",
-          "017167",
-          "017021",
-          "017115",
-          "017139",
-          "017041",
-          "017029",
-          "017045",
-          "017173",
-          "017035",
-          "017049"
-        ],
-        "UGC": [
-          "ILZ044",
-          "ILZ045",
-          "ILZ046",
-          "ILZ051",
-          "ILZ052",
-          "ILZ053",
-          "ILZ054",
-          "ILZ055",
-          "ILZ056",
-          "ILZ057",
-          "ILZ061",
-          "ILZ062",
-          "ILZ066"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.5692590d6f734a401bf5d0fb43aceeff6f89813f.002.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T12:13:00-06:00",
-      "retrievedAt": "2026-12-13T18:28:02.060Z",
+      "retrievedAt": "2026-12-13T20:25:43.476Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -775,7 +728,7 @@
       "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Greene; Calhoun; Lincoln: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...In Illinois, Calhoun IL and Greene IL Counties. In Missouri, Lincoln MO County. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T12:13:00-06:00",
-      "retrievedAt": "2026-12-13T18:28:02.060Z",
+      "retrievedAt": "2026-12-13T20:25:43.476Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -792,6 +745,113 @@
           "ILZ058",
           "ILZ098",
           "MOZ052"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-13T20:25:43.476Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.653aac568b12e650bc6c789836fe060ef474aaa6.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 13 at 12:59PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
+      "observedAt": "2026-12-13T12:59:00-06:00",
+      "retrievedAt": "2026-12-13T20:25:43.476Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.8c2d3750c921a16a1e2b22b7a71e74273ef9929b.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 13 at 1:44AM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
+      "observedAt": "2026-12-13T01:44:00-06:00",
+      "retrievedAt": "2026-12-13T18:28:02.060Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-13T16:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ066"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -907,19 +967,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-13T12:32:09.978Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "ustr:page-change",
@@ -35610,26 +35657,11 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-08-13",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "fda-recalls:H-1328-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class I: Frankie's Organic Plant-Based Puffs Vegan Cheddar, NET WT. 4 oz. (113 g). Product is packaged into flexible plastic bag, UPC 816929000119. Sold wholesale: 12 retail units/ case",
-      "summary": "Marina Del Rey Foods inc.: Product tested positive for undeclared milk.. Distribution: The product can be found at PCC Markets in WA and Earth Fare Stores in FL & SC, as well as select independent retailers in these regions. Frankie's Organic is working with 3 distribution centers that any remaining inventory is removed from distribution (GA, OR).",
-      "observedAt": "2026-09-09",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-08-05",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-13T19:22:49.076Z",
+  "collectedAt": "2026-12-13T20:25:43.476Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -104924,7 +104956,7 @@
     },
     {
       "date": "2026-12-13",
-      "asOf": "2026-12-13T19:22:49.077Z",
+      "asOf": "2026-12-13T20:25:43.873Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
