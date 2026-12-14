@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-14T02:33:00.690Z",
-      "hash": "4976243b78fafa4f4274d58e92f85025e743c0660be7a48a4c701b8a996ff1b4",
-      "etag": "W/\"a6cbc23e55377a25cc04b14138788f32\"",
-      "count": 3,
+      "fetchedAt": "2026-12-14T03:33:41.612Z",
+      "hash": "97962e2443772deec25516e48fe50e877f1e93c004b800f97fd0984d09d94d6f",
+      "etag": "W/\"3bc21cc04cae6a584fa3d036595d50a8\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-14T02:33:00.690Z",
-      "hash": "b7a3d24869cfc53a651d3246a953fd46a8fb6a67844b551c99a283821bcadde2",
-      "etag": "W/\"f2ae6e2c136e5bd98f80cd4986a6b961\"",
+      "fetchedAt": "2026-12-14T03:33:41.612Z",
+      "hash": "1769100b29a1096baaa871a885ec7adbf1644acbdcb2d25a04903805cea697ed",
+      "etag": "W/\"ea5552ef396f7a2cde43969bc53dc506\"",
       "count": 0,
       "changed": true
     },
@@ -655,7 +655,7 @@
       "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Macoupin; Montgomery; Bond; Fayette; Clinton; Marion; Washington; Randolph; Jersey; Madison; St. Clair; Monroe; Osage; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...Portions of south central and southwest Illinois and central, east central, and southeast Missouri. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T12:13:00-06:00",
-      "retrievedAt": "2026-12-14T02:33:00.690Z",
+      "retrievedAt": "2026-12-14T03:33:41.612Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -728,7 +728,7 @@
       "title": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
       "summary": "Greene; Calhoun; Lincoln: * WHAT...Snow expected. Total snow accumulations 1 to 3 inches with locally up to 6 inches. * WHERE...In Illinois, Calhoun IL and Greene IL Counties. In Missouri, Lincoln MO County. * WHEN...From midnight tonight to 6 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T12:13:00-06:00",
-      "retrievedAt": "2026-12-14T02:33:00.690Z",
+      "retrievedAt": "2026-12-14T03:33:41.612Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -755,7 +755,7 @@
       "title": "Winter Weather Advisory issued December 13 at 12:59PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From 3 AM Monday to midnight CST Monday Night. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes.",
       "observedAt": "2026-12-13T12:59:00-06:00",
-      "retrievedAt": "2026-12-14T02:33:00.690Z",
+      "retrievedAt": "2026-12-14T03:33:41.612Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -792,6 +792,43 @@
           "ILZ061",
           "ILZ062",
           "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.91413fc7bf52ef13c4040c1a2acfc5f857845cb0.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 13 at 8:57PM CST until December 14 at 8:00PM CST by NWS Paducah KY",
+      "summary": "Jefferson; Perry; Jackson; Perry; Bollinger; Cape Girardeau; Wayne; Carter: * WHAT...Snow expected. Total snow accumulations 1 to 2 inches with locally up to 3 inches. * WHERE...Portions of southern Illinois and southeast Missouri. * WHEN...From 10 AM to 8 PM CST Monday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute. * ADDITIONAL DETAILS...Temperatures Monday afternoon will fall to 32-34 degrees after rain transitions to snow. Colder and elevated surfaces will be the most vulnerable to snow accumulation.",
+      "observedAt": "2026-12-13T20:57:00-06:00",
+      "retrievedAt": "2026-12-14T03:33:41.612Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017081",
+          "017145",
+          "017077",
+          "029157",
+          "029017",
+          "029031",
+          "029223",
+          "029035"
+        ],
+        "UGC": [
+          "ILZ075",
+          "ILZ080",
+          "ILZ084",
+          "MOZ076",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35642,26 +35679,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "fda-recalls:H-1304-2026",
-      "sourceId": "fda-recalls",
-      "title": "Class III: Prince ITALIAN BREAD; Sesame; NET WEIGHT 8 OZ. (227g); INGREDIENTS: ENRICHED BLEACHED FLOUR (WHEAT FLOUR, MALT BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID, POTASSIUM BROMATE), WATER, YEAST, ",
-      "summary": "Prince Bakery Inc: Sesame is not declared in the ingredient statement but is declared in the statement of identity.. Distribution: New York.",
-      "observedAt": "2026-09-09",
-      "retrievedAt": "2026-09-22T18:58:24.291Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=100",
-      "dateType": "FDA enforcement report date",
-      "recallInitiationDate": "2026-08-13",
-      "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     }
   ],
   "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-14T02:33:00.690Z",
+  "collectedAt": "2026-12-14T03:33:41.612Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -105747,7 +105769,7 @@
     },
     {
       "date": "2026-12-14",
-      "asOf": "2026-12-14T02:33:00.868Z",
+      "asOf": "2026-12-14T03:33:41.916Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
