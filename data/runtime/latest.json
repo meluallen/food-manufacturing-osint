@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-14T18:28:50.153Z",
-      "hash": "76b34094cf1bb6e55c1784fa5c74ab04d64173bfd2ce8b34ac8e802907753c04",
-      "etag": "W/\"45ed99ffd8ea6d5b86e46ec586c2e91c\"",
-      "count": 5,
+      "fetchedAt": "2026-12-14T20:24:56.250Z",
+      "hash": "5296e6c163a6f32719c74e3b09744375a5eb6b65e0efc4cd97886c8dbad21d35",
+      "etag": "W/\"73f291c6a02d1970be3ce554177ea507\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-14T18:28:50.153Z",
-      "hash": "511b16a0fe43944c2bfe9ab6662bc331f4becb84b0e530a1a708cd1ae38a21f7",
-      "etag": "W/\"b26265b25f78c0a2effcc049b3a3ca0c\"",
+      "fetchedAt": "2026-12-14T20:24:56.250Z",
+      "hash": "68877882edbd042be3604fa72f49c91c4ad4bdbe6bb0a3ac380afdb36c74c7e0",
+      "etag": "W/\"1bfbdbe150b2acfc4fd49b76ed003c2a\"",
       "count": 0,
       "changed": true
     },
@@ -644,6 +644,180 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.860d87652c526c32d015fa102bfe7ae3991264b2.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 12:08PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow. Additional snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until midnight CST tonight. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T12:08:00-06:00",
+      "retrievedAt": "2026-12-14T20:24:56.250Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T20:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.ccf15f3552442516bda003d59bac1d26123e98ba.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 11:46AM CST until December 14 at 8:00PM CST by NWS Paducah KY",
+      "summary": "Jefferson; Perry; Jackson; Perry; Bollinger; Cape Girardeau; Wayne; Carter: * WHAT...Rain will transition to snow with 1 to 2 inch accumulations expected. Isolated higher amounts remain possible. * WHERE...Portions of southern Illinois and southeast Missouri, mainly along and north and west of a Mount Vernon, IL to Elsinore, MO line. * WHEN...Until 8 PM CST this evening. * IMPACTS...Plan on slippery road conditions, especially after nightfall. The hazardous conditions will impact the evening commute, and there is black ice potential overnight even after the precipitation ends as temperatures nose-dive into the 20s.",
+      "observedAt": "2026-12-14T11:46:00-06:00",
+      "retrievedAt": "2026-12-14T20:24:56.250Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T20:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017081",
+          "017145",
+          "017077",
+          "029157",
+          "029017",
+          "029031",
+          "029223",
+          "029035"
+        ],
+        "UGC": [
+          "ILZ075",
+          "ILZ080",
+          "ILZ084",
+          "MOZ076",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
+      "summary": "Macoupin; Randolph; Jersey; Madison; St. Clair; Monroe; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Wet snow. Additional snow accumulations up to one inch. * WHERE...Portions of southwest Illinois and east central and southeast Missouri. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T14:20:00-06:00",
+      "retrievedAt": "2026-12-14T20:24:56.250Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T18:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017117",
+          "017157",
+          "017083",
+          "017119",
+          "017163",
+          "017133",
+          "029073",
+          "029183",
+          "029071",
+          "029189",
+          "029510",
+          "029099",
+          "029055",
+          "029221",
+          "029187",
+          "029186",
+          "029093",
+          "029123",
+          "029179"
+        ],
+        "UGC": [
+          "ILZ059",
+          "ILZ079",
+          "ILZ099",
+          "ILZ100",
+          "ILZ101",
+          "ILZ102",
+          "MOZ059",
+          "MOZ061",
+          "MOZ062",
+          "MOZ063",
+          "MOZ064",
+          "MOZ065",
+          "MOZ072",
+          "MOZ073",
+          "MOZ074",
+          "MOZ075",
+          "MOZ084",
+          "MOZ085",
+          "MOZ099"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.003.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 9:00PM CST by NWS St Louis MO",
+      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...A portion of south central Illinois. * WHEN...Until 9 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T14:20:00-06:00",
+      "retrievedAt": "2026-12-14T20:24:56.250Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T21:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017135",
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189"
+        ],
+        "UGC": [
+          "ILZ060",
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -720,88 +894,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
       "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.860d87652c526c32d015fa102bfe7ae3991264b2.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 12:08PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
-      "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow. Additional snow accumulations between 1 and 3 inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until midnight CST tonight. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
-      "observedAt": "2026-12-14T12:08:00-06:00",
-      "retrievedAt": "2026-12-14T18:28:50.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T20:15:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017147",
-          "017019",
-          "017183",
-          "017021",
-          "017115",
-          "017139",
-          "017041",
-          "017029",
-          "017045",
-          "017173",
-          "017035",
-          "017049"
-        ],
-        "UGC": [
-          "ILZ044",
-          "ILZ045",
-          "ILZ046",
-          "ILZ052",
-          "ILZ053",
-          "ILZ054",
-          "ILZ055",
-          "ILZ056",
-          "ILZ057",
-          "ILZ061",
-          "ILZ062",
-          "ILZ066"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.ccf15f3552442516bda003d59bac1d26123e98ba.001.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 11:46AM CST until December 14 at 8:00PM CST by NWS Paducah KY",
-      "summary": "Jefferson; Perry; Jackson; Perry; Bollinger; Cape Girardeau; Wayne; Carter: * WHAT...Rain will transition to snow with 1 to 2 inch accumulations expected. Isolated higher amounts remain possible. * WHERE...Portions of southern Illinois and southeast Missouri, mainly along and north and west of a Mount Vernon, IL to Elsinore, MO line. * WHEN...Until 8 PM CST this evening. * IMPACTS...Plan on slippery road conditions, especially after nightfall. The hazardous conditions will impact the evening commute, and there is black ice potential overnight even after the precipitation ends as temperatures nose-dive into the 20s.",
-      "observedAt": "2026-12-14T11:46:00-06:00",
-      "retrievedAt": "2026-12-14T18:28:50.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T20:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017081",
-          "017145",
-          "017077",
-          "029157",
-          "029017",
-          "029031",
-          "029223",
-          "029035"
-        ],
-        "UGC": [
-          "ILZ075",
-          "ILZ080",
-          "ILZ084",
-          "MOZ076",
-          "MOZ086",
-          "MOZ087",
-          "MOZ100",
-          "MOZ107"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.cfa8e5ea71df3cab78b8e5d8b79d259697066c98.003.1",
@@ -35838,51 +35930,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.464e2d9163c6c1a1c799c5abf96ebd8d04b8991e.001.1",
-      "sourceId": "nws-wi",
-      "title": "Beach Hazards Statement issued September 22 at 2:31PM CDT until September 23 at 12:00AM CDT by NWS Green Bay WI",
-      "summary": "Door; Kewaunee; Manitowoc: * WHAT...High waves and dangerous currents expected. * WHERE...Beaches along Lake Michigan in Door, Kewaunee and Manitowoc Counties. * WHEN...Until midnight CDT tonight. * IMPACTS...Dangerous swimming conditions are expected. Strong currents can pull swimmers into deeper water and high waves can sweep people off piers. * ADDITIONAL DETAILS...Several beaches that will be most susceptible to the dangerous swimming conditions include... Rock Island State Beach, Baileys Harbor beaches and Whitefish Dunes Beach in Door County. Cresent Beach and City of Kewaunee Beach in Kewaunee County. Point Beach, Neshotah Beach and Red Arrow Beach in Manitowoc County.",
-      "observedAt": "2026-09-22T14:31:00-05:00",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-22T22:45:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055029",
-          "055061",
-          "055071"
-        ],
-        "UGC": [
-          "WIZ022",
-          "WIZ040",
-          "WIZ050"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-18893",
-      "sourceId": "federal-register",
-      "title": "Supplemental Nutrition Assistance Program: State of Utah SNAP Demonstration Project",
-      "summary": "This notice invites the public to comment on the State of Utah's demonstration project authorized under section 17(b) of the Food and Nutrition Act of 2008, 7 U.S.C. 2026(b). The Food and Nutrition Administration (FNA) will take appropriate action as necessary in response to comments.",
-      "observedAt": "2026-09-15",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/15/2026-18893/supplemental-nutrition-assistance-program-state-of-utah-snap-demonstration-project",
-      "ruleStage": "Notice"
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-14T19:23:23.688Z",
+  "collectedAt": "2026-12-14T20:24:56.250Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -105968,7 +106020,7 @@
     },
     {
       "date": "2026-12-14",
-      "asOf": "2026-12-14T19:23:23.689Z",
+      "asOf": "2026-12-14T20:24:56.559Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
