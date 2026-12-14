@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-14T20:24:56.250Z",
-      "hash": "5296e6c163a6f32719c74e3b09744375a5eb6b65e0efc4cd97886c8dbad21d35",
-      "etag": "W/\"73f291c6a02d1970be3ce554177ea507\"",
-      "count": 4,
+      "fetchedAt": "2026-12-14T22:25:35.078Z",
+      "hash": "4a2a5129e3777b62936c43757c85b6659a4c345be2e0264a49fccff5f9c44d72",
+      "etag": "W/\"a4acc2a80c1241b869c0e161fdd247d6\"",
+      "count": 6,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-14T20:24:56.250Z",
-      "hash": "68877882edbd042be3604fa72f49c91c4ad4bdbe6bb0a3ac380afdb36c74c7e0",
-      "etag": "W/\"1bfbdbe150b2acfc4fd49b76ed003c2a\"",
+      "fetchedAt": "2026-12-14T22:25:35.078Z",
+      "hash": "4a18ee81698dd99f7552950bfbd2b3155f9acc18bea928aad795c3f247c187e7",
+      "etag": "W/\"35b5e79d1bd947a427ee9b17410eef80\"",
       "count": 0,
       "changed": true
     },
@@ -554,8 +554,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-14T18:28:50.153Z",
-      "hash": "1196d904bf27432457fecb627e2a8329b9c120ee58ab3a05a3599edc56eaa344",
+      "fetchedAt": "2026-12-14T22:25:35.078Z",
+      "hash": "1fefc62bea0ab12c71255bc5793100b5bcd890f0c6f8bfe64201648b2d2d953c",
       "etag": null,
       "count": 1,
       "changed": true
@@ -644,6 +644,267 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
+      "summary": "Macoupin; Randolph; Jersey; Madison; St. Clair; Monroe; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Wet snow. Additional snow accumulations up to one inch. * WHERE...Portions of southwest Illinois and east central and southeast Missouri. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T14:20:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T18:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017117",
+          "017157",
+          "017083",
+          "017119",
+          "017163",
+          "017133",
+          "029073",
+          "029183",
+          "029071",
+          "029189",
+          "029510",
+          "029099",
+          "029055",
+          "029221",
+          "029187",
+          "029186",
+          "029093",
+          "029123",
+          "029179"
+        ],
+        "UGC": [
+          "ILZ059",
+          "ILZ079",
+          "ILZ099",
+          "ILZ100",
+          "ILZ101",
+          "ILZ102",
+          "MOZ059",
+          "MOZ061",
+          "MOZ062",
+          "MOZ063",
+          "MOZ064",
+          "MOZ065",
+          "MOZ072",
+          "MOZ073",
+          "MOZ074",
+          "MOZ075",
+          "MOZ084",
+          "MOZ085",
+          "MOZ099"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.003.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 9:00PM CST by NWS St Louis MO",
+      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...A portion of south central Illinois. * WHEN...Until 9 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T14:20:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T21:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017135",
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189"
+        ],
+        "UGC": [
+          "ILZ060",
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.45248eaaa02f959da9f0cf6255a3b107552a7f96.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 4:00PM CST until December 14 at 10:00PM CST by NWS Lincoln IL",
+      "summary": "Clark; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...Portions of east central and southeast Illinois. * WHEN...Until 10 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T16:00:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T22:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017023",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ063",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.45248eaaa02f959da9f0cf6255a3b107552a7f96.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 4:00PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until midnight CST tonight. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T16:00:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.46286a7713b32052310dc2da296b684d88f83b8e.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 3:24PM CST until December 14 at 8:00PM CST by NWS Paducah KY",
+      "summary": "Wayne; Edwards; Wabash; Franklin; Hamilton; White; Williamson; Saline; Union; Johnson: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...A portion of southern Illinois. * WHEN...Until 8 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T15:24:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T20:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017191",
+          "017047",
+          "017185",
+          "017055",
+          "017065",
+          "017193",
+          "017199",
+          "017165",
+          "017181",
+          "017087"
+        ],
+        "UGC": [
+          "ILZ076",
+          "ILZ077",
+          "ILZ078",
+          "ILZ081",
+          "ILZ082",
+          "ILZ083",
+          "ILZ085",
+          "ILZ086",
+          "ILZ088",
+          "ILZ089"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.46286a7713b32052310dc2da296b684d88f83b8e.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 3:24PM CST until December 14 at 8:00PM CST by NWS Paducah KY",
+      "summary": "Jefferson; Perry; Jackson; Perry; Bollinger; Cape Girardeau; Wayne; Carter: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...Portions of southern Illinois and southeast Missouri. * WHEN...Until 8 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T15:24:00-06:00",
+      "retrievedAt": "2026-12-14T22:25:35.078Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T20:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017081",
+          "017145",
+          "017077",
+          "029157",
+          "029017",
+          "029031",
+          "029223",
+          "029035"
+        ],
+        "UGC": [
+          "ILZ075",
+          "ILZ080",
+          "ILZ084",
+          "MOZ076",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.860d87652c526c32d015fa102bfe7ae3991264b2.002.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 14 at 12:08PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
@@ -726,98 +987,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 6:00PM CST by NWS St Louis MO",
-      "summary": "Macoupin; Randolph; Jersey; Madison; St. Clair; Monroe; Gasconade; St. Charles; Franklin; St. Louis; St. Louis City; Jefferson; Crawford; Washington; St. Francois; Ste. Genevieve; Iron; Madison; Reynolds: * WHAT...Wet snow. Additional snow accumulations up to one inch. * WHERE...Portions of southwest Illinois and east central and southeast Missouri. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
-      "observedAt": "2026-12-14T14:20:00-06:00",
-      "retrievedAt": "2026-12-14T20:24:56.250Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T18:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017117",
-          "017157",
-          "017083",
-          "017119",
-          "017163",
-          "017133",
-          "029073",
-          "029183",
-          "029071",
-          "029189",
-          "029510",
-          "029099",
-          "029055",
-          "029221",
-          "029187",
-          "029186",
-          "029093",
-          "029123",
-          "029179"
-        ],
-        "UGC": [
-          "ILZ059",
-          "ILZ079",
-          "ILZ099",
-          "ILZ100",
-          "ILZ101",
-          "ILZ102",
-          "MOZ059",
-          "MOZ061",
-          "MOZ062",
-          "MOZ063",
-          "MOZ064",
-          "MOZ065",
-          "MOZ072",
-          "MOZ073",
-          "MOZ074",
-          "MOZ075",
-          "MOZ084",
-          "MOZ085",
-          "MOZ099"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b21b018ecb1ce1ea92ab793e8f33291c7a4aac53.003.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 2:20PM CST until December 14 at 9:00PM CST by NWS St Louis MO",
-      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...A portion of south central Illinois. * WHEN...Until 9 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
-      "observedAt": "2026-12-14T14:20:00-06:00",
-      "retrievedAt": "2026-12-14T20:24:56.250Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T21:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017135",
-          "017005",
-          "017051",
-          "017027",
-          "017121",
-          "017189"
-        ],
-        "UGC": [
-          "ILZ060",
-          "ILZ064",
-          "ILZ065",
-          "ILZ069",
-          "ILZ070",
-          "ILZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -855,19 +1024,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-14T18:28:50.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "river:page-change",
@@ -35819,122 +35975,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.f806029b7240c9febd44850da6a41c6671ce45a0.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 10:18AM CDT until September 26 at 10:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning is extended for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Saturday morning. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 10:00 AM CDT Tuesday the stage was 12.3 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:00 AM CDT Tuesday was 12.4 feet. - Forecast...The river is expected to fall below flood stage early Saturday morning and continue f",
-      "observedAt": "2026-09-22T10:18:00-05:00",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T22:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.411eea752c3dcb759714d389588d8e7e03e872d6.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued September 22 at 1:04PM CDT until September 23 at 8:00AM CDT by NWS Duluth MN",
-      "summary": "Douglas; Bayfield; Ashland; Iron; Washburn; Sawyer; Price: * WHAT...Temperatures as low as 34 will result in frost formation. * WHERE...Price, Ashland, Bayfield, Douglas, Iron, Sawyer, and Washburn Counties. * WHEN...From 1 AM to 8 AM CDT Wednesday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered. * ADDITIONAL DETAILS...The best chances for frost will be in inland areas away from Lake Superior.",
-      "observedAt": "2026-09-22T13:04:00-05:00",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-23T01:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055031",
-          "055007",
-          "055003",
-          "055051",
-          "055129",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "WIZ001",
-          "WIZ002",
-          "WIZ003",
-          "WIZ004",
-          "WIZ007",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.f806029b7240c9febd44850da6a41c6671ce45a0.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 22 at 10:18AM CDT until September 26 at 10:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning is extended for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Saturday morning. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 10:00 AM CDT Tuesday the stage was 12.3 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:00 AM CDT Tuesday was 12.4 feet. - Forecast...The river is expected to fall below flood stage early Saturday morning and continue f",
-      "observedAt": "2026-09-22T10:18:00-05:00",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-22T22:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.29741b402bc4e134174211b962df8729388058d1.001.1",
-      "sourceId": "nws-il",
-      "title": "Beach Hazards Statement issued September 22 at 2:48PM CDT until September 23 at 7:00PM CDT by NWS Chicago IL",
-      "summary": "Lake; Northern Cook; Central Cook: * WHAT...High waves of 4 to 7 feet and dangerous currents occurring and expected at Lake Michigan beaches. * WHERE...Lake IL, Northern Cook and Central Cook Counties. * WHEN...Through Wednesday evening. * IMPACTS...Swimming conditions will be life threatening, especially for inexperienced swimmers.",
-      "observedAt": "2026-09-22T14:48:00-05:00",
-      "retrievedAt": "2026-09-23T00:43:17.733Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-22T23:00:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "017031"
-        ],
-        "UGC": [
-          "ILZ006",
-          "ILZ103",
-          "ILZ104"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-14T21:24:07.561Z",
+  "collectedAt": "2026-12-14T22:25:35.078Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -106020,7 +106065,7 @@
     },
     {
       "date": "2026-12-14",
-      "asOf": "2026-12-14T21:24:07.562Z",
+      "asOf": "2026-12-14T22:25:35.349Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
