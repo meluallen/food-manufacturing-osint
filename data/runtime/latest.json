@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:31:44.916Z",
-      "hash": "77304905063e2c743559c177bddded2be06a0365f860534b98e8461d9eed6ca8",
-      "etag": "W/\"d1a2438cd5e3de3520f25fa69c855e23\"",
-      "count": 5,
+      "fetchedAt": "2026-12-15T04:29:30.092Z",
+      "hash": "d6f23e0faf4e64f5d479b34341e46d4828fb365603b3d297b51dc4a91f36298f",
+      "etag": "W/\"ab5673798115acf574d2e92b2bfe6283\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-15T02:31:44.916Z",
-      "hash": "616b2afa654940925f32a02a4419f554bf5c359e7cc2a8ce21b8cdf494d21656",
-      "etag": "W/\"e2a097c37f389b1cd8493a64fefc2dfa\"",
+      "fetchedAt": "2026-12-15T04:29:30.092Z",
+      "hash": "7f036ecc4958d4d69a79cee3c73a77799c90a3996124206b66d581a7c69640dc",
+      "etag": "W/\"2ea9f783e100c727ddd8fb47653ad972\"",
       "count": 0,
       "changed": true
     },
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-15T01:28:12.718Z",
-      "hash": "1fefc62bea0ab12c71255bc5793100b5bcd890f0c6f8bfe64201648b2d2d953c",
+      "fetchedAt": "2026-12-15T04:29:30.092Z",
+      "hash": "dcbb33c818330861b8e0da801fd42d7ce9cda54f9372746d37287ae8c7b8a832",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -644,6 +644,78 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
+      "observedAt": "2026-12-14T18:45:00-06:00",
+      "retrievedAt": "2026-12-15T04:29:30.092Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T02:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018089",
+          "018111",
+          "018073"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ001",
+          "INZ010",
+          "INZ011"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-15T04:29:30.092Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2385bb3966dc0b13ea495e869b4419f081c044cb.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 14 at 10:03PM CST by NWS Chicago IL",
+      "summary": "Kankakee; Central Cook; Southern Cook; Eastern Will: Snow continues near and east of Interstate-55 in Illinois late this evening. Temperatures beneath the band of snow are beginning to fall below freezing in the Chicago metro area and is leading to accumulation on untreated pavement, including in portions of Chicago. This combined with reduced visibility in snow will lead to locally hazardous travel conditions tonight, especially on less traveled and elevated roadways. Keep a safe following distance if driving and prepare for extra travel time.",
+      "observedAt": "2026-12-14T22:03:00-06:00",
+      "retrievedAt": "2026-12-15T04:29:30.092Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T01:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017031",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ104",
+          "ILZ105",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.45248eaaa02f959da9f0cf6255a3b107552a7f96.001.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 14 at 4:00PM CST until December 14 at 10:00PM CST by NWS Lincoln IL",
@@ -717,37 +789,6 @@
           "ILZ061",
           "ILZ062",
           "ILZ066"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
-      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
-      "observedAt": "2026-12-14T18:45:00-06:00",
-      "retrievedAt": "2026-12-15T02:31:44.916Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-15T02:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017075",
-          "017053",
-          "018089",
-          "018111",
-          "018073"
-        ],
-        "UGC": [
-          "ILZ033",
-          "ILZ039",
-          "INZ001",
-          "INZ010",
-          "INZ011"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -1922,19 +1963,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-14T22:25:35.078Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.46286a7713b32052310dc2da296b684d88f83b8e.001.1",
@@ -35901,46 +35929,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6a887e34be097593042306d15f2af411dbff17b6.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued September 22 at 9:36PM CDT until September 23 at 8:00AM CDT by NWS Duluth MN",
-      "summary": "Douglas; Bayfield; Ashland; Iron; Washburn; Sawyer; Price: * WHAT...Temperatures as low as 34 will result in frost formation. * WHERE...Price, Ashland, Bayfield, Douglas, Iron, Sawyer, and Washburn Counties. * WHEN...From 1 AM to 8 AM CDT Wednesday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered. * ADDITIONAL DETAILS...The best chances for frost will be in inland areas away from Lake Superior.",
-      "observedAt": "2026-09-22T21:36:00-05:00",
-      "retrievedAt": "2026-09-23T06:03:27.083Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-23T08:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055031",
-          "055007",
-          "055003",
-          "055051",
-          "055129",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "WIZ001",
-          "WIZ002",
-          "WIZ003",
-          "WIZ004",
-          "WIZ007",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-15T03:31:13.466Z",
+  "collectedAt": "2026-12-15T04:29:30.092Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -106817,7 +106810,7 @@
     },
     {
       "date": "2026-12-15",
-      "asOf": "2026-12-15T03:31:13.467Z",
+      "asOf": "2026-12-15T04:29:30.565Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
