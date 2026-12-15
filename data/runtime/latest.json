@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-15T06:40:01.564Z",
-      "hash": "a7d822dc0948d620259a87b89c1852d5b92a8aaa6414dfc055ab2f081a4bb697",
-      "etag": "W/\"753436bde81df787a877da66e54593a3\"",
-      "count": 3,
+      "fetchedAt": "2026-12-15T08:31:29.261Z",
+      "hash": "a92caeed3afaa3ad2bc37795e68a2b4ab9f7e9784535e0b47f063a1d382d4f07",
+      "etag": "W/\"accebda275beaf74767f7cb48993ce5e\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-15T06:40:01.564Z",
-      "hash": "c2facfef50ec52c863f9a22ad299d2e940a8ea8a6081c768edf3f8669336c817",
-      "etag": "W/\"9d8e3545b23ad465a6edc683fafd7b94\"",
+      "fetchedAt": "2026-12-15T08:31:29.261Z",
+      "hash": "11a1460ac6c5c4dfde56016107aa3902e40e0ae2d57c007887e73d04709c0c55",
+      "etag": "W/\"3b1ed436b73b29b5d06b05f409ef425e\"",
       "count": 0,
       "changed": true
     },
@@ -556,8 +556,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-15T04:29:30.092Z",
-      "hash": "dcbb33c818330861b8e0da801fd42d7ce9cda54f9372746d37287ae8c7b8a832",
+      "fetchedAt": "2026-12-15T08:31:29.261Z",
+      "hash": "d8a6ec4df8554ef04741494442e6de47412724f1f2291fb07ba3ced95879efd8",
       "etag": null,
       "count": 1,
       "changed": true
@@ -646,123 +646,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T07:29:02.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T07:29:02.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "cisa-ics:page-change",
-      "sourceId": "cisa-ics",
-      "title": "ICS Advisories | CISA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T07:29:02.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
-      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T07:29:02.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
-      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
-      "observedAt": "2026-12-14T18:45:00-06:00",
-      "retrievedAt": "2026-12-15T06:40:01.564Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-15T02:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017075",
-          "017053",
-          "018089",
-          "018111",
-          "018073"
-        ],
-        "UGC": [
-          "ILZ033",
-          "ILZ039",
-          "INZ001",
-          "INZ010",
-          "INZ011"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.2385bb3966dc0b13ea495e869b4419f081c044cb.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 14 at 10:03PM CST by NWS Chicago IL",
-      "summary": "Kankakee; Central Cook; Southern Cook; Eastern Will: Snow continues near and east of Interstate-55 in Illinois late this evening. Temperatures beneath the band of snow are beginning to fall below freezing in the Chicago metro area and is leading to accumulation on untreated pavement, including in portions of Chicago. This combined with reduced visibility in snow will lead to locally hazardous travel conditions tonight, especially on less traveled and elevated roadways. Keep a safe following distance if driving and prepare for extra travel time.",
-      "observedAt": "2026-12-14T22:03:00-06:00",
-      "retrievedAt": "2026-12-15T06:40:01.564Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-15T01:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017091",
-          "017031",
-          "017197"
-        ],
-        "UGC": [
-          "ILZ023",
-          "ILZ104",
-          "ILZ105",
-          "ILZ108"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.3a4308728669f5adb2eb3d0dc3f9d82e5389cbfe.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 14 at 11:25PM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: Temperatures plunging well below freezing overnight will allow for spotty black ice to develop on wet surfaces. Patchy freezing fog is possible as well. Use caution on roads and sidewalks. Bridges and overpasses will be more prone to freezing. Conditions are expected to improve by mid-morning.",
       "observedAt": "2026-12-14T23:25:00-06:00",
-      "retrievedAt": "2026-12-15T06:40:01.564Z",
+      "retrievedAt": "2026-12-15T08:31:29.261Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -899,12 +788,123 @@
       "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-15T04:29:30.092Z",
+      "retrievedAt": "2026-12-15T08:31:29.261Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-15T07:29:02.897Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-15T07:29:02.897Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "cisa-ics:page-change",
+      "sourceId": "cisa-ics",
+      "title": "ICS Advisories | CISA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-15T07:29:02.897Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Cyber / OT",
+      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
+      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-15T07:29:02.897Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
+      "observedAt": "2026-12-14T18:45:00-06:00",
+      "retrievedAt": "2026-12-15T06:40:01.564Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T02:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018089",
+          "018111",
+          "018073"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ001",
+          "INZ010",
+          "INZ011"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2385bb3966dc0b13ea495e869b4419f081c044cb.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 14 at 10:03PM CST by NWS Chicago IL",
+      "summary": "Kankakee; Central Cook; Southern Cook; Eastern Will: Snow continues near and east of Interstate-55 in Illinois late this evening. Temperatures beneath the band of snow are beginning to fall below freezing in the Chicago metro area and is leading to accumulation on untreated pavement, including in portions of Chicago. This combined with reduced visibility in snow will lead to locally hazardous travel conditions tonight, especially on less traveled and elevated roadways. Keep a safe following distance if driving and prepare for extra travel time.",
+      "observedAt": "2026-12-14T22:03:00-06:00",
+      "retrievedAt": "2026-12-15T06:40:01.564Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T01:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017031",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ104",
+          "ILZ105",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.45248eaaa02f959da9f0cf6255a3b107552a7f96.001.1",
@@ -36045,9 +36045,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-15T07:29:02.897Z",
+  "collectedAt": "2026-12-15T08:31:29.261Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -106924,7 +106924,7 @@
     },
     {
       "date": "2026-12-15",
-      "asOf": "2026-12-15T07:29:13.926Z",
+      "asOf": "2026-12-15T08:31:29.655Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
