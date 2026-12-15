@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-15T00:48:24.211Z",
-      "hash": "b96e867d782907371573e74d5ba6d78edfe7025a9648503de7e049bfa60f60fd",
-      "etag": "W/\"b83c94b417e4f4c9a7a5e594a1ef6180\"",
-      "count": 7,
+      "fetchedAt": "2026-12-15T02:31:44.916Z",
+      "hash": "77304905063e2c743559c177bddded2be06a0365f860534b98e8461d9eed6ca8",
+      "etag": "W/\"d1a2438cd5e3de3520f25fa69c855e23\"",
+      "count": 5,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-15T00:48:24.211Z",
-      "hash": "a3596ececfbe1bf58fabd9a1c880d64cfc452244db7151b5796cd91877d34d36",
-      "etag": "W/\"11286f27ba41882f70c73cd4d210b576\"",
+      "fetchedAt": "2026-12-15T02:31:44.916Z",
+      "hash": "616b2afa654940925f32a02a4419f554bf5c359e7cc2a8ce21b8cdf494d21656",
+      "etag": "W/\"e2a097c37f389b1cd8493a64fefc2dfa\"",
       "count": 0,
       "changed": true
     },
@@ -649,7 +649,7 @@
       "title": "Winter Weather Advisory issued December 14 at 4:00PM CST until December 14 at 10:00PM CST by NWS Lincoln IL",
       "summary": "Clark; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...Snow. Additional snow accumulations up to one inch. * WHERE...Portions of east central and southeast Illinois. * WHEN...Until 10 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
       "observedAt": "2026-12-14T16:00:00-06:00",
-      "retrievedAt": "2026-12-15T00:48:24.211Z",
+      "retrievedAt": "2026-12-15T02:31:44.916Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -682,7 +682,7 @@
       "title": "Winter Weather Advisory issued December 14 at 4:00PM CST until December 15 at 12:00AM CST by NWS Lincoln IL",
       "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Effingham: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until midnight CST tonight. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
       "observedAt": "2026-12-14T16:00:00-06:00",
-      "retrievedAt": "2026-12-15T00:48:24.211Z",
+      "retrievedAt": "2026-12-15T02:31:44.916Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -717,6 +717,109 @@
           "ILZ061",
           "ILZ062",
           "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
+      "observedAt": "2026-12-14T18:45:00-06:00",
+      "retrievedAt": "2026-12-15T02:31:44.916Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-15T02:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018089",
+          "018111",
+          "018073"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ001",
+          "INZ010",
+          "INZ011"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.1afa5d9636cf331ad64b022f4e433ca3b71481e9.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 14 at 6:04PM CST until December 14 at 9:00PM CST by NWS St Louis MO",
+      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Snow. Additional localized snow accumulations up to one inch. * WHERE...A portion of south central Illinois. * WHEN...Until 9 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
+      "observedAt": "2026-12-14T18:04:00-06:00",
+      "retrievedAt": "2026-12-15T02:31:44.916Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T21:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017135",
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189"
+        ],
+        "UGC": [
+          "ILZ060",
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b6787741527771d32623ea21a23a33031b44b85c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 14 at 4:46PM CST by NWS Chicago IL",
+      "summary": "Kankakee; Iroquois; Ford; Southern Cook; Eastern Will; Lake; Porter; Newton; Jasper: Snow continues to lift across areas near and east of Interstate 57. With temperatures expected to fall below freezing after sunset, snow may begin to accumulate more readily on untreated pavement. This combined with reduced visibility in snow will lead to hazardous travel conditions, especially on less traveled and elevated roadways. Keep a safe following distance if driving this evening and prepare for extra travel time.",
+      "observedAt": "2026-12-14T16:46:00-06:00",
+      "retrievedAt": "2026-12-15T02:31:44.916Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-14T22:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017075",
+          "017053",
+          "017031",
+          "017197",
+          "018089",
+          "018127",
+          "018111",
+          "018073"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ033",
+          "ILZ039",
+          "ILZ105",
+          "ILZ108",
+          "INZ001",
+          "INZ002",
+          "INZ010",
+          "INZ011"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -1541,37 +1644,6 @@
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 6:45PM CST until December 15 at 2:00AM CST by NWS Chicago IL",
-      "summary": "Iroquois; Ford; Lake; Newton; Jasper: * WHAT...Snow. Additional snow accumulations up to two inches. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Jasper, Lake IN, and Newton Counties. * WHEN...Until 2 AM CST Tuesday. * IMPACTS...Hazardous travel conditions due to snow covered roads.",
-      "observedAt": "2026-12-14T18:45:00-06:00",
-      "retrievedAt": "2026-12-15T00:48:24.211Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-15T02:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017075",
-          "017053",
-          "018089",
-          "018111",
-          "018073"
-        ],
-        "UGC": [
-          "ILZ033",
-          "ILZ039",
-          "INZ001",
-          "INZ010",
-          "INZ011"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.eb615d53c5f72bc270a7f756e8314ceb0e137962.003.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 14 at 6:36PM CST until December 14 at 8:00PM CST by NWS Paducah KY",
@@ -1635,78 +1707,6 @@
           "ILZ075",
           "ILZ080",
           "ILZ084"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1afa5d9636cf331ad64b022f4e433ca3b71481e9.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 14 at 6:04PM CST until December 14 at 9:00PM CST by NWS St Louis MO",
-      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Snow. Additional localized snow accumulations up to one inch. * WHERE...A portion of south central Illinois. * WHEN...Until 9 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday evening commute.",
-      "observedAt": "2026-12-14T18:04:00-06:00",
-      "retrievedAt": "2026-12-15T00:48:24.211Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T21:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017135",
-          "017005",
-          "017051",
-          "017027",
-          "017121",
-          "017189"
-        ],
-        "UGC": [
-          "ILZ060",
-          "ILZ064",
-          "ILZ065",
-          "ILZ069",
-          "ILZ070",
-          "ILZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b6787741527771d32623ea21a23a33031b44b85c.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 14 at 4:46PM CST by NWS Chicago IL",
-      "summary": "Kankakee; Iroquois; Ford; Southern Cook; Eastern Will; Lake; Porter; Newton; Jasper: Snow continues to lift across areas near and east of Interstate 57. With temperatures expected to fall below freezing after sunset, snow may begin to accumulate more readily on untreated pavement. This combined with reduced visibility in snow will lead to hazardous travel conditions, especially on less traveled and elevated roadways. Keep a safe following distance if driving this evening and prepare for extra travel time.",
-      "observedAt": "2026-12-14T16:46:00-06:00",
-      "retrievedAt": "2026-12-15T00:48:24.211Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-14T22:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017091",
-          "017075",
-          "017053",
-          "017031",
-          "017197",
-          "018089",
-          "018127",
-          "018111",
-          "018073"
-        ],
-        "UGC": [
-          "ILZ023",
-          "ILZ033",
-          "ILZ039",
-          "ILZ105",
-          "ILZ108",
-          "INZ001",
-          "INZ002",
-          "INZ010",
-          "INZ011"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35938,9 +35938,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 1,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-15T01:28:12.718Z",
+  "collectedAt": "2026-12-15T02:31:44.916Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -106817,7 +106817,7 @@
     },
     {
       "date": "2026-12-15",
-      "asOf": "2026-12-15T01:28:13.061Z",
+      "asOf": "2026-12-15T02:31:45.309Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
