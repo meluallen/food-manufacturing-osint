@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "hash": "5ab680c08dae062c252653843596d2dfd252bd75779fcb887f8e3893c5e3a12a",
       "etag": "W/\"20cdb-ah5zSlPoNnwMGT3nJxKRJFFsRuA\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "hash": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
       "etag": "\"1d9f2b-662afc58cf888\"",
       "count": 0,
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
       "count": 0,
@@ -84,11 +84,11 @@
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
-      "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
-      "etag": "W/\"16538-1791226471116-gzip\"",
-      "count": 0,
-      "changed": false
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
+      "etag": "W/\"16540-1791226223891-gzip\"",
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
-      "hash": "c2768cbe604b94e3fdac7d399dca681c43ed36a553563b12f8c4725a994c14ea",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "hash": "33544cf7c14c0ab3065ae4cb52def3a28c17ce69e36cd21a554b83b60dba6541",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -202,12 +202,14 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "status": "error",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "hash": "831a1fc9aa78b1e72ed1e4157c6c17130d07cea8c36b3375248a7068115b0303",
       "etag": "\"1797371334\"",
       "count": 1,
-      "changed": true
+      "changed": true,
+      "lastSuccessAt": "2026-12-16T04:23:17.622Z",
+      "error": "fetch failed"
     },
     {
       "sourceId": "fda-warning",
@@ -261,7 +263,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "hash": "41f7c4baf8d8d59878f03386f0163e670e02c5bf9601656da9639c122dbde267",
       "etag": null,
       "count": 0,
@@ -269,7 +271,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,8 +536,8 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
-      "hash": "e0575acd4d300c1d5513c843c6270663cc7feac2a8a1769437ebe3c081649fbc",
+      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "hash": "92dbec038a3e1e3957b4fe70fc387c7eea5e7438dc6c39148062a723a7aafbe2",
       "etag": null,
       "count": 1,
       "changed": true
@@ -641,6 +643,45 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "cisa-ics:page-change",
+      "sourceId": "cisa-ics",
+      "title": "ICS Advisories | CISA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Cyber / OT",
+      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
+      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.09f90513b0e863c992b0a00e9ecd128c13468c81.001.1",
       "sourceId": "nws-il",
@@ -1568,32 +1609,6 @@
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T04:23:17.622Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "cisa-ics:page-change",
-      "sourceId": "cisa-ics",
-      "title": "ICS Advisories | CISA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T04:23:17.622Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
-      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
       "id": "fda-alerts:page-change",
       "sourceId": "fda-alerts",
       "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
@@ -1618,19 +1633,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://water.noaa.gov/",
       "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T21:25:20.085Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
       "id": "cisa-kev:CVE-2026-115731",
@@ -35993,9 +35995,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 42,
+  "attempted": 10,
   "remaining": 0,
-  "collectedAt": "2026-12-16T10:22:23.849Z",
+  "collectedAt": "2026-12-16T11:22:08.421Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107663,7 +107665,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T10:22:45.408Z",
+      "asOf": "2026-12-16T11:22:19.486Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
