@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T12:25:56.139Z",
-      "hash": "3842011b756bdb706aa3c4a4b1d221f5c60e4e7e7009ecf2d8213d0471ad89f6",
-      "etag": "W/\"350b66ce1c1968351e2ada14bfe22fa3\"",
+      "fetchedAt": "2026-12-16T14:22:47.670Z",
+      "hash": "0ffa9ce086b791bba256e0ccb458fe0c278df4ef174127526de754e7f9c0aff6",
+      "etag": "W/\"558f0a531af43a5847ebcf4c743b9a33\"",
       "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T12:25:56.139Z",
-      "hash": "d9bab8b2f25cc1a264f549270706b8e940611f27809601edd842796f8fb8632e",
-      "etag": "W/\"f3ac3f1aa3646cc1d10e99f53bebf910\"",
+      "fetchedAt": "2026-12-16T14:22:47.670Z",
+      "hash": "fd4474a0cbb1de232d9ae04aa7dae03cc602c6d3d9b4aa544583e2f8892e6bac",
+      "etag": "W/\"d3ffb93f65ae41b6bb16f05db5e5b69c\"",
       "count": 0,
       "changed": true
     },
@@ -644,6 +644,129 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T02:44:00-06:00",
+      "retrievedAt": "2026-12-16T14:22:47.670Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T10:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017177",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T02:44:00-06:00",
+      "retrievedAt": "2026-12-16T14:22:47.670Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T10:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019095",
+          "019103",
+          "019031",
+          "019045",
+          "019139",
+          "019163",
+          "019107",
+          "019183",
+          "017195",
+          "017161"
+        ],
+        "UGC": [
+          "IAZ063",
+          "IAZ064",
+          "IAZ065",
+          "IAZ066",
+          "IAZ067",
+          "IAZ068",
+          "IAZ076",
+          "IAZ077",
+          "ILZ009",
+          "ILZ015"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.ec501f354346c6fe64e02d990439d4d3e4fce271.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 16 at 7:34AM CST until December 16 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Champaign; Vermilion; Douglas; Coles; Edgar; Cumberland; Clark; Effingham; Jasper; Clay: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central and southeast Illinois, especially along and east of I-57. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures well below freezing, the fog will cause slick conditions on untreated roadways and surfaces.",
+      "observedAt": "2026-12-16T07:34:00-06:00",
+      "retrievedAt": "2026-12-16T14:22:47.670Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017019",
+          "017183",
+          "017041",
+          "017029",
+          "017045",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017025"
+        ],
+        "UGC": [
+          "ILZ045",
+          "ILZ046",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ071"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.09f90513b0e863c992b0a00e9ecd128c13468c81.001.1",
       "sourceId": "nws-il",
       "title": "Dense Fog Advisory issued December 16 at 12:17AM CST until December 16 at 11:00AM CST by NWS Lincoln IL",
@@ -690,88 +813,6 @@
           "ILZ066",
           "ILZ067",
           "ILZ071"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
-      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-16T02:44:00-06:00",
-      "retrievedAt": "2026-12-16T12:25:56.139Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-16T10:45:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019019",
-          "019055",
-          "019061",
-          "019011",
-          "019113",
-          "019105",
-          "019097",
-          "017085",
-          "017177",
-          "017015"
-        ],
-        "UGC": [
-          "IAZ040",
-          "IAZ041",
-          "IAZ042",
-          "IAZ051",
-          "IAZ052",
-          "IAZ053",
-          "IAZ054",
-          "ILZ001",
-          "ILZ002",
-          "ILZ007"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
-      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-16T02:44:00-06:00",
-      "retrievedAt": "2026-12-16T12:25:56.139Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-16T10:45:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019095",
-          "019103",
-          "019031",
-          "019045",
-          "019139",
-          "019163",
-          "019107",
-          "019183",
-          "017195",
-          "017161"
-        ],
-        "UGC": [
-          "IAZ063",
-          "IAZ064",
-          "IAZ065",
-          "IAZ066",
-          "IAZ067",
-          "IAZ068",
-          "IAZ076",
-          "IAZ077",
-          "ILZ009",
-          "ILZ015"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35968,36 +36009,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.e21fbbef30c3e90cd1410b289549973ec3690e21.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:36PM CDT until September 26 at 1:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Hancock, IL; Clark, MO: ...The National Weather Service in Quad Cities has issued a Flood Warning for the following rivers in Missouri...Illinois... Mississippi River at Gregory Landing affecting Clark and Hancock Counties. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Gregory Landing. * WHEN...From Thursday evening to late Friday night. * ADDITIONAL DETAILS... - At 9:00 PM CDT Tuesday the stage was 12.6 feet. - Forecast...The river is expected to rise to a crest of 15.0 feet Thursday evening. It will then fall below flood stage Friday morning. - Flood stage is 15.0 feet.",
-      "observedAt": "2026-09-22T21:36:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-23T21:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017067",
-          "029045"
-        ],
-        "UGC": [
-          "ILC067",
-          "MOC045"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-16T13:22:15.928Z",
+  "collectedAt": "2026-12-16T14:22:47.670Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107665,7 +107681,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T13:22:15.929Z",
+      "asOf": "2026-12-16T14:22:48.162Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
