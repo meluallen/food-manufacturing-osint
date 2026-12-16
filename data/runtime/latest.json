@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T10:22:23.849Z",
-      "hash": "dca3af464d82df976662b394df83b024a5b63bac96aeffc77880638b727c0d44",
-      "etag": "W/\"ac2ae8192ba471b1f2dcbceca4dbb9ca\"",
+      "fetchedAt": "2026-12-16T12:25:56.139Z",
+      "hash": "3842011b756bdb706aa3c4a4b1d221f5c60e4e7e7009ecf2d8213d0471ad89f6",
+      "etag": "W/\"350b66ce1c1968351e2ada14bfe22fa3\"",
       "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T10:22:23.849Z",
-      "hash": "375b60115033afb5a65858d54737b8a6286a8379e8377e8fc4dabb43a37ed018",
-      "etag": "W/\"a39d9c40a9288f7a59d26942349b1cf7\"",
+      "fetchedAt": "2026-12-16T12:25:56.139Z",
+      "hash": "d9bab8b2f25cc1a264f549270706b8e940611f27809601edd842796f8fb8632e",
+      "etag": "W/\"f3ac3f1aa3646cc1d10e99f53bebf910\"",
       "count": 0,
       "changed": true
     },
@@ -554,8 +554,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-16T08:26:57.073Z",
-      "hash": "89ace6fde59958d3c0e536c6cc2a3b4a12675095dcf95bd7ccb5ec3ef805192c",
+      "fetchedAt": "2026-12-16T12:25:56.139Z",
+      "hash": "08e9a4a1821ba8c291b2f79b2d2d30aac56dfa6cbda45235ba8085e3b9605490",
       "etag": null,
       "count": 1,
       "changed": true
@@ -644,51 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T11:22:08.421Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "cisa-ics:page-change",
-      "sourceId": "cisa-ics",
-      "title": "ICS Advisories | CISA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T11:22:08.421Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
-      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T11:22:08.421Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.09f90513b0e863c992b0a00e9ecd128c13468c81.001.1",
       "sourceId": "nws-il",
       "title": "Dense Fog Advisory issued December 16 at 12:17AM CST until December 16 at 11:00AM CST by NWS Lincoln IL",
       "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Clay: * WHAT...Visibility less than one quarter mile in dense fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures well below freezing, the fog will cause slick conditions on untreated roadways and surfaces.",
       "observedAt": "2026-12-16T00:17:00-06:00",
-      "retrievedAt": "2026-12-16T10:22:23.849Z",
+      "retrievedAt": "2026-12-16T12:25:56.139Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -732,6 +693,140 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T02:44:00-06:00",
+      "retrievedAt": "2026-12-16T12:25:56.139Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T10:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017177",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T02:44:00-06:00",
+      "retrievedAt": "2026-12-16T12:25:56.139Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T10:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019095",
+          "019103",
+          "019031",
+          "019045",
+          "019139",
+          "019163",
+          "019107",
+          "019183",
+          "017195",
+          "017161"
+        ],
+        "UGC": [
+          "IAZ063",
+          "IAZ064",
+          "IAZ065",
+          "IAZ066",
+          "IAZ067",
+          "IAZ068",
+          "IAZ076",
+          "IAZ077",
+          "ILZ009",
+          "ILZ015"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T12:25:56.139Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "cisa-ics:page-change",
+      "sourceId": "cisa-ics",
+      "title": "ICS Advisories | CISA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Cyber / OT",
+      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
+      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T11:22:08.421Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
       "id": "ustr:page-change",
@@ -1488,88 +1583,6 @@
       "scope": "Excessive heat, freeze, seasonal planting/harvest conditions"
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
-      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-16T02:44:00-06:00",
-      "retrievedAt": "2026-12-16T10:22:23.849Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-16T10:45:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019019",
-          "019055",
-          "019061",
-          "019011",
-          "019113",
-          "019105",
-          "019097",
-          "017085",
-          "017177",
-          "017015"
-        ],
-        "UGC": [
-          "IAZ040",
-          "IAZ041",
-          "IAZ042",
-          "IAZ051",
-          "IAZ052",
-          "IAZ053",
-          "IAZ054",
-          "ILZ001",
-          "ILZ002",
-          "ILZ007"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.002.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 16 at 2:44AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
-      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: ...FIRST WIDESPREAD ACCUMULATING SNOW OF THE SEASON ON THE WAY... * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-16T02:44:00-06:00",
-      "retrievedAt": "2026-12-16T10:22:23.849Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-16T10:45:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019095",
-          "019103",
-          "019031",
-          "019045",
-          "019139",
-          "019163",
-          "019107",
-          "019183",
-          "017195",
-          "017161"
-        ],
-        "UGC": [
-          "IAZ063",
-          "IAZ064",
-          "IAZ065",
-          "IAZ066",
-          "IAZ067",
-          "IAZ068",
-          "IAZ076",
-          "IAZ077",
-          "ILZ009",
-          "ILZ015"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "federal-register:2026-25598",
       "sourceId": "federal-register",
       "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
@@ -1594,19 +1607,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T08:26:57.073Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "fda-alerts:page-change",
@@ -35995,9 +35995,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-16T11:22:08.421Z",
+  "collectedAt": "2026-12-16T12:25:56.139Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107665,7 +107665,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T11:22:19.486Z",
+      "asOf": "2026-12-16T12:25:56.653Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
