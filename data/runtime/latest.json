@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T20:22:10.122Z",
-      "hash": "99e86346fc92e901a3e20e1adc0a6d60a9e7e909a557475a6f97d0c4b8e90f69",
-      "etag": "W/\"804a838c4631c5ce09be4dca5137e584\"",
+      "fetchedAt": "2026-12-16T21:22:32.434Z",
+      "hash": "dcbf05648769f3bc5c922babd9a0f0da5bb0ebfc5167f86e94f6d4ea00667ca7",
+      "etag": "W/\"0d67d702b2e2564584c5fb54ad4bbe2d\"",
       "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T20:22:10.122Z",
-      "hash": "ac352d1521a875bccab33b94bb88f486e7a880d6ec6584a0c5887ce0f1567323",
-      "etag": "W/\"24a0ec2bc342de99aba0ee7180653786\"",
+      "fetchedAt": "2026-12-16T21:22:32.434Z",
+      "hash": "ae2c9ac553574433c4bcd9571033fa258011305657c77c237463023ee68d539e",
+      "etag": "W/\"c3363f20058b34e87a5dbfce3aceb661\"",
       "count": 0,
       "changed": true
     },
@@ -613,7 +613,7 @@
     {
       "sourceId": "osm-illinois-corridors",
       "status": "error",
-      "fetchedAt": "2026-11-16T21:21:55.567Z",
+      "fetchedAt": "2026-12-16T21:22:32.434Z",
       "hash": "849bebf1486c69e00e3853b3f6c5f0f58bd7bde33ae84db597190588f35c3bff",
       "count": 1,
       "changed": true,
@@ -624,7 +624,7 @@
     {
       "sourceId": "osm-wisconsin-corridors",
       "status": "error",
-      "fetchedAt": "2026-11-16T21:21:55.567Z",
+      "fetchedAt": "2026-12-16T21:22:32.434Z",
       "hash": "82723e57d014371fac55d6bd4e112d641e9002ab1f9b173668e55d658710ce4d",
       "count": 1,
       "changed": true,
@@ -649,7 +649,7 @@
       "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
       "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
       "observedAt": "2026-12-16T12:20:00-06:00",
-      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "retrievedAt": "2026-12-16T21:22:32.434Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -677,25 +677,12 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T20:22:10.122Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.56c8a588cc9c215e80eed840aae41e3be16b28a7.002.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
       "observedAt": "2026-12-16T12:30:00-06:00",
-      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "retrievedAt": "2026-12-16T21:22:32.434Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -736,7 +723,7 @@
       "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roadways will likely become slick and hazardous. * ADDITIONAL DETAILS...For locations along and south of Interstate 80, the precipitation may begin as a mix of rain, freezing rain, and snow before transitioning to all snow.",
       "observedAt": "2026-12-16T12:30:00-06:00",
-      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "retrievedAt": "2026-12-16T21:22:32.434Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -777,7 +764,7 @@
       "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Louisa; Henry; Des Moines; Henry; Bureau; Putnam; Mercer; Henderson; Warren: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...In Illinois, Bureau, Putnam, Henry IL, Mercer, Henderson, and Warren Counties. In Iowa, Des Moines, Henry IA, and Louisa Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roadways will likely become slick and hazardous. * ADDITIONAL DETAILS...For locations along and south of Interstate 80, the precipitation may begin as a mix of rain, freezing rain, and snow before transitioning to all snow.",
       "observedAt": "2026-12-16T12:30:00-06:00",
-      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "retrievedAt": "2026-12-16T21:22:32.434Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -809,6 +796,19 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.369dc53971044a3aaba02ae5fb8db099c11cdb28.001.1",
@@ -36091,9 +36091,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 3,
+  "attempted": 4,
   "remaining": 0,
-  "collectedAt": "2026-12-16T20:22:10.122Z",
+  "collectedAt": "2026-12-16T21:22:32.434Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107761,7 +107761,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T20:22:11.719Z",
+      "asOf": "2026-12-16T21:22:37.770Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
