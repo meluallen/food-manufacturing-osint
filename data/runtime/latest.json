@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T18:22:34.589Z",
-      "hash": "450d9f5e5e37ad9a36f962b01bc117b1eb4de68339ac657d0e65e4d752e5f803",
-      "etag": "W/\"1017f2ceeab6ecb1d065a270c99b39e2\"",
-      "count": 3,
+      "fetchedAt": "2026-12-16T20:22:10.122Z",
+      "hash": "99e86346fc92e901a3e20e1adc0a6d60a9e7e909a557475a6f97d0c4b8e90f69",
+      "etag": "W/\"804a838c4631c5ce09be4dca5137e584\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T18:22:34.589Z",
-      "hash": "e044c275716e96372e60fed0360d450762f027047fa0aa1e174cf4ff51c3b0de",
-      "etag": "W/\"57c3dab373a49d23127fde104e473937\"",
+      "fetchedAt": "2026-12-16T20:22:10.122Z",
+      "hash": "ac352d1521a875bccab33b94bb88f486e7a880d6ec6584a0c5887ce0f1567323",
+      "etag": "W/\"24a0ec2bc342de99aba0ee7180653786\"",
       "count": 0,
       "changed": true
     },
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-16T16:23:45.398Z",
-      "hash": "08e9a4a1821ba8c291b2f79b2d2d30aac56dfa6cbda45235ba8085e3b9605490",
+      "fetchedAt": "2026-12-16T20:22:10.122Z",
+      "hash": "024482ce084d2df388ab04d8e2e510a9b03a896bd1c07cf3fe3151bd63cfb312",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -643,6 +643,173 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.834237a0a4dbcecc02f2c62db336f2e519cfab0c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
+      "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
+      "observedAt": "2026-12-16T12:20:00-06:00",
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017095",
+          "017175",
+          "017143",
+          "017123",
+          "017203",
+          "017057"
+        ],
+        "UGC": [
+          "ILZ027",
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031",
+          "ILZ036"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.56c8a588cc9c215e80eed840aae41e3be16b28a7.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T12:30:00-06:00",
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T20:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017177",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.56c8a588cc9c215e80eed840aae41e3be16b28a7.003.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roadways will likely become slick and hazardous. * ADDITIONAL DETAILS...For locations along and south of Interstate 80, the precipitation may begin as a mix of rain, freezing rain, and snow before transitioning to all snow.",
+      "observedAt": "2026-12-16T12:30:00-06:00",
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T20:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019095",
+          "019103",
+          "019031",
+          "019045",
+          "019139",
+          "019163",
+          "019107",
+          "019183",
+          "017195",
+          "017161"
+        ],
+        "UGC": [
+          "IAZ063",
+          "IAZ064",
+          "IAZ065",
+          "IAZ066",
+          "IAZ067",
+          "IAZ068",
+          "IAZ076",
+          "IAZ077",
+          "ILZ009",
+          "ILZ015"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.56c8a588cc9c215e80eed840aae41e3be16b28a7.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 12:30PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Louisa; Henry; Des Moines; Henry; Bureau; Putnam; Mercer; Henderson; Warren: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...In Illinois, Bureau, Putnam, Henry IL, Mercer, Henderson, and Warren Counties. In Iowa, Des Moines, Henry IA, and Louisa Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roadways will likely become slick and hazardous. * ADDITIONAL DETAILS...For locations along and south of Interstate 80, the precipitation may begin as a mix of rain, freezing rain, and snow before transitioning to all snow.",
+      "observedAt": "2026-12-16T12:30:00-06:00",
+      "retrievedAt": "2026-12-16T20:22:10.122Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T20:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019115",
+          "019087",
+          "019057",
+          "017073",
+          "017011",
+          "017155",
+          "017131",
+          "017071",
+          "017187"
+        ],
+        "UGC": [
+          "IAZ078",
+          "IAZ088",
+          "IAZ089",
+          "ILZ016",
+          "ILZ017",
+          "ILZ018",
+          "ILZ024",
+          "ILZ025",
+          "ILZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.369dc53971044a3aaba02ae5fb8db099c11cdb28.001.1",
       "sourceId": "nws-il",
@@ -789,39 +956,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
       "scope": "Category signals only until company/lot exposure is verified"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.834237a0a4dbcecc02f2c62db336f2e519cfab0c.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
-      "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
-      "observedAt": "2026-12-16T12:20:00-06:00",
-      "retrievedAt": "2026-12-16T18:22:34.589Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-17T00:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017095",
-          "017175",
-          "017143",
-          "017123",
-          "017203",
-          "017057"
-        ],
-        "UGC": [
-          "ILZ027",
-          "ILZ028",
-          "ILZ029",
-          "ILZ030",
-          "ILZ031",
-          "ILZ036"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
@@ -996,19 +1130,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T12:25:56.139Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "usgs:page-change",
@@ -35968,92 +36089,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.dfeb8400d906ad65271e222f10d9f3baf0a9da49.001.1",
-      "sourceId": "nws-wi",
-      "title": "Beach Hazards Statement issued September 23 at 8:59AM CDT until September 24 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Sheboygan; Ozaukee; Milwaukee; Racine; Kenosha: * WHAT...Life threatening waves of 3 to 5 feet and dangerous currents are expected. * WHERE...Sheboygan, Ozaukee, Milwaukee, Racine and Kenosha Counties. * WHEN...Through early Thursday afternoon. * IMPACTS...Dangerous swimming conditions are expected due to high waves and onshore winds.",
-      "observedAt": "2026-09-23T08:59:00-05:00",
-      "retrievedAt": "2026-09-23T17:10:29.874Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-23T17:00:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055117",
-          "055089",
-          "055079",
-          "055101",
-          "055059"
-        ],
-        "UGC": [
-          "WIZ052",
-          "WIZ060",
-          "WIZ066",
-          "WIZ071",
-          "WIZ072"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fe949ec5217f832497d8e294d5d734b414e723b.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:50PM CDT until September 27 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Adams, IL; Lewis, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Canton. * WHEN...From Thursday evening to late Saturday night. * IMPACTS...At 14.0 feet, Both banks begin to overflow. * ADDITIONAL DETAILS... - At 8:00 PM CDT Tuesday the stage was 12.1 feet and rising. - Forecast...The river is expected to rise above flood stage late Thursday evening to a crest of 15.1 feet early Friday morning. It ",
-      "observedAt": "2026-09-22T21:50:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T10:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017001",
-          "029111"
-        ],
-        "UGC": [
-          "ILC001",
-          "MOC111"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fe949ec5217f832497d8e294d5d734b414e723b.003.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:50PM CDT until September 27 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Marion, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Hannibal. * WHEN...From late Thursday night to late Saturday night and rising. * IMPACTS...At 17.0 feet, John Hay Recreation Area on east side (inside the Illinois Sny Levee) begins flooding. * ADDITIONAL DETAILS... - At 9:15 PM CDT Tuesday the stage was 15.2 feet. - Forecast...The river is expected to rise to a crest of 17.0 feet ear",
-      "observedAt": "2026-09-22T21:50:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T10:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029127"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC127"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-16T19:21:27.434Z",
+  "collectedAt": "2026-12-16T20:22:10.122Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107721,7 +107761,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T19:21:27.435Z",
+      "asOf": "2026-12-16T20:22:11.719Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
