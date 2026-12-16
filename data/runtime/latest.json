@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
-      "hash": "0e48d3ea81905e0da8781a654b9b4bd8cf8ded87f7400ca17449fe47ca431ba4",
-      "etag": "W/\"6fb3a9505a0d85e62cb673b9a2f9d44d\"",
-      "count": 0,
+      "fetchedAt": "2026-12-16T06:29:11.830Z",
+      "hash": "478f5208e5b8e6c7ece98f0c3eb64c3aad7d096a39f6c92fca0f920c710ada1f",
+      "etag": "W/\"7a23209309dcceffe2615d7f847c4721\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T04:23:17.622Z",
-      "hash": "2907656ce6101bad8b4ae9f7c914c46095df5e8773d5d3df08fbe6a2ab3a1f58",
-      "etag": "W/\"3e339aabd614633ba3b20b957c4106ac\"",
+      "fetchedAt": "2026-12-16T06:29:11.830Z",
+      "hash": "2824948cbf1596d939f485efcc7be00595c8f733208d9c1d23641738c9710060",
+      "etag": "W/\"c62522196f758431eb69d8b7e6cc8ebf\"",
       "count": 0,
       "changed": true
     },
@@ -641,6 +641,57 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.09f90513b0e863c992b0a00e9ecd128c13468c81.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 16 at 12:17AM CST until December 16 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Clay: * WHAT...Visibility less than one quarter mile in dense fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures well below freezing, the fog will cause slick conditions on untreated roadways and surfaces.",
+      "observedAt": "2026-12-16T00:17:00-06:00",
+      "retrievedAt": "2026-12-16T06:29:11.830Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017025"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ071"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -35940,34 +35991,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1be9ff2706a5a97a1b88bc94ce30635ea5e9cf38.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:16PM CDT until September 26 at 1:00AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning is extended for the following rivers in Illinois... Des Plaines River near Gurnee affecting Lake IL County. ...The Flood Warning continues for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from US-41 in Gurnee downstream to Townline Road in Vernon Hills, including the Gurnee gauge. * WHEN...Until late Friday night. * IMPACTS...At 7.0 feet, Forest land inundated near the river in Gurnee. * ADDITIONAL DETAILS... - At 8:30 PM CDT Tuesday the stage was 7.0 feet. - Forecast...The river is expected to rise to a crest of 7.8 feet early Thursday morning. It will then fall below flood stage Friday evening. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-22T21:16:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-23T15:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-16T05:22:29.317Z",
+  "collectedAt": "2026-12-16T06:29:11.830Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107635,7 +107663,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T05:22:29.318Z",
+      "asOf": "2026-12-16T06:29:12.455Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
