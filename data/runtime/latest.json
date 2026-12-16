@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T16:23:45.398Z",
-      "hash": "34e1c029ebdfc82bb8633655f405873d8d7805b6087d3bb609a8a6cbd102fe66",
-      "etag": "W/\"260854ff3502faf21159b630e3a64644\"",
-      "count": 2,
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "450d9f5e5e37ad9a36f962b01bc117b1eb4de68339ac657d0e65e4d752e5f803",
+      "etag": "W/\"1017f2ceeab6ecb1d065a270c99b39e2\"",
+      "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T16:23:45.398Z",
-      "hash": "0da56026aea80ae853290952773c5460d502e956fbfdfdd5ec42f69cb8b72efc",
-      "etag": "W/\"41ea919ce170b84a78e2182d9ee76571\"",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "e044c275716e96372e60fed0360d450762f027047fa0aa1e174cf4ff51c3b0de",
+      "etag": "W/\"57c3dab373a49d23127fde104e473937\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
       "hash": "5ab680c08dae062c252653843596d2dfd252bd75779fcb887f8e3893c5e3a12a",
       "etag": "W/\"20cdb-ah5zSlPoNnwMGT3nJxKRJFFsRuA\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
       "hash": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
       "etag": "\"1d9f2b-662afc58cf888\"",
       "count": 0,
@@ -75,20 +75,22 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
-      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "usgs",
-      "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "status": "error",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
       "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
       "etag": "W/\"16540-1791226223891-gzip\"",
       "count": 1,
-      "changed": true
+      "changed": true,
+      "lastSuccessAt": "2026-12-16T11:22:08.421Z",
+      "error": "fetch failed"
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +145,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
-      "hash": "33544cf7c14c0ab3065ae4cb52def3a28c17ce69e36cd21a554b83b60dba6541",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "07f6ec8e2ffbde6bd1e8e9afde57e109b509a2944a7f1d6bc84865baa9d6af76",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +183,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -202,14 +204,12 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "error",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
-      "hash": "831a1fc9aa78b1e72ed1e4157c6c17130d07cea8c36b3375248a7068115b0303",
-      "etag": "\"1797371334\"",
+      "status": "ok",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "e1e1bd501161449d8871987955de6f007331feba0c3e4340f847adab2fcf4e4c",
+      "etag": "\"1797438418\"",
       "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-16T04:23:17.622Z",
-      "error": "fetch failed"
+      "changed": true
     },
     {
       "sourceId": "fda-warning",
@@ -263,15 +263,15 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
-      "hash": "41f7c4baf8d8d59878f03386f0163e670e02c5bf9601656da9639c122dbde267",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -536,8 +536,8 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-16T11:22:08.421Z",
-      "hash": "92dbec038a3e1e3957b4fe70fc387c7eea5e7438dc6c39148062a723a7aafbe2",
+      "fetchedAt": "2026-12-16T18:22:34.589Z",
+      "hash": "40be1a12a892edbb85f6b3daba4fb6e4dab0da474ff72d0779b443c52e40fced",
       "etag": null,
       "count": 1,
       "changed": true
@@ -649,7 +649,7 @@
       "title": "Winter Weather Advisory issued December 16 at 10:17AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
       "observedAt": "2026-12-16T10:17:00-06:00",
-      "retrievedAt": "2026-12-16T16:23:45.398Z",
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -690,7 +690,7 @@
       "title": "Winter Weather Advisory issued December 16 at 10:17AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
       "observedAt": "2026-12-16T10:17:00-06:00",
-      "retrievedAt": "2026-12-16T16:23:45.398Z",
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -721,6 +721,104 @@
           "IAZ077",
           "ILZ009",
           "ILZ015"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "cisa-ics:page-change",
+      "sourceId": "cisa-ics",
+      "title": "ICS Advisories | CISA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Cyber / OT",
+      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
+      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
+    },
+    {
+      "id": "cdc:page-change",
+      "sourceId": "cdc",
+      "title": "Current Outbreaks | Foodborne Outbreaks | CDC",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
+      "scope": "Category signals only until company/lot exposure is verified"
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.834237a0a4dbcecc02f2c62db336f2e519cfab0c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
+      "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
+      "observedAt": "2026-12-16T12:20:00-06:00",
+      "retrievedAt": "2026-12-16T18:22:34.589Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017095",
+          "017175",
+          "017143",
+          "017123",
+          "017203",
+          "017057"
+        ],
+        "UGC": [
+          "ILZ027",
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031",
+          "ILZ036"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -911,32 +1009,6 @@
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T11:22:08.421Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "cisa-ics:page-change",
-      "sourceId": "cisa-ics",
-      "title": "ICS Advisories | CISA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T11:22:08.421Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories",
-      "scope": "ICS/OT, PLC, HMI, SCADA and vendor compromise; no scanning of facilities"
     },
     {
       "id": "usgs:page-change",
@@ -1730,32 +1802,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-16T04:23:17.622Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-15T21:25:20.085Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "cisa-kev:CVE-2026-115731",
@@ -5925,19 +5971,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cdc:page-change",
-      "sourceId": "cdc",
-      "title": "Current Outbreaks | Foodborne Outbreaks | CDC",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-09T19:22:42.289Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "scope": "Category signals only until company/lot exposure is verified"
     },
     {
       "id": "federal-register:2026-24437",
@@ -36016,36 +36049,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fe949ec5217f832497d8e294d5d734b414e723b.004.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:50PM CDT until September 27 at 1:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Ralls, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Saverton. * WHEN...From Thursday evening to Sunday afternoon. * IMPACTS...At 15.5 feet, An access road to riverside raised homes on the riverward side of the Sny levee begins to flood near this level. * ADDITIONAL DETAILS... - At 8:00 PM CDT Tuesday the stage was 13.2 feet and rising. - Forecast...The river is expected to rise above fl",
-      "observedAt": "2026-09-22T21:50:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T10:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029173"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC173"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 12,
   "remaining": 0,
-  "collectedAt": "2026-12-16T17:21:42.321Z",
+  "collectedAt": "2026-12-16T18:22:34.589Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107713,7 +107721,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T17:21:42.322Z",
+      "asOf": "2026-12-16T18:22:46.046Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
