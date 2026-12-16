@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-16T14:22:47.670Z",
-      "hash": "0ffa9ce086b791bba256e0ccb458fe0c278df4ef174127526de754e7f9c0aff6",
-      "etag": "W/\"558f0a531af43a5847ebcf4c743b9a33\"",
-      "count": 3,
+      "fetchedAt": "2026-12-16T16:23:45.398Z",
+      "hash": "34e1c029ebdfc82bb8633655f405873d8d7805b6087d3bb609a8a6cbd102fe66",
+      "etag": "W/\"260854ff3502faf21159b630e3a64644\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-16T14:22:47.670Z",
-      "hash": "fd4474a0cbb1de232d9ae04aa7dae03cc602c6d3d9b4aa544583e2f8892e6bac",
-      "etag": "W/\"d3ffb93f65ae41b6bb16f05db5e5b69c\"",
+      "fetchedAt": "2026-12-16T16:23:45.398Z",
+      "hash": "0da56026aea80ae853290952773c5460d502e956fbfdfdd5ec42f69cb8b72efc",
+      "etag": "W/\"41ea919ce170b84a78e2182d9ee76571\"",
       "count": 0,
       "changed": true
     },
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-16T12:25:56.139Z",
+      "fetchedAt": "2026-12-16T16:23:45.398Z",
       "hash": "08e9a4a1821ba8c291b2f79b2d2d30aac56dfa6cbda45235ba8085e3b9605490",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -643,6 +643,88 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.369dc53971044a3aaba02ae5fb8db099c11cdb28.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 10:17AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T10:17:00-06:00",
+      "retrievedAt": "2026-12-16T16:23:45.398Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T18:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017177",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.369dc53971044a3aaba02ae5fb8db099c11cdb28.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 10:17AM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Whiteside; Rock Island: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. * WHERE...In Illinois, Rock Island and Whiteside Counties. In Iowa, Cedar, Clinton, Iowa, Johnson, Muscatine, Scott, Keokuk, and Washington Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T10:17:00-06:00",
+      "retrievedAt": "2026-12-16T16:23:45.398Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-16T18:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019095",
+          "019103",
+          "019031",
+          "019045",
+          "019139",
+          "019163",
+          "019107",
+          "019183",
+          "017195",
+          "017161"
+        ],
+        "UGC": [
+          "IAZ063",
+          "IAZ064",
+          "IAZ065",
+          "IAZ066",
+          "IAZ067",
+          "IAZ068",
+          "IAZ076",
+          "IAZ077",
+          "ILZ009",
+          "ILZ015"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.94175910fe882c32a6bdcbe92265119cdc7696ab.001.1",
       "sourceId": "nws-il",
@@ -35959,61 +36041,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fe949ec5217f832497d8e294d5d734b414e723b.005.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:50PM CDT until September 28 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Lincoln, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Winfield. * WHEN...From Friday morning to late Sunday night. * IMPACTS...At 27.5 feet, At this stage, Lock and Dam 25 will stockpile 200 tons of sand, 12,000 sandbags, and 10,000 square feet of polyethylene plastic as a precaution. * ADDITIONAL DETAILS... - At 9:30 PM CDT Tuesday the stage was 22.3 feet and rising. - Forecast...Th",
-      "observedAt": "2026-09-22T21:50:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T10:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029113"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC113"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8fe949ec5217f832497d8e294d5d734b414e723b.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 22 at 9:50PM CDT until September 28 at 4:00PM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...From late Wednesday night to Monday afternoon. * IMPACTS...At 27.2 feet, Silo Park just northwest of Clarksville off Highway 79 begins flooding. * ADDITIONAL DETAILS... - At 9:30 PM CDT Tuesday the stage was 23.0 feet and rising. - Forecast...The river is expected to rise above flood stage early Thursday morning",
-      "observedAt": "2026-09-22T21:50:00-05:00",
-      "retrievedAt": "2026-09-23T11:46:45.131Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T10:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-16T15:21:49.948Z",
+  "collectedAt": "2026-12-16T16:23:45.398Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -107681,7 +107713,7 @@
     },
     {
       "date": "2026-12-16",
-      "asOf": "2026-12-16T15:21:49.949Z",
+      "asOf": "2026-12-16T16:23:46.059Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
