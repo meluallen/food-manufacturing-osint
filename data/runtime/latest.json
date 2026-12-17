@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:25:30.546Z",
-      "hash": "715e84e93fb18a4db85ee4accdfadd6a31b49624f0097928aab6a47dcf8547dd",
-      "etag": "W/\"480b82ad3a56c86eed2f54c175129bc0\"",
-      "count": 6,
+      "fetchedAt": "2026-12-17T15:23:20.101Z",
+      "hash": "ffc29f680f8916b61eb38caa53289534bbd88fae9ec1cbba949f02e190397855",
+      "etag": "W/\"d129efbb18806cf9671b0f23da0cf32b\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-17T13:25:30.546Z",
-      "hash": "7c25b29fdf1338b381482e73cc1c8b4d90d38897c50cb2683dd7d68971ddd4e3",
-      "etag": "W/\"004196e1c87cecc3a7adc682e6613523\"",
+      "fetchedAt": "2026-12-17T15:23:20.101Z",
+      "hash": "7ebcf44a9d68529164799c0deaa8aacae7e2194d75426f3ef549a7ec2fd4b9d5",
+      "etag": "W/\"f1b0f0cb4a1ab7cb462eb5b698388f90\"",
       "count": 3,
       "changed": true
     },
@@ -643,6 +643,180 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.b7f0dcab98b4a9406ea02eb3b130138749f121b4.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 17 at 9:03AM CST by NWS Lincoln IL",
+      "summary": "Stark; Peoria; Marshall; Woodford; Tazewell; McLean: An area of light snow will diminish eastward through 11 am, with up to an additional half inch of snow possible east of Peoria. With temperatures near freezing, bridges, overpasses and untreated roads may have slippery stretches the rest of this morning. Reduce your speed if traveling this morning, and keep your low beam headlights on with the light snow.",
+      "observedAt": "2026-12-17T09:03:00-06:00",
+      "retrievedAt": "2026-12-17T15:23:20.101Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017175",
+          "017143",
+          "017123",
+          "017203",
+          "017179",
+          "017113"
+        ],
+        "UGC": [
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031",
+          "ILZ037",
+          "ILZ038"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.a3d3f2b946e7e1f47e863a9526da9beacdb3b517.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 17 at 8:47AM CST by NWS La Crosse WI",
+      "summary": "Winneshiek; Allamakee; Wabasha; Olmsted; Winona; Fillmore; Houston; Buffalo; Trempealeau; Jackson; La Crosse; Monroe; Vernon: Be on the lookout for slippery road conditions early this morning as several bands of freezing drizzle move southeastward through southeastern Minnesota and southwestern Wisconsin. These slick spots will be most pronounced on untreated and elevated surfaces. Please slow down and use caution when driving this morning due to the combination of any residual snow-covered roadways and this freezing drizzle.",
+      "observedAt": "2026-12-17T08:47:00-06:00",
+      "retrievedAt": "2026-12-17T15:23:20.101Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-17T10:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019191",
+          "019005",
+          "027157",
+          "027109",
+          "027169",
+          "027045",
+          "027055",
+          "055011",
+          "055121",
+          "055053",
+          "055063",
+          "055081",
+          "055123"
+        ],
+        "UGC": [
+          "IAZ010",
+          "IAZ011",
+          "MNZ079",
+          "MNZ087",
+          "MNZ088",
+          "MNZ095",
+          "MNZ096",
+          "WIZ032",
+          "WIZ033",
+          "WIZ034",
+          "WIZ041",
+          "WIZ042",
+          "WIZ053"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.34465704a4db29670ac5ae1c2152a082568af6bb.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 17 at 8:34AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Fond Du Lac; Sheboygan; Dodge; Washington; Ozaukee; Jefferson; Waukesha; Milwaukee; Rock; Walworth; Racine; Kenosha: Light snow will continue for southeastern WI through the remainder of the morning. Still could see slick spots, especially on elevated and untreated surfaces along with intermittent reduction in visibility as low as 1 sm. Motorists are urged to use caution by slowing down, keeping extra distance between vehicles, and allowing extra time to reach your destination.",
+      "observedAt": "2026-12-17T08:34:00-06:00",
+      "retrievedAt": "2026-12-17T15:23:20.101Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-17T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055039",
+          "055117",
+          "055027",
+          "055131",
+          "055089",
+          "055055",
+          "055133",
+          "055079",
+          "055105",
+          "055127",
+          "055101",
+          "055059"
+        ],
+        "UGC": [
+          "WIZ051",
+          "WIZ052",
+          "WIZ058",
+          "WIZ059",
+          "WIZ060",
+          "WIZ064",
+          "WIZ065",
+          "WIZ066",
+          "WIZ069",
+          "WIZ070",
+          "WIZ071",
+          "WIZ072"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.5a7ffa9fdefa69fc7ff62298be53bb8b8d3d6808.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 17 at 7:48AM CST by NWS Green Bay WI",
+      "summary": "Northern Marinette County; Menominee; Northern Oconto County; Door; Shawano; Waupaca; Outagamie; Brown; Kewaunee; Waushara; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: Light snows will continue across northeast and east-central Wisconsin through mid-morning, producing reduced visibilities at times and snow covered and slippery roads. Freezing drizzle may mix in at times creating a light coating of ice on elevated surfaces such as bridges and overpasses. Motorists are urged to use caution by slowing down, keeping extra distance between vehicles, and allowing extra time to reach your destination.",
+      "observedAt": "2026-12-17T07:48:00-06:00",
+      "retrievedAt": "2026-12-17T15:23:20.101Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-17T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055075",
+          "055078",
+          "055083",
+          "055029",
+          "055115",
+          "055135",
+          "055087",
+          "055009",
+          "055061",
+          "055137",
+          "055139",
+          "055015",
+          "055071"
+        ],
+        "UGC": [
+          "WIZ013",
+          "WIZ020",
+          "WIZ021",
+          "WIZ022",
+          "WIZ031",
+          "WIZ037",
+          "WIZ038",
+          "WIZ039",
+          "WIZ040",
+          "WIZ045",
+          "WIZ048",
+          "WIZ049",
+          "WIZ050",
+          "WIZ073",
+          "WIZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.c2d7bd69650fd675872552fcc299ef6587cd3afc.002.1",
       "sourceId": "nws-il",
@@ -36312,115 +36486,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.ac27a9331e447edbb6ed6ae078eb192786840c4b.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 24 at 4:09AM CDT until September 25 at 5:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following river in Illinois... Wisconsin... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Friday afternoon. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 3:00 AM CDT Thursday the stage was 11.8 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 3:00 AM CDT Thursday was 12.1 feet. - Forecast...The river is expected to fall below flood stage late tomorrow morning and continue fall",
-      "observedAt": "2026-09-24T04:09:00-05:00",
-      "retrievedAt": "2026-09-24T15:12:35.007Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T16:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.5aa96eab47192f62e8a8d026feaa4d88441f6510.001.1",
-      "sourceId": "nws-il",
-      "title": "Beach Hazards Statement issued September 24 at 2:55AM CDT until September 24 at 12:00PM CDT by NWS Chicago IL",
-      "summary": "Lake: * WHAT...High wave action and dangerous currents expected at Lake Michigan beaches. Waves 3 to 5 ft expected. * WHERE...Lake County IL. * WHEN...Through Thursday morning. * IMPACTS...Swimming conditions will be life threatening, especially for inexperienced swimmers.",
-      "observedAt": "2026-09-24T02:55:00-05:00",
-      "retrievedAt": "2026-09-24T15:12:35.007Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T12:00:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILZ006"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ac27a9331e447edbb6ed6ae078eb192786840c4b.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 24 at 4:09AM CDT until September 25 at 5:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following river in Illinois... Wisconsin... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Friday afternoon. * IMPACTS...At 12.0 feet, Water is up to the first floor levels of some homes in the Town of Wheatland, Silver Lake and Village of Salem Lakes area along Riverside Drive and Shorewood Drive. Hoosier Creek Rd floods. * ADDITIONAL DETAILS... - At 3:00 AM CDT Thursday the stage was 11.8 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 3:00 AM CDT Thursday was 12.1 feet. - Forecast...The river is expected to fall below flood stage late tomorrow morning and continue fall",
-      "observedAt": "2026-09-24T04:09:00-05:00",
-      "retrievedAt": "2026-09-24T15:12:35.007Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-24T16:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.3a84191da7e6b4db606df2c36fabcc02466648f9.001.1",
-      "sourceId": "nws-wi",
-      "title": "Beach Hazards Statement issued September 24 at 3:09AM CDT until September 24 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Sheboygan; Ozaukee; Milwaukee; Racine; Kenosha: * WHAT...Life threatening waves of 3 to 5 feet and dangerous currents are expected. * WHERE...Sheboygan, Ozaukee, Milwaukee, Racine and Kenosha Counties. * WHEN...Through early Thursday afternoon. * IMPACTS...Dangerous swimming conditions are expected due to high waves and onshore winds.",
-      "observedAt": "2026-09-24T03:09:00-05:00",
-      "retrievedAt": "2026-09-24T15:12:35.007Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-24T11:15:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055117",
-          "055089",
-          "055079",
-          "055101",
-          "055059"
-        ],
-        "UGC": [
-          "WIZ052",
-          "WIZ060",
-          "WIZ066",
-          "WIZ071",
-          "WIZ072"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-17T14:22:21.344Z",
+  "collectedAt": "2026-12-17T15:23:20.101Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -108879,7 +108949,7 @@
     },
     {
       "date": "2026-12-17",
-      "asOf": "2026-12-17T14:22:21.345Z",
+      "asOf": "2026-12-17T15:23:21.496Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
