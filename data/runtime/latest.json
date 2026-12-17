@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-17T04:23:44.523Z",
-      "hash": "608d7dad3bb02f82b7c0716a2222bba587c0e210ddedfb2e4f906100a57d8c2f",
-      "etag": "W/\"f092a5190adf9a1ad3af111b0ce786a4\"",
-      "count": 7,
+      "fetchedAt": "2026-12-17T06:30:22.892Z",
+      "hash": "a1041ae6714cd19292f51844b6f52c0dc35613a582d26b2fdbdb8e08bdb69627",
+      "etag": "W/\"7ba728947621380c5d5ca9e838a20217\"",
+      "count": 6,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-17T04:23:44.523Z",
-      "hash": "e351deea88041927604c4d2a9ac2a02d90f68a45057a59627e494010c3635f13",
-      "etag": "W/\"cdc9fe84a0a65201d18dac075320cee8\"",
+      "fetchedAt": "2026-12-17T06:30:22.892Z",
+      "hash": "29b4c22e475cd49e510306211cb14eb2a76f4772cefb59fb2ec9966df05c8134",
+      "etag": "W/\"489198bc93d8a9286707fb517a2e8d35\"",
       "count": 2,
       "changed": true
     },
@@ -642,45 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.834237a0a4dbcecc02f2c62db336f2e519cfab0c.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
-      "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
-      "observedAt": "2026-12-16T12:20:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-17T00:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017095",
-          "017175",
-          "017143",
-          "017123",
-          "017203",
-          "017057"
-        ],
-        "UGC": [
-          "ILZ027",
-          "ILZ028",
-          "ILZ029",
-          "ILZ030",
-          "ILZ031",
-          "ILZ036"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.0c9d876377746cab7aa09d428234396124ffaddd.001.1",
       "sourceId": "nws-il",
       "title": "Winter Weather Advisory issued December 16 at 8:05PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of an inch or two, lower amounts along and especially west of a Manchester to Cedar Rapids line. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
       "observedAt": "2026-12-16T20:05:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -721,7 +688,7 @@
       "title": "Winter Weather Advisory issued December 16 at 8:05PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
       "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Louisa; Henry; Des Moines; Whiteside; Rock Island; Henry; Bureau; Putnam; Mercer; Henderson; Warren: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...Portions of north central, northwest, and west central Illinois and east central and southeast Iowa. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roads, and especially bridges and overpasses, will likely become slick and hazardous.",
       "observedAt": "2026-12-16T20:05:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -780,7 +747,7 @@
       "title": "Special Weather Statement issued December 16 at 8:52PM CST by NWS Chicago IL",
       "summary": "Winnebago; Boone; McHenry; Lake; Ogle; Lee; De Kalb; Kane; DuPage; La Salle; Kendall; Grundy; Northern Cook; Central Cook; Southern Cook; Northern Will; Southern Will; Eastern Will: A period of snow will develop across the region very late tonight and into Thursday morning. Slippery travel conditions and reduced visibilities will likely impact parts of the Thursday morning commute. Motorists should use caution and allow for extra travel time if traveling Thursday morning.",
       "observedAt": "2026-12-16T20:52:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -833,7 +800,7 @@
       "title": "Special Weather Statement issued December 16 at 8:52PM CST by NWS Chicago IL",
       "summary": "Kankakee; Livingston; Iroquois; Ford; Lake; Porter; Newton; Jasper; Benton: Precipitation will develop late tonight and may initially fall as a period of freezing rain before changing over to wet snow through early Thursday morning. This combination is expected to result in areas of slick travel conditions, especially on untreated or elevated surfaces like bridge decks and overpasses. Motorists should use caution and allow for extra travel time if traveling Thursday morning.",
       "observedAt": "2026-12-16T20:52:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -872,7 +839,7 @@
       "title": "Winter Weather Advisory issued December 16 at 8:44PM CST until December 17 at 9:00AM CST by NWS Lincoln IL",
       "summary": "Knox; Stark; Peoria; Marshall; Woodford: * WHAT...Mixed precipitation expected. Total snow accumulations up to one inch and ice accumulations of a light glaze. * WHERE...Portions of central and west central Illinois. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
       "observedAt": "2026-12-16T20:44:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -903,7 +870,7 @@
       "title": "Special Weather Statement issued December 16 at 8:43PM CST by NWS Lincoln IL",
       "summary": "Fulton; Tazewell; McLean; De Witt; Piatt; Champaign; Vermilion: A period of light freezing rain is possible for parts of central IL, along a line from Canton east through Bloomington, Champaign, and Danville. While any freezing rain would be very light, it can cause a light glaze on elevated surfaces like bridges,overpasses, and untreated roads, potentially making them slippery. If traveling in these areas for the Thursday morning commute, use caution and reduce your speed.",
       "observedAt": "2026-12-16T20:43:00-06:00",
-      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -928,6 +895,165 @@
           "ILZ044",
           "ILZ045",
           "ILZ046"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.3448bfc03585d996c8d956d7f09fb010f1f864e4.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 16 at 11:58PM CST by NWS Green Bay WI",
+      "summary": "Menominee; Door; Marathon; Shawano; Wood; Portage; Waupaca; Outagamie; Brown; Kewaunee; Waushara; Winnebago; Calumet; Manitowoc; Southern Oconto County: Light snow will continue to spread east across the area tonight, producing snow covered and slippery roads. While amounts will generally stay under an inch, this will be the first accumulating snow of the season for many areas. Freezing drizzle could mix in at times as well, especially across central Wisconsin overnight. Motorists are urged to use extra caution by slowing down, keeping extra distance between vehicles and allowing extra time to reach your destination.",
+      "observedAt": "2026-12-16T23:58:00-06:00",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-17T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055078",
+          "055029",
+          "055073",
+          "055115",
+          "055141",
+          "055097",
+          "055135",
+          "055087",
+          "055009",
+          "055061",
+          "055137",
+          "055139",
+          "055015",
+          "055071",
+          "055083"
+        ],
+        "UGC": [
+          "WIZ020",
+          "WIZ022",
+          "WIZ030",
+          "WIZ031",
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ038",
+          "WIZ039",
+          "WIZ040",
+          "WIZ045",
+          "WIZ048",
+          "WIZ049",
+          "WIZ050",
+          "WIZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.b86196f3973a41a66805880c59b2f4819d5a9e9b.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 16 at 11:58PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Wabasha; Dodge; Olmsted; Winona; Mower; Fillmore; Houston; Clark; Buffalo; Trempealeau; Jackson; La Crosse; Monroe; Juneau; Adams; Vernon; Crawford; Richland; Grant: Light snowfall across western Wisconsin, southeast Minnesota, and northeast Iowa is resulting in slippery travel conditions on area roadways. Patchy freezing drizzle is also possible through the early morning hours. Motorists are urged to use caution if traveling overnight.",
+      "observedAt": "2026-12-16T23:58:00-06:00",
+      "retrievedAt": "2026-12-17T06:30:22.892Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-17T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019089",
+          "019191",
+          "019005",
+          "019067",
+          "019037",
+          "019065",
+          "019043",
+          "027157",
+          "027039",
+          "027109",
+          "027169",
+          "027099",
+          "027045",
+          "027055",
+          "055019",
+          "055011",
+          "055121",
+          "055053",
+          "055063",
+          "055081",
+          "055057",
+          "055001",
+          "055123",
+          "055023",
+          "055103",
+          "055043"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ009",
+          "IAZ010",
+          "IAZ011",
+          "IAZ018",
+          "IAZ019",
+          "IAZ029",
+          "IAZ030",
+          "MNZ079",
+          "MNZ086",
+          "MNZ087",
+          "MNZ088",
+          "MNZ094",
+          "MNZ095",
+          "MNZ096",
+          "WIZ029",
+          "WIZ032",
+          "WIZ033",
+          "WIZ034",
+          "WIZ041",
+          "WIZ042",
+          "WIZ043",
+          "WIZ044",
+          "WIZ053",
+          "WIZ054",
+          "WIZ055",
+          "WIZ061"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.834237a0a4dbcecc02f2c62db336f2e519cfab0c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
+      "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
+      "observedAt": "2026-12-16T12:20:00-06:00",
+      "retrievedAt": "2026-12-17T04:23:44.523Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017095",
+          "017175",
+          "017143",
+          "017123",
+          "017203",
+          "017057"
+        ],
+        "UGC": [
+          "ILZ027",
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031",
+          "ILZ036"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36076,62 +36202,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d510ad02415df16813a5e850b3d404e40de39fb5.001.1",
-      "sourceId": "nws-wi",
-      "title": "Beach Hazards Statement issued September 23 at 3:25AM CDT until September 23 at 10:00PM CDT by NWS Duluth MN",
-      "summary": "Carlton/South St. Louis; Douglas: * WHAT...Dangerous swimming conditions are expected along the Lake Superior shoreline due to high wave action and strong rip currents. * WHERE...Minnesota Park Point and Wisconsin Point Beaches. * WHEN...From noon CDT today through this evening. * IMPACTS...Life-threatening waves and rip currents are expected. Stay out of the water and stay away from dangerous areas like piers and breakwalls.",
-      "observedAt": "2026-09-23T03:25:00-05:00",
-      "retrievedAt": "2026-09-23T23:45:52.596Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-23T21:30:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "027017",
-          "027137",
-          "055031"
-        ],
-        "UGC": [
-          "MNZ037",
-          "WIZ001"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a34c99144c691c91d914a70d1cf8238934859904.003.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 23 at 12:06PM CDT until September 26 at 7:00PM CDT by NWS St Louis MO",
-      "summary": "Adams, IL; Lewis, MO: ...The Flood Warning is extended for the following rivers in Illinois...Missouri... Mississippi River at Clarksville. Mississippi River at Saverton. Mississippi River at Hannibal. Mississippi River at Winfield. ...The Flood Warning continues for the following rivers in Illinois...Missouri... Mississippi River at Canton. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Canton. * WHEN...From Friday morning to Saturday evening. * IMPACTS...At 14.0 feet, Both banks begin to overflow. * ADDITIONAL DETAILS... - At 10:00 AM CDT Wednesday the stage was 12.7 feet. - Forecast...The river is expected to rise to a crest of 15.0 feet Friday morning. It will then fall below flood stage early Friday afternoon. - ",
-      "observedAt": "2026-09-23T12:06:00-05:00",
-      "retrievedAt": "2026-09-23T23:45:52.596Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T00:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017001",
-          "029111"
-        ],
-        "UGC": [
-          "ILC001",
-          "MOC111"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-17T05:23:21.670Z",
+  "collectedAt": "2026-12-17T06:30:22.892Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -108590,7 +108665,7 @@
     },
     {
       "date": "2026-12-17",
-      "asOf": "2026-12-17T05:23:21.672Z",
+      "asOf": "2026-12-17T06:30:24.065Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
