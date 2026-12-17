@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-17T00:37:42.096Z",
-      "hash": "460a6b7e07210c1e567fc46031859e21b6742dc2876880e6440a7742ae014086",
-      "etag": "W/\"e010eb2083d6f23ef65bad83e2f4939c\"",
-      "count": 5,
+      "fetchedAt": "2026-12-17T02:24:34.496Z",
+      "hash": "1b0411c7908439c516db64b9a52f223e82fe7f7476e27cb2d537a7639533fd5e",
+      "etag": "W/\"bbaa1abcdfe0962352797f20d3a25bf7\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-17T00:37:42.096Z",
-      "hash": "b2665abcf3fa7026fb0e2b0b7f067f592ab8da84de21a2542e5d71cd12b63f56",
-      "etag": "W/\"f61e27b6d421dc8c797596616d9b190f\"",
+      "fetchedAt": "2026-12-17T02:24:34.496Z",
+      "hash": "8be6072733d2ea1e413095a11c00b4a8d5f410107548ac4cadc4f948a923c0bf",
+      "etag": "W/\"91533cf0fa3c7bad17189834f387b236\"",
       "count": 0,
       "changed": true
     },
@@ -647,7 +647,7 @@
       "title": "Special Weather Statement issued December 16 at 12:20PM CST by NWS Lincoln IL",
       "summary": "Knox; Stark; Peoria; Marshall; Woodford; Fulton: A mixture of light snow and light freezing rain is likely to overspread the area during overnight, and continue into mid Thursday morning. Snowfall amounts should generally be less than 1 inch south of a Galesburg to Lacon line, and near 1 inch along and north of Galesburg to Lacon. There could also be a light icing glaze on elevated surfaces like bridges and overpasses and untreated roads potentially making them slippery overnight until 9 am Thursday. If traveling along and north of a Canton to Peoria to El Paso line, use caution and reduce your speed.",
       "observedAt": "2026-12-16T12:20:00-06:00",
-      "retrievedAt": "2026-12-17T00:37:42.096Z",
+      "retrievedAt": "2026-12-17T02:24:34.496Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -670,6 +670,137 @@
           "ILZ030",
           "ILZ031",
           "ILZ036"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.994d0107819e1bb81bd2fd118016d9468d1483c6.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 4:31PM CST until December 17 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "Knox; Stark; Peoria; Marshall; Woodford: * WHAT...Mixed precipitation expected. Light freezing rain will create ice accumulations of a light glaze overnight, followed by snow accumulations up to one inch through mid morning Thursday. * WHERE...Portions of central and west central Illinois. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T16:31:00-06:00",
+      "retrievedAt": "2026-12-17T02:24:34.496Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017095",
+          "017175",
+          "017143",
+          "017123",
+          "017203"
+        ],
+        "UGC": [
+          "ILZ027",
+          "ILZ028",
+          "ILZ029",
+          "ILZ030",
+          "ILZ031"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.0c9d876377746cab7aa09d428234396124ffaddd.001.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 8:05PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Jo Daviess; Stephenson; Carroll: * WHAT...Snow expected. Total snow accumulations of an inch or two, lower amounts along and especially west of a Manchester to Cedar Rapids line. * WHERE...In Illinois, Carroll, Jo Daviess, and Stephenson Counties. In Iowa, Benton, Jackson, Jones, Linn, Buchanan, Delaware, and Dubuque Counties. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-16T20:05:00-06:00",
+      "retrievedAt": "2026-12-17T02:24:34.496Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T04:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "017085",
+          "017177",
+          "017015"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.0c9d876377746cab7aa09d428234396124ffaddd.002.1",
+      "sourceId": "nws-il",
+      "title": "Winter Weather Advisory issued December 16 at 8:05PM CST until December 17 at 9:00AM CST by NWS Quad Cities IA IL",
+      "summary": "Iowa; Johnson; Cedar; Clinton; Muscatine; Scott; Keokuk; Washington; Louisa; Henry; Des Moines; Whiteside; Rock Island; Henry; Bureau; Putnam; Mercer; Henderson; Warren: * WHAT...Snow expected with a wintry mix possible. Total snow accumulations of 1 to 2 inches. A brief period of freezing rain may result in a light glaze of ice mainly along and south of Interstate 80. * WHERE...Portions of north central, northwest, and west central Illinois and east central and southeast Iowa. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Roads, and especially bridges and overpasses, will likely become slick and hazardous.",
+      "observedAt": "2026-12-16T20:05:00-06:00",
+      "retrievedAt": "2026-12-17T02:24:34.496Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-17T04:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019095",
+          "019103",
+          "019031",
+          "019045",
+          "019139",
+          "019163",
+          "019107",
+          "019183",
+          "019115",
+          "019087",
+          "019057",
+          "017195",
+          "017161",
+          "017073",
+          "017011",
+          "017155",
+          "017131",
+          "017071",
+          "017187"
+        ],
+        "UGC": [
+          "IAZ063",
+          "IAZ064",
+          "IAZ065",
+          "IAZ066",
+          "IAZ067",
+          "IAZ068",
+          "IAZ076",
+          "IAZ077",
+          "IAZ078",
+          "IAZ088",
+          "IAZ089",
+          "ILZ009",
+          "ILZ015",
+          "ILZ016",
+          "ILZ017",
+          "ILZ018",
+          "ILZ024",
+          "ILZ025",
+          "ILZ026"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -791,37 +922,6 @@
           "ILZ024",
           "ILZ025",
           "ILZ026"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.994d0107819e1bb81bd2fd118016d9468d1483c6.001.1",
-      "sourceId": "nws-il",
-      "title": "Winter Weather Advisory issued December 16 at 4:31PM CST until December 17 at 9:00AM CST by NWS Lincoln IL",
-      "summary": "Knox; Stark; Peoria; Marshall; Woodford: * WHAT...Mixed precipitation expected. Light freezing rain will create ice accumulations of a light glaze overnight, followed by snow accumulations up to one inch through mid morning Thursday. * WHERE...Portions of central and west central Illinois. * WHEN...From midnight tonight to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-16T16:31:00-06:00",
-      "retrievedAt": "2026-12-17T00:37:42.096Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-17T00:45:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017095",
-          "017175",
-          "017143",
-          "017123",
-          "017203"
-        ],
-        "UGC": [
-          "ILZ027",
-          "ILZ028",
-          "ILZ029",
-          "ILZ030",
-          "ILZ031"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -35903,63 +36003,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a19c3b34911b3f7ee96bf38cb64eed7c94cff02f.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 23 at 11:20AM CDT until September 29 at 1:00PM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning is extended for the following rivers in Illinois... Des Plaines River near Gurnee affecting Lake IL County. Des Plaines River near Russell affecting Lake IL County. * WHAT...Moderate flooding is occurring and moderate flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until Tuesday afternoon. * IMPACTS...At 9.5 feet, Residential structures threatened along Russell Road between the river and Kilbourne Road. Industrial parking lots threatened along Kilbourne Road. * ADDITIONAL DETAILS... - At 10:30 AM CDT Wednesday the stage was 9.3 feet. - Forecast...The river is expected to fall below flood stage Tuesday morning and continue falling to 6.8 feet Wednesday, September 30. - Flood stage is 7.0 feet. - http://www.weather.gov",
-      "observedAt": "2026-09-23T11:20:00-05:00",
-      "retrievedAt": "2026-09-23T23:45:52.596Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T05:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 23 at 11:05AM CDT until September 25 at 7:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines, IA; Lee, IA; Hancock, IL; Henderson, IL: ...The Flood Warning continues for the following rivers in Illinois...Iowa... Mississippi River at Gladstone LD18 affecting Henderson and Des Moines Counties. Mississippi River at Burlington affecting Henderson, Lee, Des Moines and Hancock Counties. ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Gregory Landing affecting Clark and Hancock Counties. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Burlington. * WHEN...From Thursday morning to Friday evening. * IMPACTS...At 15.0 feet, agricultural flooding occurs. * ADDITIONAL DETAILS... - At 10:00 AM CDT Wednesday the stage was 14.6 feet. - Forecast...The river is expected to rise to a crest of 15.0 feet tomorrow morning. It will then fall below flood stage Frid",
-      "observedAt": "2026-09-23T11:05:00-05:00",
-      "retrievedAt": "2026-09-23T23:45:52.596Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-24T11:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "019111",
-          "017067",
-          "017071"
-        ],
-        "UGC": [
-          "IAC057",
-          "IAC111",
-          "ILC067",
-          "ILC071"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-17T01:21:40.921Z",
+  "collectedAt": "2026-12-17T02:24:34.496Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -108418,7 +108466,7 @@
     },
     {
       "date": "2026-12-17",
-      "asOf": "2026-12-17T01:21:40.922Z",
+      "asOf": "2026-12-17T02:24:35.090Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
