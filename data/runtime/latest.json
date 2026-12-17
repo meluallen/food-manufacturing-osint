@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-17T15:23:20.101Z",
-      "hash": "ffc29f680f8916b61eb38caa53289534bbd88fae9ec1cbba949f02e190397855",
-      "etag": "W/\"d129efbb18806cf9671b0f23da0cf32b\"",
+      "fetchedAt": "2026-12-17T17:22:22.271Z",
+      "hash": "9b7574ee11efea57542190539ce4d7b2c081644d0f3bbc036bc317827f44ee81",
+      "etag": "W/\"e7dd8549ccb4ea2578aa335b9599f4cf\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-17T15:23:20.101Z",
-      "hash": "7ebcf44a9d68529164799c0deaa8aacae7e2194d75426f3ef549a7ec2fd4b9d5",
-      "etag": "W/\"f1b0f0cb4a1ab7cb462eb5b698388f90\"",
-      "count": 3,
+      "fetchedAt": "2026-12-17T17:22:22.271Z",
+      "hash": "74e0ba6d1815a4fb63a71efb1c780d818799d946f2dd5899ca5cee38fc9a6ac6",
+      "etag": "W/\"3271b53a441179626f3ef8680aab37ba\"",
+      "count": 0,
       "changed": true
     },
     {
@@ -644,25 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-17T16:23:04.976Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.b7f0dcab98b4a9406ea02eb3b130138749f121b4.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 17 at 9:03AM CST by NWS Lincoln IL",
       "summary": "Stark; Peoria; Marshall; Woodford; Tazewell; McLean: An area of light snow will diminish eastward through 11 am, with up to an additional half inch of snow possible east of Peoria. With temperatures near freezing, bridges, overpasses and untreated roads may have slippery stretches the rest of this morning. Reduce your speed if traveling this morning, and keep your low beam headlights on with the light snow.",
       "observedAt": "2026-12-17T09:03:00-06:00",
-      "retrievedAt": "2026-12-17T15:23:20.101Z",
+      "retrievedAt": "2026-12-17T17:22:22.271Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -688,6 +675,19 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-17T16:23:04.976Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.a3d3f2b946e7e1f47e863a9526da9beacdb3b517.001.1",
@@ -36488,9 +36488,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 1,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-17T16:23:04.976Z",
+  "collectedAt": "2026-12-17T17:22:22.271Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -108949,7 +108949,7 @@
     },
     {
       "date": "2026-12-17",
-      "asOf": "2026-12-17T16:23:05.409Z",
+      "asOf": "2026-12-17T17:22:22.990Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
