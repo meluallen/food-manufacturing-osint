@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:22:37.846Z",
-      "hash": "0f843fa3aa9aef3b4c9471b566823531fd33e2c5f97c180c59687189c662351b",
-      "etag": "W/\"21418cffd6487e76b0b6a34e9bd5139e\"",
-      "count": 1,
+      "fetchedAt": "2026-12-18T11:23:02.536Z",
+      "hash": "acba492a29193c73257c69223801150c3b9688df79616447de76ea40fb292067",
+      "etag": "W/\"1b21640d03e265af12aa6372c1051d61\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:22:37.846Z",
-      "hash": "c182439e02d86f0daa23e160a5451a799f985a641b99a7cfa540a5d5f48a887f",
-      "etag": "W/\"52325c62df49759279e1d253c199f227\"",
+      "fetchedAt": "2026-12-18T11:23:02.536Z",
+      "hash": "9bc32826d21b060ed54fd06e2f909d67200663fbf4f534116be0c8721d0f2b64",
+      "etag": "W/\"958c22bc2ea17578dc9c46f6237cbe99\"",
       "count": 0,
       "changed": true
     },
@@ -649,6 +649,126 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.a90aa480f3b2d8ac839c9c450fc0532c809b908c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 18 at 4:05AM CST by NWS Paducah KY",
+      "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Scott; Mississippi; New Madrid: Patchy dense fog is possible in far Southern Illinois, the Lower Ohio River, and along and south of the Ohio/Mississippi River confluence. With temperatures below freezing, freezing fog may form, resulting in isolated slick spots. Caution is advised while traveling during the morning commute. Slow down and leave plenty of space in areas of reduced visibility.",
+      "observedAt": "2026-12-18T04:05:00-06:00",
+      "retrievedAt": "2026-12-18T11:23:02.536Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-18T08:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017199",
+          "017165",
+          "017181",
+          "017087",
+          "017151",
+          "017003",
+          "017153",
+          "017127",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ085",
+          "ILZ086",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.f79b60ca391fb3f144b8591511ccb69f08da485e.001.1",
+      "sourceId": "nws-il",
+      "title": "Freezing Fog Advisory issued December 18 at 4:43AM CST until December 18 at 9:00AM CST by NWS Paducah KY",
+      "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Visibility one quarter to one half mile in freezing fog. * WHERE...Portions of southern Illinois, western Kentucky, and southeast Missouri. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous for the morning commute. Slick spots may form on surfaces as a result of freezing fog.",
+      "observedAt": "2026-12-18T04:43:00-06:00",
+      "retrievedAt": "2026-12-18T11:23:02.536Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-18T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017199",
+          "017165",
+          "017181",
+          "017087",
+          "017151",
+          "017003",
+          "017153",
+          "017127",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "021157",
+          "021035",
+          "029207",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ085",
+          "ILZ086",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
+          "KYZ008",
+          "KYZ009",
+          "MOZ110",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-ilx-outlook:page-change",
       "sourceId": "nws-ilx-outlook",
@@ -1337,63 +1457,6 @@
       "category": "Labor",
       "sourceUrl": "https://ides.illinois.gov/resources/labor-market-information.html",
       "scope": "Central Illinois employment, local wages and WARN notices"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a90aa480f3b2d8ac839c9c450fc0532c809b908c.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 18 at 4:05AM CST by NWS Paducah KY",
-      "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Scott; Mississippi; New Madrid: Patchy dense fog is possible in far Southern Illinois, the Lower Ohio River, and along and south of the Ohio/Mississippi River confluence. With temperatures below freezing, freezing fog may form, resulting in isolated slick spots. Caution is advised while traveling during the morning commute. Slow down and leave plenty of space in areas of reduced visibility.",
-      "observedAt": "2026-12-18T04:05:00-06:00",
-      "retrievedAt": "2026-12-18T10:22:37.846Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-18T08:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017199",
-          "017165",
-          "017181",
-          "017087",
-          "017151",
-          "017003",
-          "017153",
-          "017127",
-          "021075",
-          "021105",
-          "021039",
-          "021007",
-          "021145",
-          "021083",
-          "021139",
-          "029201",
-          "029133",
-          "029143"
-        ],
-        "UGC": [
-          "ILZ085",
-          "ILZ086",
-          "ILZ088",
-          "ILZ089",
-          "ILZ090",
-          "ILZ092",
-          "ILZ093",
-          "ILZ094",
-          "KYZ001",
-          "KYZ002",
-          "KYZ003",
-          "KYZ004",
-          "KYZ005",
-          "KYZ006",
-          "KYZ007",
-          "MOZ111",
-          "MOZ112",
-          "MOZ114"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "federal-register:2026-25831",
@@ -36455,36 +36518,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.3fcd6956f22aa6abe15ff3ea3b77e47b80861a5a.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 23 at 9:05PM CDT until September 27 at 7:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Ralls, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. Mississippi River at Louisiana. Mississippi River at Canton. Mississippi River at Hannibal. ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Saverton. Mississippi River at Winfield. River forecasts are based on observed precipitation and forecast precipitation for the next 24 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Saverton. * WHEN...From Friday morning to Sunday evening. * IMPACTS...At 15.5 feet, An access road to riverside raised homes on the riverward side of the Sny levee begins to flood near this level. * ADDITIONAL DETAILS... - At 8:00 PM CDT Wednesday the stage was 14.2 feet. - Forecast...The river is expect",
-      "observedAt": "2026-09-23T21:05:00-05:00",
-      "retrievedAt": "2026-09-24T15:12:35.007Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T09:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029173"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC173"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 43,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-18T10:22:37.846Z",
+  "collectedAt": "2026-12-18T11:23:02.536Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -109734,7 +109772,7 @@
     },
     {
       "date": "2026-12-18",
-      "asOf": "2026-12-18T10:22:55.125Z",
+      "asOf": "2026-12-18T11:23:02.791Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
