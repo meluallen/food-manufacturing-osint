@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-18T12:26:44.812Z",
-      "hash": "ab4a78001a433ad535aa1eb4514bd8fa457bb453b69fbb8db27436faedca0164",
-      "etag": "W/\"f368bbf1645ccd22ad5d6fdf067ee90e\"",
-      "count": 2,
+      "fetchedAt": "2026-12-18T14:22:56.871Z",
+      "hash": "81f053d7de0107a627c2584b3cee11b8b6c2018ec03b65b8cb3c09e7847f5794",
+      "etag": "W/\"55519352e44345aa42bdcabfaee62593\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-18T12:26:44.812Z",
-      "hash": "1e558f3188887924f4b19e8c69a17d74d31287efc1b702f5430c899c7ee229a6",
-      "etag": "W/\"32f87391fa1d3a8ea8c5d823606d862d\"",
+      "fetchedAt": "2026-12-18T14:22:56.871Z",
+      "hash": "d39a7aca1905d023f0c7736db35e013a89f1583c90d6acafc268ffa9b8034f00",
+      "etag": "W/\"2fbbb77a2fff43f73e6a797cd6688f3e\"",
       "count": 0,
       "changed": true
     },
@@ -560,11 +560,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:22:37.846Z",
+      "fetchedAt": "2026-12-18T14:22:56.871Z",
       "hash": "f385df1d0593c8d1a234848e882cafea1cccdc98dd3d3dade9d3bbd38c94d9ce",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -650,69 +650,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a90aa480f3b2d8ac839c9c450fc0532c809b908c.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 18 at 4:05AM CST by NWS Paducah KY",
-      "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Scott; Mississippi; New Madrid: Patchy dense fog is possible in far Southern Illinois, the Lower Ohio River, and along and south of the Ohio/Mississippi River confluence. With temperatures below freezing, freezing fog may form, resulting in isolated slick spots. Caution is advised while traveling during the morning commute. Slow down and leave plenty of space in areas of reduced visibility.",
-      "observedAt": "2026-12-18T04:05:00-06:00",
-      "retrievedAt": "2026-12-18T12:26:44.812Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-18T08:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017199",
-          "017165",
-          "017181",
-          "017087",
-          "017151",
-          "017003",
-          "017153",
-          "017127",
-          "021075",
-          "021105",
-          "021039",
-          "021007",
-          "021145",
-          "021083",
-          "021139",
-          "029201",
-          "029133",
-          "029143"
-        ],
-        "UGC": [
-          "ILZ085",
-          "ILZ086",
-          "ILZ088",
-          "ILZ089",
-          "ILZ090",
-          "ILZ092",
-          "ILZ093",
-          "ILZ094",
-          "KYZ001",
-          "KYZ002",
-          "KYZ003",
-          "KYZ004",
-          "KYZ005",
-          "KYZ006",
-          "KYZ007",
-          "MOZ111",
-          "MOZ112",
-          "MOZ114"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.f79b60ca391fb3f144b8591511ccb69f08da485e.001.1",
       "sourceId": "nws-il",
       "title": "Freezing Fog Advisory issued December 18 at 4:43AM CST until December 18 at 9:00AM CST by NWS Paducah KY",
       "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Stoddard; Scott; Mississippi; New Madrid: * WHAT...Visibility one quarter to one half mile in freezing fog. * WHERE...Portions of southern Illinois, western Kentucky, and southeast Missouri. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous for the morning commute. Slick spots may form on surfaces as a result of freezing fog.",
       "observedAt": "2026-12-18T04:43:00-06:00",
-      "retrievedAt": "2026-12-18T12:26:44.812Z",
+      "retrievedAt": "2026-12-18T14:22:56.871Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -762,6 +705,63 @@
           "KYZ008",
           "KYZ009",
           "MOZ110",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.a90aa480f3b2d8ac839c9c450fc0532c809b908c.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 18 at 4:05AM CST by NWS Paducah KY",
+      "summary": "Williamson; Saline; Union; Johnson; Pope; Alexander; Pulaski; Massac; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Scott; Mississippi; New Madrid: Patchy dense fog is possible in far Southern Illinois, the Lower Ohio River, and along and south of the Ohio/Mississippi River confluence. With temperatures below freezing, freezing fog may form, resulting in isolated slick spots. Caution is advised while traveling during the morning commute. Slow down and leave plenty of space in areas of reduced visibility.",
+      "observedAt": "2026-12-18T04:05:00-06:00",
+      "retrievedAt": "2026-12-18T12:26:44.812Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-18T08:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017199",
+          "017165",
+          "017181",
+          "017087",
+          "017151",
+          "017003",
+          "017153",
+          "017127",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ085",
+          "ILZ086",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
           "MOZ111",
           "MOZ112",
           "MOZ114"
@@ -36698,9 +36698,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-18T13:22:33.771Z",
+  "collectedAt": "2026-12-18T14:22:56.871Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -109950,7 +109950,7 @@
     },
     {
       "date": "2026-12-18",
-      "asOf": "2026-12-18T13:22:33.772Z",
+      "asOf": "2026-12-18T14:22:57.157Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
