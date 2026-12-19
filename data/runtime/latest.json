@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-19T16:22:31.419Z",
-      "hash": "921f2dd4412d974e12d3dfe36fd7e60852eb731b397d001bef6ccbfb9ee5601d",
-      "etag": "W/\"d0823282323e18148db41ecadd2112db\"",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
+      "hash": "2a6fbd79b6542683efe904eb6d7783a5339ec858ad369295fad9ba9493717184",
+      "etag": "W/\"06178bd4a25257b22cc82d631282d434\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-19T16:22:31.419Z",
-      "hash": "3296c6f2dd6c8745fb86b0f166d7beebf4c3dca9ca551f29a60c6fc551df3453",
-      "etag": "W/\"0f28954ba167da36ef01ac42b7e21872\"",
-      "count": 0,
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
+      "hash": "507cc7c4246c6a8845aaff7e8470d4263647cd1d103dc0546c7fe448d2c3ee8d",
+      "etag": "W/\"07ac4ca00cd96fa383a0b97662fe25c1\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "5ab680c08dae062c252653843596d2dfd252bd75779fcb887f8e3893c5e3a12a",
       "etag": "W/\"20cdb-ah5zSlPoNnwMGT3nJxKRJFFsRuA\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
       "etag": "\"1e895d-662edc5024740\"",
       "count": 0,
@@ -75,20 +75,20 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
       "etag": "W/\"16538-1791226471116-gzip\"",
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
-      "hash": "f5f71950ad870f6ff7ea2fff4772f4039ea7d9f3be55782864bcb84bf703570d",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
+      "hash": "b3663a6912c9ece7919a94b88a754c4dc832aad330d12eb0be313ca43fbe118a",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +203,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
-      "hash": "82d7daa4ff27fb2987ad3500468837bf16a9aefdc18068081a843a13f8c834cd",
-      "etag": "\"1797668914\"",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
+      "hash": "aa6a0b810ecfc9d6f2ad6be803b0f6b24890d267272884f009b6971d74454b7c",
+      "etag": "\"1797637956\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -269,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-19T11:21:45.712Z",
+      "fetchedAt": "2026-12-19T18:23:17.100Z",
       "hash": "df5019d5c4beb250e77f408c626104a32a565404842515b78346ee8a196bd0ce",
       "etag": null,
       "count": 0,
@@ -647,12 +647,51 @@
       "title": "MISO |Midcontinent Independent System Operator",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-19T11:21:45.712Z",
+      "retrievedAt": "2026-12-19T18:23:17.100Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Energy / utilities",
       "sourceUrl": "https://www.misoenergy.org/",
       "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-19T18:23:17.100Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.abdaa7fda6cc1f4a57b1554e5c2d18a6b2d11d8e.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 19 at 10:53AM CST by NWS Green Bay WI",
+      "summary": "Northern Marinette County; Door; Southern Marinette County: Moderate snow over far northeast Wisconsin, including Door County, will come to an end by noon, except over far northern Door County near Washington Island where snow will end by 1 pm. Visibility is being reduced to less than one-half mile at times as the snow moves through. A quick inch of snow could occur before the snow ends, especially over northern Door County. Untreated roads could become slippery so give yourself extra time to reach your destination if traveling late this morning.",
+      "observedAt": "2026-12-19T10:53:00-06:00",
+      "retrievedAt": "2026-12-19T18:23:17.100Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-19T12:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055075",
+          "055029"
+        ],
+        "UGC": [
+          "WIZ013",
+          "WIZ022",
+          "WIZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "usgs:page-change",
@@ -666,19 +705,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-19T11:21:45.712Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "river:page-change",
@@ -36419,36 +36445,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6092da4d5fdd1ade0985c7df194081ec1577c54f.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 25 at 4:41AM CDT until September 25 at 4:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning is extended for the following rivers in Wisconsin...Illinois... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. .Residual river flooding remains after recent rains of 3.5 to 4.5 inches over southeastern Wisconsin. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until this afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 4:00 AM CDT Friday the stage was 11.2 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the",
-      "observedAt": "2026-09-25T04:41:00-05:00",
-      "retrievedAt": "2026-09-25T13:54:18.150Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-25T16:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 12,
   "remaining": 0,
-  "collectedAt": "2026-12-19T17:21:09.965Z",
+  "collectedAt": "2026-12-19T18:23:17.100Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -110485,7 +110486,7 @@
     },
     {
       "date": "2026-12-19",
-      "asOf": "2026-12-19T17:21:09.966Z",
+      "asOf": "2026-12-19T18:23:22.660Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
