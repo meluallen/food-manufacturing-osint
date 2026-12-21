@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-21T18:24:35.223Z",
-      "hash": "16fa149eab2e99fd68c08f09cc821a710cd3ae668b1a47b258a627f63254f121",
-      "etag": "W/\"35e3261bebe3bc4629293a9fbdaaa79f\"",
+      "fetchedAt": "2026-12-21T20:23:01.040Z",
+      "hash": "daa3d5f1118b5d7a82f400ab211472484970265134bcd7abb8400be680d2f8a0",
+      "etag": "W/\"b2b2ef193f7841cac34daaa69edc6112\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-21T18:24:35.223Z",
-      "hash": "35bbc7ed94671c6d833c9f8cb0d63f8376179261f97dfbf13987570e7523270e",
-      "etag": "W/\"a17568d7ae0589213a1ae080b58619ac\"",
-      "count": 5,
+      "fetchedAt": "2026-12-21T20:23:01.040Z",
+      "hash": "c0302f93827d78ff1073ab2ee3d7c2d674e841d457331dad71fea482a0f2db2e",
+      "etag": "W/\"0b1751e17725620a6cb759f5f7448ee6\"",
+      "count": 10,
       "changed": true
     },
     {
@@ -554,7 +554,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-21T16:22:24.132Z",
+      "fetchedAt": "2026-12-21T20:23:01.040Z",
       "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
       "count": 0,
@@ -643,6 +643,324 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.001.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 21 at 12:22PM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Chisago; Hennepin; Anoka; Ramsey; Washington; Scott; Dakota; Goodhue; Polk; Barron; St. Croix; Pierce; Dunn; Pepin: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO THURSDAY... .A potent winter system is expected to bring a north-to-south swath of heavy snow along the Minnesota and Wisconsin border beginning Wednesday morning and lasting into Thursday. The main impact will be to travel. As for timing, late Tuesday night there will be a brief period of rain/snow mix to portions of southern and eastern Minnesota and western Wisconsin. This will transition to all snow on Wednesday. The heaviest snow will fall Wednesday morning into Wednesday afternoon. Light snow will continue Wednesday night into Thursday, with some blowing and drifting snow during this time as winds increase, and the snow becomes drier and more",
+      "observedAt": "2026-12-21T12:22:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T02:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "027025",
+          "027053",
+          "027003",
+          "027123",
+          "027163",
+          "027139",
+          "027037",
+          "027049",
+          "055095",
+          "055005",
+          "055109",
+          "055093",
+          "055033",
+          "055091"
+        ],
+        "UGC": [
+          "MNZ053",
+          "MNZ060",
+          "MNZ061",
+          "MNZ062",
+          "MNZ063",
+          "MNZ069",
+          "MNZ070",
+          "MNZ078",
+          "WIZ014",
+          "WIZ015",
+          "WIZ023",
+          "WIZ024",
+          "WIZ025",
+          "WIZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Watch issued December 21 at 12:22PM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Mille Lacs; Kanabec; Sherburne; Isanti; Wright; McLeod; Carver; Rusk; Chippewa; Eau Claire: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO THURSDAY... .A potent winter system is expected to bring a north-to-south swath of heavy snow along the Minnesota and Wisconsin border beginning Wednesday morning and lasting into Thursday. The main impact will be to travel. As for timing, late Tuesday night there will be a brief period of rain/snow mix to portions of southern and eastern Minnesota and western Wisconsin. This will transition to all snow on Wednesday. The heaviest snow will fall Wednesday morning into Wednesday afternoon. Light snow will continue Wednesday night into Thursday, with some blowing and drifting snow during this time as winds increase, and the snow becomes drier and more blowable. As for amount",
+      "observedAt": "2026-12-21T12:22:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T02:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "027095",
+          "027065",
+          "027141",
+          "027059",
+          "027171",
+          "027085",
+          "027019",
+          "055107",
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "MNZ044",
+          "MNZ045",
+          "MNZ051",
+          "MNZ052",
+          "MNZ059",
+          "MNZ066",
+          "MNZ068",
+          "WIZ016",
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 21 at 1:10PM CST until December 24 at 3:00PM CST by NWS Duluth MN",
+      "summary": "Douglas; Bayfield: * WHAT...Heavy mixed precipitation expected. Total snow accumulations between 9 and 14 inches and ice accumulations around a light glaze. Winds gusting as high as 40 mph. * WHERE...Bayfield and Douglas Counties. * WHEN...From 6 AM Wednesday to 3 PM CST Thursday. * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact the Wednesday morning and evening commutes. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
+      "observedAt": "2026-12-21T13:10:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T01:15:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055031",
+          "055007"
+        ],
+        "UGC": [
+          "WIZ001",
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.004.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 21 at 1:10PM CST until December 24 at 3:00PM CST by NWS Duluth MN",
+      "summary": "Burnett; Washburn; Sawyer: * WHAT...Heavy mixed precipitation expected. Total snow accumulations between 4 and 10 inches and ice accumulations around a light glaze. Winds gusting as high as 35 mph. * WHERE...Burnett, Sawyer, and Washburn Counties. * WHEN...From 6 AM Wednesday to 3 PM CST Thursday. * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Wednesday morning and evening commutes. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
+      "observedAt": "2026-12-21T13:10:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T01:15:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055013",
+          "055129",
+          "055113"
+        ],
+        "UGC": [
+          "WIZ006",
+          "WIZ007",
+          "WIZ008"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.006.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Watch issued December 21 at 1:10PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy mixed precipitation possible. Total snow accumulations between 3 and 10 inches and ice accumulations around a light glaze possible. Winds could gust as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...From Wednesday morning through Thursday afternoon. * IMPACTS...Travel could be very difficult. The hazardous conditions could impact the Wednesday morning and evening commutes.",
+      "observedAt": "2026-12-21T13:10:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T01:15:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.007.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Watch issued December 21 at 1:10PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Price: * WHAT...Heavy snow possible. Total snow accumulations between 2 and 4 inches possible. * WHERE...Price County. * WHEN...From Wednesday morning through Thursday afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions could impact the Wednesday morning and evening commutes.",
+      "observedAt": "2026-12-21T13:10:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T01:15:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055099"
+        ],
+        "UGC": [
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.fc82243fc40d287d0a401076ac21f348c8d704e6.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 21 at 12:36PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Taylor; Clark; Jackson: ...WINTER STORM MOVES INTO THE REGION TUESDAY NIGHT THROUGH THURSDAY MORNING... .A winter storm will move into the Upper Midwest Tuesday night and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 4 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Snow expected. Total snow accumulations between 1 and 3 inches. Winds gusting as high as 35 mph. * ",
+      "observedAt": "2026-12-21T12:36:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019",
+          "055053"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029",
+          "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.fc82243fc40d287d0a401076ac21f348c8d704e6.001.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 21 at 12:36PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Floyd; Wabasha; Dodge; Olmsted; Mower; Buffalo: ...WINTER STORM MOVES INTO THE REGION TUESDAY NIGHT THROUGH THURSDAY MORNING... .A winter storm will move into the Upper Midwest Tuesday night and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 4 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Heavy mixed precipitation expected. Total snow accumulations betw",
+      "observedAt": "2026-12-21T12:36:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T00:45:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019067",
+          "027157",
+          "027039",
+          "027109",
+          "027099",
+          "055011"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ018",
+          "MNZ079",
+          "MNZ086",
+          "MNZ087",
+          "MNZ094",
+          "WIZ032"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.fc82243fc40d287d0a401076ac21f348c8d704e6.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 21 at 12:36PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Winneshiek; Allamakee; Fayette; Houston; La Crosse; Monroe; Vernon: ...WINTER STORM MOVES INTO THE REGION TUESDAY NIGHT THROUGH THURSDAY MORNING... .A winter storm will move into the Upper Midwest Tuesday night and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 4 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Mixed precipitation expected. Total snow accumulations ",
+      "observedAt": "2026-12-21T12:36:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019191",
+          "019005",
+          "019065",
+          "027055",
+          "055063",
+          "055081",
+          "055123"
+        ],
+        "UGC": [
+          "IAZ010",
+          "IAZ011",
+          "IAZ029",
+          "MNZ096",
+          "WIZ041",
+          "WIZ042",
+          "WIZ053"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.fc82243fc40d287d0a401076ac21f348c8d704e6.002.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 21 at 12:36PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Howard; Chickasaw; Winona; Fillmore; Trempealeau: ...WINTER STORM MOVES INTO THE REGION TUESDAY NIGHT THROUGH THURSDAY MORNING... .A winter storm will move into the Upper Midwest Tuesday night and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 4 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Mixed precipitation expected. Total snow accumulations between 3 and 6 in",
+      "observedAt": "2026-12-21T12:36:00-06:00",
+      "retrievedAt": "2026-12-21T20:23:01.040Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-22T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019089",
+          "019037",
+          "027169",
+          "027045",
+          "055121"
+        ],
+        "UGC": [
+          "IAZ009",
+          "IAZ019",
+          "MNZ088",
+          "MNZ095",
+          "WIZ033"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.6f115513b573f0a5be07880758f5ef3b5f5dd06a.001.1",
       "sourceId": "nws-wi",
@@ -765,96 +1083,6 @@
           "WIZ032",
           "WIZ033",
           "WIZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.001.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 21 at 12:22PM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Chisago; Hennepin; Anoka; Ramsey; Washington; Scott; Dakota; Goodhue; Polk; Barron; St. Croix; Pierce; Dunn; Pepin: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO THURSDAY... .A potent winter system is expected to bring a north-to-south swath of heavy snow along the Minnesota and Wisconsin border beginning Wednesday morning and lasting into Thursday. The main impact will be to travel. As for timing, late Tuesday night there will be a brief period of rain/snow mix to portions of southern and eastern Minnesota and western Wisconsin. This will transition to all snow on Wednesday. The heaviest snow will fall Wednesday morning into Wednesday afternoon. Light snow will continue Wednesday night into Thursday, with some blowing and drifting snow during this time as winds increase, and the snow becomes drier and more",
-      "observedAt": "2026-12-21T12:22:00-06:00",
-      "retrievedAt": "2026-12-21T18:24:35.223Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-22T02:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "027025",
-          "027053",
-          "027003",
-          "027123",
-          "027163",
-          "027139",
-          "027037",
-          "027049",
-          "055095",
-          "055005",
-          "055109",
-          "055093",
-          "055033",
-          "055091"
-        ],
-        "UGC": [
-          "MNZ053",
-          "MNZ060",
-          "MNZ061",
-          "MNZ062",
-          "MNZ063",
-          "MNZ069",
-          "MNZ070",
-          "MNZ078",
-          "WIZ014",
-          "WIZ015",
-          "WIZ023",
-          "WIZ024",
-          "WIZ025",
-          "WIZ026"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8643e5dafd1452d6181499e24a7d0ef4b14c5836.004.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Watch issued December 21 at 12:22PM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Mille Lacs; Kanabec; Sherburne; Isanti; Wright; McLeod; Carver; Rusk; Chippewa; Eau Claire: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO THURSDAY... .A potent winter system is expected to bring a north-to-south swath of heavy snow along the Minnesota and Wisconsin border beginning Wednesday morning and lasting into Thursday. The main impact will be to travel. As for timing, late Tuesday night there will be a brief period of rain/snow mix to portions of southern and eastern Minnesota and western Wisconsin. This will transition to all snow on Wednesday. The heaviest snow will fall Wednesday morning into Wednesday afternoon. Light snow will continue Wednesday night into Thursday, with some blowing and drifting snow during this time as winds increase, and the snow becomes drier and more blowable. As for amount",
-      "observedAt": "2026-12-21T12:22:00-06:00",
-      "retrievedAt": "2026-12-21T18:24:35.223Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-22T02:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "027095",
-          "027065",
-          "027141",
-          "027059",
-          "027171",
-          "027085",
-          "027019",
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "MNZ044",
-          "MNZ045",
-          "MNZ051",
-          "MNZ052",
-          "MNZ059",
-          "MNZ066",
-          "MNZ068",
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36442,177 +36670,11 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2015-5287",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2015-5287 · Red Hat Automatic Bug Reporting Tool",
-      "summary": "Red Hat Automatic Bug Reporting Tool (ABRT) contains a privilege escalation vulnerability that could allow local users with certain permissions to gain privileges via a symlink attack on a file with a predictable name. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence ",
-      "observedAt": "2026-08-26",
-      "retrievedAt": "2026-09-25T18:41:58.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2015-3246",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2015-3246 · Red Hat Libuser",
-      "summary": "Red Hat libuser contains a race condition vulnerability that allows authenticated local users to corrupt the /etc/passwd file to cause a denial of service or privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-08-26",
-      "retrievedAt": "2026-09-25T18:41:58.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2021-23758",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2021-23758 · Ajax.NET Professional Ajax.NET Professional",
-      "summary": "Ajax.NET Professional (AjaxPro) contains a deserialization of untrusted data vulnerability that could allow for remote code execution via arbitrary .NET classes. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-08-26",
-      "retrievedAt": "2026-09-25T18:41:58.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1433c9e936a6d0ce5bc651c98a52421446dbdc00.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 25 at 9:23AM CDT until September 25 at 4:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Wisconsin...Illinois... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until this afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 9:00 AM CDT Friday the stage was 11.1 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:00 AM CDT Friday was 11.7 feet. - Forecast...The river is expected to fall below f",
-      "observedAt": "2026-09-25T09:23:00-05:00",
-      "retrievedAt": "2026-09-25T18:41:58.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T16:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.1433c9e936a6d0ce5bc651c98a52421446dbdc00.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued September 25 at 9:23AM CDT until September 25 at 4:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Wisconsin...Illinois... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until this afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 9:00 AM CDT Friday the stage was 11.1 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:00 AM CDT Friday was 11.7 feet. - Forecast...The river is expected to fall below f",
-      "observedAt": "2026-09-25T09:23:00-05:00",
-      "retrievedAt": "2026-09-25T18:41:58.658Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-09-25T16:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.ef568e5ec22ed528b4dd4d519af7f3753a533654.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 24 at 8:34PM CDT until September 25 at 7:00PM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines, IA; Lee, IA; Hancock, IL; Henderson, IL: ...The Flood Warning continues for the following rivers in Iowa... Illinois... Mississippi River at Burlington affecting Hancock, Lee, Henderson and Des Moines Counties. Mississippi River at Gladstone LD18 affecting Henderson and Des Moines Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Burlington. * WHEN...Until Friday evening. * IMPACTS...At 15.0 feet, Agricultural flooding occurs. * ADDITIONAL DETAILS... - At 8:00 PM CDT Thursday the stage was 15.1 feet. - Forecast...The river is expected to fall below flood stage just after midnight tonight and continue falling to 10.3 feet Thursday, October 01. - Flood stage is 15.0 feet.",
-      "observedAt": "2026-09-24T20:34:00-05:00",
-      "retrievedAt": "2026-09-25T13:54:18.150Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T19:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "019111",
-          "017067",
-          "017071"
-        ],
-        "UGC": [
-          "IAC057",
-          "IAC111",
-          "ILC067",
-          "ILC071"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.ef568e5ec22ed528b4dd4d519af7f3753a533654.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 24 at 8:34PM CDT until September 26 at 1:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Des Moines, IA; Henderson, IL: ...The Flood Warning continues for the following rivers in Iowa... Illinois... Mississippi River at Burlington affecting Hancock, Lee, Henderson and Des Moines Counties. Mississippi River at Gladstone LD18 affecting Henderson and Des Moines Counties. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Gladstone LD18. * WHEN...Until late Friday night. * ADDITIONAL DETAILS... - At 8:00 PM CDT Thursday the stage was 10.2 feet. - Forecast...The river is expected to fall below flood stage tomorrow morning and continue falling to 4.1 feet Thursday, October 01. - Flood stage is 10.0 feet.",
-      "observedAt": "2026-09-24T20:34:00-05:00",
-      "retrievedAt": "2026-09-25T13:54:18.150Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T20:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019057",
-          "017071"
-        ],
-        "UGC": [
-          "IAC057",
-          "ILC071"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.8ff2165e0da55233b8995df679228eda56292898.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued September 24 at 8:28PM CDT until September 28 at 1:00AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning is extended for the following rivers in Illinois... Des Plaines River near Gurnee affecting Lake IL County. Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from US-41 in Gurnee downstream to Townline Road in Vernon Hills, including the Gurnee gauge. * WHEN...Until late Sunday night. * IMPACTS...At 9.0 feet, Kilbourne Road and Emerald Avenue threatened near Grand Avenue in Gurnee. * ADDITIONAL DETAILS... - At 7:30 PM CDT Thursday the stage was 8.3 feet. - Forecast...The river is expected to crest around 8.3 feet early Friday morning. It will then fall below flood stage Sunday evening. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-09-24T20:28:00-05:00",
-      "retrievedAt": "2026-09-25T13:54:18.150Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-09-25T14:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-21T19:21:55.182Z",
+  "collectedAt": "2026-12-21T20:23:01.040Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -112223,7 +112285,7 @@
     },
     {
       "date": "2026-12-21",
-      "asOf": "2026-12-21T19:21:55.183Z",
+      "asOf": "2026-12-21T20:23:01.491Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
