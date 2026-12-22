@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-22T10:23:28.023Z",
-      "hash": "572f8bf3d388fb143f45a51e13e024fd673e06e3fdb0ea3141ffef38d7146a8b",
-      "etag": "W/\"cf628b4127f655a1f4060d778225984f\"",
+      "fetchedAt": "2026-12-22T12:26:46.769Z",
+      "hash": "f460d59d7c32743ab862db19cb40dd3e5144d671fe9f530ee2ed8e79554561f6",
+      "etag": "W/\"82d35754e6cba6c4bf6fddf8c1f1da5c\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-22T10:23:28.023Z",
-      "hash": "973f41445d38faed52aade73da831578e6b68b833a65ac10cf3285c07f9b8939",
-      "etag": "W/\"8d634da0440ed31565dcbf9a77df81fe\"",
+      "fetchedAt": "2026-12-22T12:26:46.769Z",
+      "hash": "99c53c32a28b728ab7de2acc3e929f1047087de9fd7018307c284cf39089149f",
+      "etag": "W/\"f91b27a7362a457f85aa3e2deb07cb71\"",
       "count": 8,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-22T08:25:30.850Z",
-      "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
+      "fetchedAt": "2026-12-22T12:26:46.769Z",
+      "hash": "4ec9d41875f9da6edead8b2a8973780b18bbcaded77727959a929d90a644277b",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -642,38 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-22T11:22:06.591Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-22T11:22:06.591Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.cf4a0317dd5bd1fd69ccf00a20ee4fcd703664a4.007.2",
       "sourceId": "nws-wi",
       "title": "Winter Weather Advisory issued December 21 at 11:59PM CST until December 24 at 12:00PM CST by NWS Duluth MN",
       "summary": "Price: * WHAT...Mixed precipitation expected. Total snow accumulations between 4 and 6 inches and ice accumulations around a light glaze. * WHERE...Price County. * WHEN...From 6 AM Wednesday to noon CST Thursday. * IMPACTS...Travel could be very difficult. The hazardous conditions could impact the Wednesday morning and evening commutes as well as holiday travel. Gusty winds could blow snow leading to reduced visibilities.",
       "observedAt": "2026-12-21T23:59:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -696,7 +670,7 @@
       "title": "Winter Storm Warning issued December 21 at 11:59PM CST until December 24 at 3:00PM CST by NWS Duluth MN",
       "summary": "Douglas; Bayfield; Burnett; Washburn; Sawyer: * WHAT...Heavy mixed precipitation expected. Total snow accumulations between 6 and 10 inches except between 10 and 14 inches for northern Bayfield County and ice accumulations around a light glaze. Winds gusting as high as 40 mph. * WHERE...Bayfield, Burnett, Douglas, Sawyer, and Washburn Counties. * WHEN...From 6 AM Wednesday to 3 PM CST Thursday. * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact the Wednesday morning and evening commutes. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
       "observedAt": "2026-12-21T23:59:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -727,7 +701,7 @@
       "title": "Winter Storm Warning issued December 21 at 11:59PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
       "summary": "Ashland; Iron: * WHAT...Heavy snow possible. Total snow accumulations between 6 and 10 inches with localized areas over 15 inches for northern Iron and Ashland Counties possible. Winds could gust as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...From 6 AM Wednesday to 6 PM CST Thursday. * IMPACTS...Travel could be very difficult. The hazardous conditions could impact the Wednesday morning and evening commutes as well as holiday travel. Gusty winds could blow snow leading to reduced visibilities.",
       "observedAt": "2026-12-21T23:59:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -752,7 +726,7 @@
       "title": "Winter Storm Warning issued December 22 at 12:58AM CST until December 24 at 6:00AM CST by NWS Twin Cities/Chanhassen MN",
       "summary": "Chisago; Hennepin; Anoka; Ramsey; Washington; Scott; Dakota; Goodhue; Polk; Barron; St. Croix; Pierce; Dunn; Pepin: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO EARLY THURSDAY MORNING... .A Winter Storm Warning is in effect east of a line from Mankato to the Twin Cities Metro and Rush City. A Winter Weather Advisory is in effect west of the warning to a line from New Ulm, to Hutchinson and Lake Mille Lacs. Rain, snow, and possibly some sleet will begin late tonight from Eau Claire to Ladysmith before turning to all snow on Wednesday and spreading west. Snow may be heavy at times through the day before intensity decreases Wednesday evening. Snowfall totals of 5 to 8 inches are likely in the Winter Storm Warning area by late Wednesday night, with the highest amounts across western Wisconsin. Snow totals will",
       "observedAt": "2026-12-22T00:58:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -801,7 +775,7 @@
       "title": "Winter Storm Warning issued December 22 at 12:58AM CST until December 24 at 9:00AM CST by NWS Twin Cities/Chanhassen MN",
       "summary": "Rusk; Chippewa; Eau Claire: ...HEAVY SNOW AND STRONG WINDS WILL IMPACT TRAVEL FROM WEDNESDAY MORNING INTO EARLY THURSDAY MORNING... .A Winter Storm Warning is in effect east of a line from Mankato to the Twin Cities Metro and Rush City. A Winter Weather Advisory is in effect west of the warning to a line from New Ulm, to Hutchinson and Lake Mille Lacs. Rain, snow, and possibly some sleet will begin late tonight from Eau Claire to Ladysmith before turning to all snow on Wednesday and spreading west. Snow may be heavy at times through the day before intensity decreases Wednesday evening. Snowfall totals of 5 to 8 inches are likely in the Winter Storm Warning area by late Wednesday night, with the highest amounts across western Wisconsin. Snow totals will taper off to the west across Minnesota. Additionally, northwest wind gusts of 35 to 40 ",
       "observedAt": "2026-12-22T00:58:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -828,7 +802,7 @@
       "title": "Winter Storm Warning issued December 22 at 2:38AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
       "summary": "Mitchell; Floyd; Wabasha; Dodge; Olmsted; Mower; Buffalo: A winter storm will move into the Upper Midwest tonight and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 6 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Heavy mixed precipitation expected. Total snow accumulations between 5 and 8 inches and ice accumulations around a light glaze. Winds gusting as high as",
       "observedAt": "2026-12-22T02:38:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -863,7 +837,7 @@
       "title": "Winter Storm Warning issued December 22 at 2:38AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
       "summary": "Howard; Chickasaw; Winona; Fillmore; Trempealeau: A winter storm will move into the Upper Midwest tonight and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 6 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Heavy mixed precipitation expected. Total snow accumulations between 4 and 7 inches and ice accumulations around a light glaze. Winds gusting as high as 40 mph.",
       "observedAt": "2026-12-22T02:38:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -894,7 +868,7 @@
       "title": "Winter Weather Advisory issued December 22 at 2:38AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
       "summary": "Winneshiek; Allamakee; Fayette; Houston; Taylor; Clark; Jackson; La Crosse; Monroe; Vernon: A winter storm will move into the Upper Midwest tonight and impacts the region through Thursday morning. A heavy, though narrow, band of snow is expected to develop across portions of northeast Iowa, southeast Minnesota and west-central Wisconsin with snowfall totals in excess of 6 inches likely (40-80% chance). While some uncertainty remains on exactly where the heaviest totals will occur, snowfall totals of 8 inches or greater will be possible in the axis of heaviest snow. Dangerous travel conditions will be likely where the heaviest snow falls as both heavy snow and increasing wind gusts will make travel very difficult. * WHAT...Mixed precipitation expected. Total snow accumulations between 1 and 3 inches and ice accumulations around a light gla",
       "observedAt": "2026-12-22T02:38:00-06:00",
-      "retrievedAt": "2026-12-22T10:23:28.023Z",
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -928,6 +902,45 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-22T12:26:46.769Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-22T11:22:06.591Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-22T11:22:06.591Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.b1aad1e3f2e82fbdca98954de24e3108423df8bb.001.1",
@@ -2719,19 +2732,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://www.ams.usda.gov/services/transportation-analysis/gtr",
       "scope": "Weekly truck, rail, barge and ocean context, not Watershed lane pricing"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-21T08:27:48.812Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "federal-register:2026-25515",
@@ -36324,9 +36324,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-22T11:22:06.591Z",
+  "collectedAt": "2026-12-22T12:26:46.769Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -112724,7 +112724,7 @@
     },
     {
       "date": "2026-12-22",
-      "asOf": "2026-12-22T11:22:16.296Z",
+      "asOf": "2026-12-22T12:26:47.135Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
