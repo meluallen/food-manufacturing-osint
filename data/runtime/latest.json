@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-23T20:22:55.862Z",
-      "hash": "2cc4ca11a2517bc9acce8ddf7866af3e170b4604d215270c05a234ba41541307",
-      "etag": "W/\"8b3e68919dc9d96a57f576727cd043db\"",
+      "fetchedAt": "2026-12-23T22:22:10.891Z",
+      "hash": "e5aacbf439e2260d266603c64697723f0cf501e7961a153fb4afa909970df1aa",
+      "etag": "W/\"cc876ec239ab431d97bf07db91e70a8a\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-23T20:22:55.862Z",
-      "hash": "d49947e50f86b9d85bf36cbc1e5159e593c7327f8ddcb5c3fddff27305a53030",
-      "etag": "W/\"8a1c0ec2257dfe8a8d4230b1609f6a36\"",
-      "count": 15,
+      "fetchedAt": "2026-12-23T22:22:10.891Z",
+      "hash": "a96eccf3ba348085b1e2d0e00d32e473eed1a06385596d89cbb6d09e5bd0136a",
+      "etag": "W/\"461a322d41813919753ec4c10bb1facf\"",
+      "count": 16,
       "changed": true
     },
     {
@@ -552,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-23T18:25:18.933Z",
-      "hash": "3a33175af4d41e501d1594495b746b47829f219a1c95138cec45eebafeb86e69",
+      "fetchedAt": "2026-12-23T22:22:10.891Z",
+      "hash": "e6ffc3912d07c3384aa61b7c313e9b622a94b82e45a6b77b643e2ae60133d290",
       "etag": null,
       "count": 1,
       "changed": true
@@ -641,6 +641,479 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.2e0787b38133fd199c75c483b37d9f7a2e1956b1.001.1",
+      "sourceId": "nws-wi",
+      "title": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
+      "summary": "Taylor; Clark; Jackson: The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
+      "observedAt": "2026-12-23T00:52:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T01:07:40-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019",
+          "055053"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029",
+          "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Winneshiek; Allamakee; Fayette; Clayton; Houston; La Crosse; Monroe; Vernon; Crawford: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and s",
+      "observedAt": "2026-12-23T12:21:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T20:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019191",
+          "019005",
+          "019065",
+          "019043",
+          "027055",
+          "055063",
+          "055081",
+          "055123",
+          "055023"
+        ],
+        "UGC": [
+          "IAZ010",
+          "IAZ011",
+          "IAZ029",
+          "IAZ030",
+          "MNZ096",
+          "WIZ041",
+          "WIZ042",
+          "WIZ053",
+          "WIZ054"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.005.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Juneau; Richland; Grant: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Mixed precipitation. Additional snow acc",
+      "observedAt": "2026-12-23T12:21:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T20:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055057",
+          "055103",
+          "055043"
+        ],
+        "UGC": [
+          "WIZ043",
+          "WIZ055",
+          "WIZ061"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.003.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Taylor; Clark; Jackson: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy mixed precipitation. Additional sno",
+      "observedAt": "2026-12-23T12:21:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T20:30:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019",
+          "055053"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029",
+          "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.001.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Floyd; Wabasha; Dodge; Olmsted; Mower; Buffalo: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy m",
+      "observedAt": "2026-12-23T12:21:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T20:30:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019067",
+          "027157",
+          "027039",
+          "027109",
+          "027099",
+          "055011"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ018",
+          "MNZ079",
+          "MNZ086",
+          "MNZ087",
+          "MNZ094",
+          "WIZ032"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Howard; Chickasaw; Winona; Fillmore; Trempealeau: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy mixed pre",
+      "observedAt": "2026-12-23T12:21:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T20:30:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "019089",
+          "019037",
+          "027169",
+          "027045",
+          "055121"
+        ],
+        "UGC": [
+          "IAZ009",
+          "IAZ019",
+          "MNZ088",
+          "MNZ095",
+          "WIZ033"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ec8d8956aa8358f72594291d917d9ccae61ad850.005.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 11:55AM CST until December 24 at 9:00AM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Chisago; Hennepin; Anoka; Ramsey; Washington; Scott; Dakota; Goodhue; Polk; Barron; St. Croix; Pierce; Dunn; Pepin: ...HEAVY SNOW AND STRONG WINDS WILL SIGNIFICANTLY IMPACT TRAVEL TODAY THROUGH EARLY THURSDAY MORNING... ...BLIZZARD CONDITIONS DEVELOPING ACROSS SOUTHERN MINNESOTA THIS AFTERNOON AND TONIGHT... .A winter storm will impact a large portion of the Upper Midwest through Thursday morning. A Blizzard Warning is in effect across parts of south central Minnesota. A Winter Storm Warning is in effect east of a line from Redwood Falls to Little Falls. A Winter Weather Advisory is in effect for Todd and Douglas counties. Snow has developed across western Wisconsin and southeastern Minnesota and will continue to spread west this morning. Snow may mix with or turn to freezing rain and sleet around and east of Eau Claire and Ladysmith for ",
+      "observedAt": "2026-12-23T11:55:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T00:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "027025",
+          "027053",
+          "027003",
+          "027123",
+          "027163",
+          "027139",
+          "027037",
+          "027049",
+          "055095",
+          "055005",
+          "055109",
+          "055093",
+          "055033",
+          "055091"
+        ],
+        "UGC": [
+          "MNZ053",
+          "MNZ060",
+          "MNZ061",
+          "MNZ062",
+          "MNZ063",
+          "MNZ069",
+          "MNZ070",
+          "MNZ078",
+          "WIZ014",
+          "WIZ015",
+          "WIZ023",
+          "WIZ024",
+          "WIZ025",
+          "WIZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ec8d8956aa8358f72594291d917d9ccae61ad850.007.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 11:55AM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Rusk; Chippewa; Eau Claire: ...HEAVY SNOW AND STRONG WINDS WILL SIGNIFICANTLY IMPACT TRAVEL TODAY THROUGH EARLY THURSDAY MORNING... ...BLIZZARD CONDITIONS DEVELOPING ACROSS SOUTHERN MINNESOTA THIS AFTERNOON AND TONIGHT... .A winter storm will impact a large portion of the Upper Midwest through Thursday morning. A Blizzard Warning is in effect across parts of south central Minnesota. A Winter Storm Warning is in effect east of a line from Redwood Falls to Little Falls. A Winter Weather Advisory is in effect for Todd and Douglas counties. Snow has developed across western Wisconsin and southeastern Minnesota and will continue to spread west this morning. Snow may mix with or turn to freezing rain and sleet around and east of Eau Claire and Ladysmith for a period late this morning and early this afternoon. Precipitation may be heavy at times",
+      "observedAt": "2026-12-23T11:55:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T00:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055107",
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "WIZ016",
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e27c75f18c40d8bad121c229a23c20d32586424f.001.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 23 at 12:53PM CST until December 24 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida: * WHAT...Mixed precipitation expected. Total snow accumulations between 2 and 6 inches and ice accumulations around a light glaze. Highest snow accumulations expected over western portions of the counties, where locally higher amounts are possible, especially in northwest Vilas County. Winds gusting as high as 30 mph could lead to minor blowing of the new snow and reduced visibilities on Thursday. * WHERE...Oneida and Vilas Counties. * WHEN...Until noon CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-23T12:53:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e27c75f18c40d8bad121c229a23c20d32586424f.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 23 at 12:53PM CST until December 24 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Lincoln; Marathon; Wood: * WHAT...Mixed precipitation expected. Total snow accumulations between 1 and 4 inches and ice accumulations around a light glaze. Winds gusting as high as 35 mph could lead to minor blowing of the new snow and reduced visibilities on Thursday. * WHERE...Marathon, Wood, and Lincoln Counties. * WHEN...From 6 PM this evening to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-23T12:53:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T00:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055069",
+          "055073",
+          "055141"
+        ],
+        "UGC": [
+          "WIZ018",
+          "WIZ030",
+          "WIZ035"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6a2196b369cb03afda91aa926fc3672eaf23ba9a.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 23 at 4:18PM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Walworth: At 418 PM CST, Doppler radar was tracking a line of showers extending from 6 miles south of Whitewater to over Fontana-On-Geneva Lake, or extending from 6 miles south of Whitewater to near Williams Bay, moving east at 25 mph. HAZARD...Wind gusts up to 40 mph. SOURCE...Radar indicated. IMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Locations impacted include... Whitewater, Elkhorn, Delavan, Lake Geneva, East Troy, Williams Bay, Genoa City, Walworth, Fontana-On-Geneva Lake, Darien, Como, Pell Lake, Potter Lake, Powers Lake, Richmond, Springfield and La Grange.",
+      "observedAt": "2026-12-23T16:18:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-23T17:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055127"
+        ],
+        "UGC": [
+          "WIZ070"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.010.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 2:41PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy mixed precipitation transitioning to heavy snow. Additional snow accumulations between 7 and 14 inches and ice accumulations around a light glaze. Expect locally higher accumulations of 14 to 17 inches in the higher terrain of northern Iron and Ashland Counties. Winds gusting as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...Until 6 PM CST Thursday. * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact the Wednesday evening and Thursday morning commutes.",
+      "observedAt": "2026-12-23T14:41:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T02:45:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.011.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 2:41PM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Price: * WHAT...Heavy mixed precipitation. Additional snow accumulations between 4 and 7 inches and ice accumulations around a light glaze. * WHERE...Price County. * WHEN...Until noon CST Thursday. * IMPACTS...Travel could be very difficult. The hazardous conditions will impact the Wednesday evening and Thursday morning commutes.",
+      "observedAt": "2026-12-23T14:41:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T02:45:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055099"
+        ],
+        "UGC": [
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.003.2",
+      "sourceId": "nws-wi",
+      "title": "Blizzard Warning issued December 23 at 2:41PM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Bayfield: * WHAT...For the Winter Storm Warning, heavy snow. For the Blizzard Warning, blizzard conditions expected with winds gusting as high as 40 mph. Total additional snow accumulations between 13 and 17 inches. Expect locally higher amounts of 16 and 20 inches in the higher terrain of northern Bayfield County. * WHERE...Bayfield County. * WHEN...For the Winter Storm Warning, until midnight CST tonight. For the Blizzard Warning, from midnight tonight to noon CST Thursday. * IMPACTS...Whiteout conditions are expected, mainly in the northern half of Bayfield County, and will make travel treacherous and potentially life-threatening, especially along State Route 13 and County Highway C where the strongest wind gusts and heaviest snow accumulations are expected. These hazardous conditions will impact the Wednesday evening and Thursday morn",
+      "observedAt": "2026-12-23T14:41:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T02:45:00-06:00",
+      "severity": "Extreme",
+      "geocodes": {
+        "SAME": [
+          "055007"
+        ],
+        "UGC": [
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.009.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 2:41PM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Douglas; Burnett; Washburn; Sawyer: * WHAT...Heavy snow. Additional snow accumulations between 9 and 15 inches. Expect locally higher amounts of 15 to 19 inches in the higher terrain of northern and central Douglas County. Winds gusting as high as 35 mph. * WHERE...Burnett, Douglas, Sawyer, and Washburn Counties. * WHEN...Until noon CST Thursday. * IMPACTS...Travel could be very difficult to impossible. The hazardous conditions will impact the Wednesday evening and Thursday morning commutes. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
+      "observedAt": "2026-12-23T14:41:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T02:45:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055031",
+          "055013",
+          "055129",
+          "055113"
+        ],
+        "UGC": [
+          "WIZ001",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.003.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 23 at 2:41PM CST until December 24 at 12:00AM CST by NWS Duluth MN",
+      "summary": "Bayfield: * WHAT...For the Winter Storm Warning, heavy snow. For the Blizzard Warning, blizzard conditions expected with winds gusting as high as 40 mph. Total additional snow accumulations between 13 and 17 inches. Expect locally higher amounts of 16 and 20 inches in the higher terrain of northern Bayfield County. * WHERE...Bayfield County. * WHEN...For the Winter Storm Warning, until midnight CST tonight. For the Blizzard Warning, from midnight tonight to noon CST Thursday. * IMPACTS...Whiteout conditions are expected, mainly in the northern half of Bayfield County, and will make travel treacherous and potentially life-threatening, especially along State Route 13 and County Highway C where the strongest wind gusts and heaviest snow accumulations are expected. These hazardous conditions will impact the Wednesday evening and Thursday morn",
+      "observedAt": "2026-12-23T14:41:00-06:00",
+      "retrievedAt": "2026-12-23T22:22:10.891Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T02:45:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055007"
+        ],
+        "UGC": [
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -1474,192 +1947,6 @@
       "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.2e0787b38133fd199c75c483b37d9f7a2e1956b1.001.1",
-      "sourceId": "nws-wi",
-      "title": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
-      "summary": "Taylor; Clark; Jackson: The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
-      "observedAt": "2026-12-23T00:52:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T01:07:40-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055119",
-          "055019",
-          "055053"
-        ],
-        "UGC": [
-          "WIZ017",
-          "WIZ029",
-          "WIZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.004.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Winneshiek; Allamakee; Fayette; Clayton; Houston; La Crosse; Monroe; Vernon; Crawford: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and s",
-      "observedAt": "2026-12-23T12:21:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T20:30:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019191",
-          "019005",
-          "019065",
-          "019043",
-          "027055",
-          "055063",
-          "055081",
-          "055123",
-          "055023"
-        ],
-        "UGC": [
-          "IAZ010",
-          "IAZ011",
-          "IAZ029",
-          "IAZ030",
-          "MNZ096",
-          "WIZ041",
-          "WIZ042",
-          "WIZ053",
-          "WIZ054"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.005.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Juneau; Richland; Grant: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Mixed precipitation. Additional snow acc",
-      "observedAt": "2026-12-23T12:21:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T20:30:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055057",
-          "055103",
-          "055043"
-        ],
-        "UGC": [
-          "WIZ043",
-          "WIZ055",
-          "WIZ061"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.003.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Taylor; Clark; Jackson: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy mixed precipitation. Additional sno",
-      "observedAt": "2026-12-23T12:21:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T20:30:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055119",
-          "055019",
-          "055053"
-        ],
-        "UGC": [
-          "WIZ017",
-          "WIZ029",
-          "WIZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.001.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Mitchell; Floyd; Wabasha; Dodge; Olmsted; Mower; Buffalo: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy m",
-      "observedAt": "2026-12-23T12:21:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T20:30:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019131",
-          "019067",
-          "027157",
-          "027039",
-          "027109",
-          "027099",
-          "055011"
-        ],
-        "UGC": [
-          "IAZ008",
-          "IAZ018",
-          "MNZ079",
-          "MNZ086",
-          "MNZ087",
-          "MNZ094",
-          "WIZ032"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.58d58d07a18f44a3d2fce4d6cc9bd4421b7afba7.002.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 23 at 12:21PM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Howard; Chickasaw; Winona; Fillmore; Trempealeau: ...HEAVY SNOW, WINTRY MIX CONTINUES THIS AFTERNOON... .Accumulating snow is expected to persist across portions of southeast MN and northeast IA as snowfall rates of around 1 inch per hour will be possible this afternoon with a secondary round of heavier precipitation . Near the Mississippi River, a wintry mix of freezing rain and sleet will continue to result in slick spots. However, a changeover to snow will eventually occur by late afternoon. Additionally, wind gusts will begin to increase with wind gusts of 35 to 45 mph across the region by late afternoon and into the evening which may result in some blowing and drifting snow. Road conditions remain treacherous with numerous accidents having occurred this morning and many roads remaining slick and snow-covered. * WHAT...Heavy mixed pre",
-      "observedAt": "2026-12-23T12:21:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-23T20:30:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019089",
-          "019037",
-          "027169",
-          "027045",
-          "055121"
-        ],
-        "UGC": [
-          "IAZ009",
-          "IAZ019",
-          "MNZ088",
-          "MNZ095",
-          "WIZ033"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.04207669d6893695444ef46211a3435eb374d26a.009.1",
       "sourceId": "nws-wi",
       "title": "Winter Storm Warning issued December 23 at 12:03PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
@@ -1783,134 +2070,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ec8d8956aa8358f72594291d917d9ccae61ad850.005.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 23 at 11:55AM CST until December 24 at 9:00AM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Chisago; Hennepin; Anoka; Ramsey; Washington; Scott; Dakota; Goodhue; Polk; Barron; St. Croix; Pierce; Dunn; Pepin: ...HEAVY SNOW AND STRONG WINDS WILL SIGNIFICANTLY IMPACT TRAVEL TODAY THROUGH EARLY THURSDAY MORNING... ...BLIZZARD CONDITIONS DEVELOPING ACROSS SOUTHERN MINNESOTA THIS AFTERNOON AND TONIGHT... .A winter storm will impact a large portion of the Upper Midwest through Thursday morning. A Blizzard Warning is in effect across parts of south central Minnesota. A Winter Storm Warning is in effect east of a line from Redwood Falls to Little Falls. A Winter Weather Advisory is in effect for Todd and Douglas counties. Snow has developed across western Wisconsin and southeastern Minnesota and will continue to spread west this morning. Snow may mix with or turn to freezing rain and sleet around and east of Eau Claire and Ladysmith for ",
-      "observedAt": "2026-12-23T11:55:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T00:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "027025",
-          "027053",
-          "027003",
-          "027123",
-          "027163",
-          "027139",
-          "027037",
-          "027049",
-          "055095",
-          "055005",
-          "055109",
-          "055093",
-          "055033",
-          "055091"
-        ],
-        "UGC": [
-          "MNZ053",
-          "MNZ060",
-          "MNZ061",
-          "MNZ062",
-          "MNZ063",
-          "MNZ069",
-          "MNZ070",
-          "MNZ078",
-          "WIZ014",
-          "WIZ015",
-          "WIZ023",
-          "WIZ024",
-          "WIZ025",
-          "WIZ026"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ec8d8956aa8358f72594291d917d9ccae61ad850.007.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Storm Warning issued December 23 at 11:55AM CST until December 24 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Rusk; Chippewa; Eau Claire: ...HEAVY SNOW AND STRONG WINDS WILL SIGNIFICANTLY IMPACT TRAVEL TODAY THROUGH EARLY THURSDAY MORNING... ...BLIZZARD CONDITIONS DEVELOPING ACROSS SOUTHERN MINNESOTA THIS AFTERNOON AND TONIGHT... .A winter storm will impact a large portion of the Upper Midwest through Thursday morning. A Blizzard Warning is in effect across parts of south central Minnesota. A Winter Storm Warning is in effect east of a line from Redwood Falls to Little Falls. A Winter Weather Advisory is in effect for Todd and Douglas counties. Snow has developed across western Wisconsin and southeastern Minnesota and will continue to spread west this morning. Snow may mix with or turn to freezing rain and sleet around and east of Eau Claire and Ladysmith for a period late this morning and early this afternoon. Precipitation may be heavy at times",
-      "observedAt": "2026-12-23T11:55:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T00:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e27c75f18c40d8bad121c229a23c20d32586424f.001.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 23 at 12:53PM CST until December 24 at 12:00PM CST by NWS Green Bay WI",
-      "summary": "Vilas; Oneida: * WHAT...Mixed precipitation expected. Total snow accumulations between 2 and 6 inches and ice accumulations around a light glaze. Highest snow accumulations expected over western portions of the counties, where locally higher amounts are possible, especially in northwest Vilas County. Winds gusting as high as 30 mph could lead to minor blowing of the new snow and reduced visibilities on Thursday. * WHERE...Oneida and Vilas Counties. * WHEN...Until noon CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-23T12:53:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T00:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e27c75f18c40d8bad121c229a23c20d32586424f.002.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 23 at 12:53PM CST until December 24 at 9:00AM CST by NWS Green Bay WI",
-      "summary": "Lincoln; Marathon; Wood: * WHAT...Mixed precipitation expected. Total snow accumulations between 1 and 4 inches and ice accumulations around a light glaze. Winds gusting as high as 35 mph could lead to minor blowing of the new snow and reduced visibilities on Thursday. * WHERE...Marathon, Wood, and Lincoln Counties. * WHEN...From 6 PM this evening to 9 AM CST Thursday. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-23T12:53:00-06:00",
-      "retrievedAt": "2026-12-23T20:22:55.862Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T00:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055069",
-          "055073",
-          "055141"
-        ],
-        "UGC": [
-          "WIZ018",
-          "WIZ030",
-          "WIZ035"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.88556f633a5aa7251ecf7057d06cfd9f02d504e3.001.1",
       "sourceId": "nws-wi",
       "title": "Winter Weather Advisory issued December 23 at 8:57AM CST until December 24 at 9:00AM CST by NWS Green Bay WI",
@@ -1961,19 +2120,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T18:25:18.933Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.6399b071d79410c5641c1f559fd94d6e03b8e080.007.1",
@@ -36161,207 +36307,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b77383e13251044a775b341f749ca2a1974ccb38.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued October 1 at 2:44PM CDT until October 1 at 10:00PM CDT by NWS Chicago IL",
-      "summary": "Lake; Lee; De Kalb; Kane; DuPage; La Salle; Kendall; Grundy; Northern Cook; Central Cook; Southern Cook; Northern Will; Southern Will; Eastern Will; Lake: * WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of Illinois, including the following areas, Central Cook, De Kalb, DuPage, Eastern Will, Grundy, Kane, Kendall, La Salle, Lake IL, Lee, Northern Cook, Northern Will, Southern Cook and Southern Will and northwest Indiana, including the following area, Lake IN. * WHEN...Until 10 PM CDT this evening. * IMPACTS...Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. * ADDITIONAL DETAILS... - Periods of soaking rain will continue through the afternoon and evening. Rainfall rates may reach 2 inches per hour in localized corridors. Such rainfall rates on sa",
-      "observedAt": "2026-10-01T14:44:00-05:00",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-01T22:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "017103",
-          "017037",
-          "017089",
-          "017043",
-          "017099",
-          "017093",
-          "017063",
-          "017031",
-          "017197",
-          "018089"
-        ],
-        "UGC": [
-          "ILZ006",
-          "ILZ010",
-          "ILZ011",
-          "ILZ012",
-          "ILZ013",
-          "ILZ019",
-          "ILZ020",
-          "ILZ021",
-          "ILZ103",
-          "ILZ104",
-          "ILZ105",
-          "ILZ106",
-          "ILZ107",
-          "ILZ108",
-          "INZ001"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.e12d7100a9f95188100715893a9bd533eb8ae64f.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued October 1 at 1:31PM CDT until October 2 at 1:00AM CDT by NWS Quad Cities IA IL",
-      "summary": "Scott; Whiteside; Rock Island; Henry; Bureau; Putnam; Mercer: * WHAT...Flooding caused by excessive rainfall is possible. * WHERE...Portions of Illinois, including the following areas, Bureau, Henry IL, Mercer, Putnam, Rock Island and Whiteside and east central Iowa, including the following area, Scott. * WHEN...Until 1 AM CDT Friday. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Low-water crossings may be flooded. * ADDITIONAL DETAILS... - Additional rainfall between 0.5 to 1.5 inches is possible. The cumulative effects of this rainfall in recent days will result in rises along area rivers, along with the potential for areal flooding. The threat for flash flo",
-      "observedAt": "2026-10-01T13:31:00-05:00",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-02T01:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "019163",
-          "017195",
-          "017161",
-          "017073",
-          "017011",
-          "017155",
-          "017131"
-        ],
-        "UGC": [
-          "IAZ068",
-          "ILZ009",
-          "ILZ015",
-          "ILZ016",
-          "ILZ017",
-          "ILZ018",
-          "ILZ024"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b3f66b76cf928b819b2e7f019193eb8afcc2614f.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Watch issued October 1 at 10:14AM CDT until October 3 at 7:00PM CDT by NWS Chicago IL",
-      "summary": "Lake: ...The Flood Watch continues for the following rivers in Illinois... Des Plaines River near Gurnee affecting Lake IL zone. * WHAT...Flooding is possible. * WHERE...Des Plaines River from US-41 in Gurnee downstream to Townline Road in Vernon Hills, including the Gurnee gauge. * WHEN...From Friday afternoon to Saturday evening. * ADDITIONAL DETAILS... - At 9:30 AM CDT Thursday the stage was 5.8 feet. - Forecast...Rises on the river are possible over the next few days. The river may reach flood stage. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-01T10:14:00-05:00",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-02T04:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILZ006"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ed9324dd8ad1bd481d31bc4d6e6aebc1ec3faa99.003.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 1 at 12:03PM CDT until October 2 at 9:00AM CDT by NWS Duluth MN",
-      "summary": "Northern Cook/Northern Lake; North Itasca; South Itasca; Northern Aitkin; Douglas; Bayfield; Ashland; Iron; Washburn; Sawyer: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...In Minnesota, Northern Aitkin, North Itasca, South Itasca, and Northern Cook and Lake Counties. In Wisconsin, Ashland, Bayfield, Douglas, Iron, Sawyer, and Washburn Counties. * WHEN...From midnight tonight to 9 AM CDT Friday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-01T12:03:00-05:00",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T00:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027031",
-          "027075",
-          "027061",
-          "027001",
-          "055031",
-          "055007",
-          "055003",
-          "055051",
-          "055129",
-          "055113"
-        ],
-        "UGC": [
-          "MNZ012",
-          "MNZ018",
-          "MNZ026",
-          "MNZ035",
-          "WIZ001",
-          "WIZ002",
-          "WIZ003",
-          "WIZ004",
-          "WIZ007",
-          "WIZ008"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ed9324dd8ad1bd481d31bc4d6e6aebc1ec3faa99.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 1 at 12:03PM CDT until October 2 at 9:00AM CDT by NWS Duluth MN",
-      "summary": "North Cass; South Cass; Crow Wing; South Aitkin; Carlton/South St. Louis; Pine; Burnett; Price: * WHAT...Temperatures as low as 34 will result in frost formation. * WHERE...In Minnesota, Crow Wing, Pine, South Aitkin, North Cass, South Cass, and Carlton and South St. Louis Counties. In Wisconsin, Price and Burnett Counties. * WHEN...From midnight tonight to 9 AM CDT Friday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-01T12:03:00-05:00",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T00:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027021",
-          "027035",
-          "027001",
-          "027017",
-          "027137",
-          "027115",
-          "055013",
-          "055099"
-        ],
-        "UGC": [
-          "MNZ025",
-          "MNZ033",
-          "MNZ034",
-          "MNZ036",
-          "MNZ037",
-          "MNZ038",
-          "WIZ006",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-19656",
-      "sourceId": "federal-register",
-      "title": "Food Additives Permitted for Direct Addition to Food for Human Consumption; Vitamin D2 Inactive Bakers Yeast",
-      "summary": "The Food and Drug Administration (FDA or we) is amending the food additive regulations to provide for the safe use of vitamin D 2 inactive bakers yeast as a source of vitamin D 2 in specific food categories. We are taking this action in response to a food additive petition filed by Lallemand Inc. (Lallemand or petitioner).",
-      "observedAt": "2026-09-25",
-      "retrievedAt": "2026-10-02T00:51:35.534Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/25/2026-19656/food-additives-permitted-for-direct-addition-to-food-for-human-consumption-vitamin-d2-inactive",
-      "ruleStage": "Rule"
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-23T21:22:16.094Z",
+  "collectedAt": "2026-12-23T22:22:10.891Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -113546,7 +113496,7 @@
     },
     {
       "date": "2026-12-23",
-      "asOf": "2026-12-23T21:22:27.486Z",
+      "asOf": "2026-12-23T22:22:11.260Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
