@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-24T16:23:33.836Z",
-      "hash": "c4de52c195983ee174da7bb2cd0c3eef443e63947bc281e40e40be4b614f4876",
-      "etag": "W/\"3181bf73543d2b36862274f170e6aca3\"",
+      "fetchedAt": "2026-12-24T18:24:18.049Z",
+      "hash": "9a467fef70dddcd11526e0d29559c36c49eab8404e1adb2a6d915c57963ed8e8",
+      "etag": "W/\"8200cdfdaab150b22db8b30cac5251d5\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-24T16:23:33.836Z",
-      "hash": "cc70336ef573f407899c7e50c27ffa15966c207160ac2c21c24a529fda31aeb0",
-      "etag": "W/\"100cb37d80d21974a426b2239572c58e\"",
-      "count": 11,
+      "fetchedAt": "2026-12-24T18:24:18.049Z",
+      "hash": "78a009469e8ece543b27c158c248aee9ff7d1fb802c12c44ae0b7e13097fc44e",
+      "etag": "W/\"84179c2dbeeae4b19aaa6a547e292c42\"",
+      "count": 7,
       "changed": true
     },
     {
@@ -642,6 +642,194 @@
   ],
   "candidates": [
     {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Rusk; Chippewa; Eau Claire: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Rusk, Chippewa, and Eau Claire Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055107",
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "WIZ016",
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Polk; Barron; St. Croix; Pierce; Dunn; Pepin: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055095",
+          "055005",
+          "055109",
+          "055093",
+          "055033",
+          "055091"
+        ],
+        "UGC": [
+          "WIZ014",
+          "WIZ015",
+          "WIZ023",
+          "WIZ024",
+          "WIZ025",
+          "WIZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.004.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 11:51AM CST until December 24 at 3:00PM CST by NWS Duluth MN",
+      "summary": "Pine; Burnett; Washburn; Sawyer: * WHAT...Snow expected. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...In Minnesota, Pine County. In Wisconsin, Burnett, Sawyer, and Washburn Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions.",
+      "observedAt": "2026-12-24T11:51:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027115",
+          "055013",
+          "055129",
+          "055113"
+        ],
+        "UGC": [
+          "MNZ038",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.001.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 11:51AM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Bayfield: * WHAT...Snow expected. Additional snow accumulations up to two inches. Winds gusting as high as 45 mph. * WHERE...Bayfield County. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute. Gusty winds could bring down tree branches.",
+      "observedAt": "2026-12-24T11:51:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055007"
+        ],
+        "UGC": [
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.009.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 11:51AM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute.",
+      "observedAt": "2026-12-24T11:51:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 11:51AM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Carlton/South St. Louis; Douglas: * WHAT...Snow expected. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...In Minnesota, Carlton and South St. Louis County. In Wisconsin, Douglas County. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute.",
+      "observedAt": "2026-12-24T11:51:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027017",
+          "027137",
+          "055031"
+        ],
+        "UGC": [
+          "MNZ037",
+          "WIZ001"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.974ead035233b2bff4803ac457750c36e708c7d1.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 11:39AM CST until December 24 at 3:00PM CST by NWS La Crosse WI",
+      "summary": "Taylor; Clark: * WHAT...Snow. Additional snow accumulations up to one inch. Winds gusting as high as 35 mph. * WHERE...Clark and Taylor Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions.",
+      "observedAt": "2026-12-24T11:39:00-06:00",
+      "retrievedAt": "2026-12-24T18:24:18.049Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -703,66 +891,6 @@
           "WIZ017",
           "WIZ029",
           "WIZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Rusk; Chippewa; Eau Claire: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Rusk, Chippewa, and Eau Claire Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:50:00-06:00",
-      "retrievedAt": "2026-12-24T16:23:33.836Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.003.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Polk; Barron; St. Croix; Pierce; Dunn; Pepin: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:50:00-06:00",
-      "retrievedAt": "2026-12-24T16:23:33.836Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055095",
-          "055005",
-          "055109",
-          "055093",
-          "055033",
-          "055091"
-        ],
-        "UGC": [
-          "WIZ014",
-          "WIZ015",
-          "WIZ023",
-          "WIZ024",
-          "WIZ025",
-          "WIZ026"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36208,130 +36336,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.2866f9022b2f109516494c661ac851d027719c15.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 10:24AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...Observed flooding changed from Minor to Moderate severity for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until further notice. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 9:30 AM CDT Saturday the stage was 7.2 feet. - Recent Activity...The river continues a gradual rise. - Forecast...The river is expected to crest tomorrow. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-03T10:24:00-05:00",
-      "retrievedAt": "2026-10-03T23:07:59.283Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T04:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e10e75d9a6cc607a8bb5230a6125fad6f6b8807.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 10:23PM CDT until October 8 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...From Saturday evening to late Wednesday night. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 10:00 PM CDT Friday the stage was 13.4 feet. - Forecast...The river is expected to rise above flood stage tomorrow evening to a crest of 15.6 feet early Sunday afternoon. It will then fall below flood stage Tuesday evening. - Flood stage is 15.0 feet.",
-      "observedAt": "2026-10-02T22:23:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T10:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e10e75d9a6cc607a8bb5230a6125fad6f6b8807.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 10:23PM CDT until October 8 at 1:00PM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...From Saturday evening to Thursday afternoon. * IMPACTS...At 25.5 feet, State Route P east of Elsberry begins flooding just east of the levee. * ADDITIONAL DETAILS... - At 10:00 PM CDT Friday the stage was 23.0 feet. - Forecast...The river is expected to rise above flood stage late tomorrow evening to a crest of 25.7 feet Monday morning. It will then fall below flood stage Wednesday morning. - Flood stage is 25.0 feet.",
-      "observedAt": "2026-10-02T22:23:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T10:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.903f13daa979d621a25ed9152acc6af5fc939581.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 8:19PM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning continues for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until further notice. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 7:30 PM CDT Friday the stage was 7.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:30 PM CDT Friday was 7.2 feet. - Forecast...The river is expected to rise to a crest of 7.4 feet tomorrow evening. The river is then forecast to remain in flood stage through early next week. - Flood stage is 7.0 feet. - Flood History...This crest compares to a p",
-      "observedAt": "2026-10-02T20:19:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T14:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6a11bdc0e0344284b40980768c98ac2b3689656c.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 11:30PM CDT until October 3 at 7:00AM CDT by NWS La Crosse WI",
-      "summary": "Taylor: * WHAT...Temperatures as low as 35 will result in frost formation. * WHERE...Taylor County. * WHEN...Until 7 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-02T23:30:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055119"
-        ],
-        "UGC": [
-          "WIZ017"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-24T17:21:58.852Z",
+  "collectedAt": "2026-12-24T18:24:18.049Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -114303,7 +114312,7 @@
     },
     {
       "date": "2026-12-24",
-      "asOf": "2026-12-24T17:22:10.929Z",
+      "asOf": "2026-12-24T18:24:18.323Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
