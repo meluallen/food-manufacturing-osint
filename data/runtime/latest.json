@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-24T10:23:52.976Z",
-      "hash": "44d2ee735e0134e59eebbc472ae2e9e49f25bd6f766312cb8242cfcc190aea18",
-      "etag": "W/\"4a16c65be8368b631891f123daea629a\"",
+      "fetchedAt": "2026-12-24T12:27:21.313Z",
+      "hash": "b144fd3188129a19c6077b10b8035d9300c5ccc3998d811a1e0578ce9997d6c3",
+      "etag": "W/\"584c4ea062aac07fcf00c54678410ce9\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-24T10:23:52.976Z",
-      "hash": "d75c0b571ab0c722965d7bcb23e3f62fe4170c306fae8ad05499584ca141635f",
-      "etag": "W/\"f28f09b8c30618736890d53013fc721a\"",
-      "count": 14,
+      "fetchedAt": "2026-12-24T12:27:21.313Z",
+      "hash": "47aaac460f4eec59648a164107401296b005d3a67340fb3db983eb64690eb410",
+      "etag": "W/\"3405923685eaf823ce62c127ca6a4728\"",
+      "count": 12,
       "changed": true
     },
     {
@@ -552,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-24T08:25:49.568Z",
-      "hash": "53b70917a976677ede2d3c046b02720563568b7c3d918a2043f44fd1e001ebfd",
+      "fetchedAt": "2026-12-24T12:27:21.313Z",
+      "hash": "e824f5e62bad0ab032138ff4e76886e61cff4ca2df71aa0806a39f70ef45718a",
       "etag": null,
       "count": 1,
       "changed": true
@@ -647,7 +647,7 @@
       "title": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
       "summary": "Taylor; Clark; Jackson: The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
       "observedAt": "2026-12-23T00:52:00-06:00",
-      "retrievedAt": "2026-12-24T10:23:52.976Z",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -664,6 +664,346 @@
           "WIZ017",
           "WIZ029",
           "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.011.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 6:02AM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning and evening commutes.",
+      "observedAt": "2026-12-24T06:02:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.010.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 6:02AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Douglas; Burnett; Washburn; Sawyer: * WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Burnett, Douglas, Sawyer, and Washburn Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
+      "observedAt": "2026-12-24T06:02:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055031",
+          "055013",
+          "055129",
+          "055113"
+        ],
+        "UGC": [
+          "WIZ001",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.012.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 6:02AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Price: * WHAT...Heavy snow. Additional snow accumulations up to one inch. * WHERE...Price County. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T06:02:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055099"
+        ],
+        "UGC": [
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.004.1",
+      "sourceId": "nws-wi",
+      "title": "Blizzard Warning issued December 24 at 6:02AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Bayfield: * WHAT...Blizzard conditions. Additional snow accumulations between 2 and 4 inches. Expect locally higher amounts of 4 and 6 inches in the higher terrain of northern Bayfield County. Winds gusting as high as 40 mph. * WHERE...Bayfield County. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Whiteout conditions are expected, mainly in the northern half of these South Shore counties, and will make travel treacherous and potentially life-threatening, especially along State Route 13 and County Highway C on the South Shore where the highest snowfall rates and strongest wind gusts are expected.",
+      "observedAt": "2026-12-24T06:02:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Extreme",
+      "geocodes": {
+        "SAME": [
+          "055007"
+        ],
+        "UGC": [
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Rusk; Chippewa; Eau Claire: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Rusk, Chippewa, and Eau Claire Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055107",
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "WIZ016",
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Polk; Barron; St. Croix; Pierce; Dunn; Pepin: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055095",
+          "055005",
+          "055109",
+          "055093",
+          "055033",
+          "055091"
+        ],
+        "UGC": [
+          "WIZ014",
+          "WIZ015",
+          "WIZ023",
+          "WIZ024",
+          "WIZ025",
+          "WIZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Wabasha; Taylor; Clark; Buffalo; Trempealeau; Jackson: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of southeast Minnesota and central, north central, and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027157",
+          "055119",
+          "055019",
+          "055011",
+          "055121",
+          "055053"
+        ],
+        "UGC": [
+          "MNZ079",
+          "WIZ017",
+          "WIZ029",
+          "WIZ032",
+          "WIZ033",
+          "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Juneau; Richland: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 35 mph. * WHERE...Juneau and Richland Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055057",
+          "055103"
+        ],
+        "UGC": [
+          "WIZ043",
+          "WIZ055"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.003.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Dodge; Olmsted; Winona; Mower; Fillmore; Houston; La Crosse; Monroe; Vernon; Crawford: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of north central and northeast Iowa, southeast Minnesota, and southwest and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan ",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019089",
+          "019191",
+          "019005",
+          "019067",
+          "019037",
+          "019065",
+          "019043",
+          "027039",
+          "027109",
+          "027169",
+          "027099",
+          "027045",
+          "027055",
+          "055063",
+          "055081",
+          "055123",
+          "055023"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ009",
+          "IAZ010",
+          "IAZ011",
+          "IAZ018",
+          "IAZ019",
+          "IAZ029",
+          "IAZ030",
+          "MNZ086",
+          "MNZ087",
+          "MNZ088",
+          "MNZ094",
+          "MNZ095",
+          "MNZ096",
+          "WIZ041",
+          "WIZ042",
+          "WIZ053",
+          "WIZ054"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6493bcfa2bc1d9bf1dff35981f4e958b07840034.001.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 4:48AM CST until December 24 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida: * WHAT...Snow. Additional snow accumulations up to 2 inches. * WHERE...Oneida and Vilas Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. * ADDITIONAL DETAILS...Highest snow and ice accumulations are expected to occur over western portions of Vilas and Oneida counties.",
+      "observedAt": "2026-12-24T04:48:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T11:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.6493bcfa2bc1d9bf1dff35981f4e958b07840034.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 4:48AM CST until December 24 at 9:00AM CST by NWS Green Bay WI",
+      "summary": "Lincoln; Marathon; Wood: * WHAT...Snow. Additional snow accumulations up to around an inch. Winds gusting as high as 35 mph. * WHERE...Marathon, Wood, and Lincoln Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T04:48:00-06:00",
+      "retrievedAt": "2026-12-24T12:27:21.313Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055069",
+          "055073",
+          "055141"
+        ],
+        "UGC": [
+          "WIZ018",
+          "WIZ030",
+          "WIZ035"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -1096,19 +1436,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://water.noaa.gov/",
       "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-24T08:25:49.568Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.010.1",
@@ -36166,249 +36493,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.eaf4792d46ec8f3614cb3bd7438eeb8874d20ebb.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 11:34AM CDT until October 9 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The National Weather Service in St Louis has issued a Flood Warning for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...From Sunday morning to late Thursday night. * IMPACTS...At 25.5 feet, State Route P east of Elsberry begins flooding just east of the levee. * ADDITIONAL DETAILS... - At 11:00 AM CDT Friday the stage was 21.8 feet. - Forecast...The river is expected to rise above flood stage Sunday morning to a crest of 25.9 feet early Monday afternoon. It will then fall below flood stage Wednesday evening. - Flood stage is 25.0 feet.",
-      "observedAt": "2026-10-02T11:34:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T23:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.9da35a3b1fcc1122b3304d25708ee1a9e00cd8cc.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 1:36PM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Oneida; Lincoln; Langlade; Menominee; Northern Oconto County; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures in the lower 30s will result in frost formation. * WHERE...Langlade, Lincoln, Oneida, Menominee, Northern Oconto County, Southern Marinette County, and Southern Oconto counties. * WHEN...From 11 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost could kill sensitive outdoor vegetation if left uncovered.",
-      "observedAt": "2026-10-02T13:36:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T22:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055085",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ010",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.9da35a3b1fcc1122b3304d25708ee1a9e00cd8cc.001.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 2 at 1:36PM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Forest; Florence; Northern Marinette County: * WHAT...Sub-freezing temperatures as low as 29 expected. * WHERE...Vilas, Florence, Forest, and Northern Marinette counties. * WHEN...From 11 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-02T13:36:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T22:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055041",
-          "055037",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.388de9fe05f795dba43b7bc6970969152b70924c.004.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 11:05AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Northern Cook/Northern Lake; Southern Cook/North Shore; Price: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...In Minnesota, Northern Cook and Lake and Southern Cook Counties. In Wisconsin, Price County. * WHEN...From 9 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-02T11:05:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T23:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027031",
-          "027075",
-          "055099"
-        ],
-        "UGC": [
-          "MNZ012",
-          "MNZ021",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.388de9fe05f795dba43b7bc6970969152b70924c.003.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 11:05AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Bayfield; Sawyer: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...Bayfield and Sawyer Counties. * WHEN...From 9 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-02T11:05:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T23:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055007",
-          "055113"
-        ],
-        "UGC": [
-          "WIZ002",
-          "WIZ008"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.388de9fe05f795dba43b7bc6970969152b70924c.001.2",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 2 at 11:05AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Ashland: * WHAT...Sub-freezing temperatures as low as 28 expected. * WHERE...Ashland County. * WHEN...From 9 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-02T11:05:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055003"
-        ],
-        "UGC": [
-          "WIZ003"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.388de9fe05f795dba43b7bc6970969152b70924c.002.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 2 at 11:05AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Iron: * WHAT...Sub-freezing temperatures as low as 28 expected. * WHERE...Iron County. * WHEN...From 9 PM this evening to 7 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-02T11:05:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-02T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055051"
-        ],
-        "UGC": [
-          "WIZ004"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-83549",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-83549 · SonicWall SMA1000 Appliances",
-      "summary": "SonicWall SMA1000 Appliances contains an OS command injection vulnerability that could enable a remote authenticated attacker as administrator to execute arbitrary OS commands, resulting in remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-02",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-83548",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-83548 · SonicWall SMA1000 Appliances",
-      "summary": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-02",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-9586",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-9586 · Sangoma Switchvox",
-      "summary": "Sangoma Switchvox contains a SQL injection vulnerability which allows an unauthenticated remote attacker to execute arbitrary SQL statements against the backend PostgreSQL database using a single crafted request, including database operations and remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-02",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-82329",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-82329 · JFrog Artifactory",
-      "summary": "JFrog Artifactory contains an improper authentication vulnerability that under default configuration can allow an unauthenticated attacker with network access to obtain administrative privileges. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-02",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-24T11:22:28.725Z",
+  "collectedAt": "2026-12-24T12:27:21.313Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -114380,7 +114469,7 @@
     },
     {
       "date": "2026-12-24",
-      "asOf": "2026-12-24T11:22:28.726Z",
+      "asOf": "2026-12-24T12:27:21.818Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
