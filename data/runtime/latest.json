@@ -3,26 +3,26 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-24T14:22:09.665Z",
-      "hash": "6e416742fe8911fc91ec11793fd6d904df99994240569eb18586d919d84a0c54",
-      "etag": "W/\"521505df9887f4e3c7d636d8f0712276\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "527172c760177108fa87502dd4564044bdf805041a304a7145c678b9ab87e54f",
+      "etag": "W/\"8798e85f5171f9ef8a8e953de3f7e898\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-24T14:22:09.665Z",
-      "hash": "82be0f0f75068ec71c9e1fd9d7add92f43c28e58d81073d4cd706f821121c313",
-      "etag": "W/\"a06e5362ab7b6b9c2619c8966f772a37\"",
-      "count": 12,
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "0d168fcf3ff3e377ac9a136ff981286e22a9170136fc061654b4de0dd972c36b",
+      "etag": "W/\"9e59b05c6721d8e987bfc42a6ebe89e3\"",
+      "count": 11,
       "changed": true
     },
     {
       "sourceId": "eia-diesel",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "0a21610cafd1662deab82d2397da3fb405703c307bb1a5353f945efe3abe400c",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "b250d50cbec42c603f26fe703954fb2ee9bc94739d65ec9f0fb187d0e9762e64",
       "etag": null,
       "count": 1,
       "changed": true
@@ -39,9 +39,9 @@
     {
       "sourceId": "fda-trace",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "fb2d9af653e32431f18554743a47c6de2d3ad7bc5ba5637c21bba4feeca5a229",
-      "etag": "\"1798005530\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "0a1b3387413a6c6f348d7e088b05eaba966692208e24e5cfb6fcaf6463686cc4",
+      "etag": "\"1798082067\"",
       "count": 1,
       "changed": true
     },
@@ -66,8 +66,8 @@
     {
       "sourceId": "noaa-cpc",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "320cd1b5c0802a2234010e5c3e4a58d7588cf66f5d5bfb723187084be91002b9",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "945db86f58b5cc84c2d4a618abf6709841e2a757669eb8739af3b0b00faf261e",
       "etag": null,
       "count": 1,
       "changed": true
@@ -93,8 +93,8 @@
     {
       "sourceId": "ams-dairy",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "17825b79636ffbb267de08e41cb96dcc35c1fe7ce66d0e03230eaec8372a25b1",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "d187325998888fd3b6d975921a3821816777ed5540210278f89134013b4f8446",
       "etag": null,
       "count": 1,
       "changed": true
@@ -102,40 +102,40 @@
     {
       "sourceId": "ams-specialty",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "2570314228415564073b200d35fa06f66151cf215f7dd54bd27fc921025871b8",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "70ea3b1a3b406d524220ef693186cd7a28c896f015c765295cad16207c4aac43",
       "etag": null,
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nass",
-      "status": "error",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "status": "blocked",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "19844ef4863af37fb3e3b9b736e8763ca3b53bb857ae202782749fc875cdc107",
       "etag": null,
       "count": 0,
       "changed": false,
       "lastSuccessAt": "2026-11-03T21:06:42.904Z",
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "wasde",
       "status": "blocked"
     },
     {
       "error": "fetch failed",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "fas",
       "status": "error"
     },
     {
       "sourceId": "eia-energy",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "d4dd9a80a91aa4a019fee89b10c04aac0099d3ebe55e0b8cb504a052b5b9ae55",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "df8be6c89db0142ed4572ea93f32fdccba0f59ac66e9a285ab2cc4c842cfa322",
       "etag": null,
       "count": 1,
       "changed": true
@@ -152,8 +152,8 @@
     {
       "sourceId": "usda-transport",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "62af76f97c276002c5480b0861f09aee3e5d29c02344b4909fe19415f9d229e2",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "9d8f78e7abbfd0fb1f06fcae8b1bf6d1f97fb786e71abae67346c7b20a366da0",
       "etag": null,
       "count": 1,
       "changed": true
@@ -167,15 +167,15 @@
     {
       "sourceId": "stb",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "aa6279de782b444c1b4063e5d208b266ae02dc89e861a4e3de22eb5a5bc2f5c4",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "5b08e8594147f842084256c3531b75350315ab160c68c8615bbc62fb5850ffd0",
       "etag": null,
       "count": 1,
       "changed": true
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "usace",
       "status": "blocked"
     },
@@ -188,8 +188,8 @@
     {
       "sourceId": "panama",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "cfb4f746235c140cd9a0236a2a512d24c91ea960b65fbe99bda68c8964e57b10",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "832ff572ff75dc6a06093c4afbb7602626ee2d3fe36b7b9821d9f8dfbc994962",
       "etag": null,
       "count": 1,
       "changed": true
@@ -212,16 +212,16 @@
     {
       "sourceId": "fda-warning",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "490e03245ec0747938b6f8ca1a65b9233f0be14d276373d97f50a39c4e0c3905",
-      "etag": "\"1798035074\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "a497119850dfcb51d39b0d0c33a6fb5603866dd3c6e0c40a224e6bec7b22a6a5",
+      "etag": "\"1798112612\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-import",
       "status": "error",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "019e482fb6d18b343c574dd79446b5be8555ac24a40d3c576c0d8b010909eafb",
       "etag": "\"62736b64e46dd1:0\"",
       "count": 1,
@@ -232,25 +232,25 @@
     {
       "sourceId": "fda-fsma",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "b3b8ee287a11e169c37cc156a8d1e660a64316795c9ea74b9607e57fc0fe2414",
-      "etag": "\"1798009323\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "e8ec2fe4da7ffccc0375c7cf6ae50b023434877d527a554dc41c81f1c0f3e9db",
+      "etag": "\"1798116006\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-cvm",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "7eea882dee742480f16e3ff3834be62208cc60c3f4965d020ddfc05929646f58",
-      "etag": "\"1797976912\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "41a4d0b200b32898b8b61950bf64875a46a0139eeed415ce21b909287c4fbc0b",
+      "etag": "\"1798067636\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-toddler",
       "status": "error",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "80f033a160dc2a9903416e925ea98b5fd1bbf1af1ab531258930342477c99db3",
       "etag": "\"1792661408\"",
       "count": 1,
@@ -276,11 +276,11 @@
     {
       "sourceId": "idph",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "bad1368f3e5411d8a204b837b8b5856dd3429f4b191f062b277053a069264771",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "sqfi",
@@ -294,26 +294,26 @@
     {
       "sourceId": "federal-register",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "2724ade6f944fc4d26fe17ee4f45a87e38681b6691367ed3e25af5032b066333",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "86798eb209c7d39922f675a986b5900b430954316dc2e86c48c23b6816c971ac",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 40,
+      "changed": true
     },
     {
       "sourceId": "cbp",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "26a7c3be65239d4277b359c5a17a4e0e225fdb0c9725d350551eff97ec6e87e7",
-      "etag": "\"1798032905\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "3c153d42203e87f49224bc6bb36bfa5f690a48d3780bd70874b584d78f0a5379",
+      "etag": "\"1798123090\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "usitc",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "18d5eb92bb709aea6061d3068ba12adbb89315b62b8e1ef9f1073bfc3b2578bc",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "a16d00e9888d8bdde1689f45ece7ef8bd0875fc24325c9986aea90865897ee0a",
       "etag": null,
       "count": 1,
       "changed": true
@@ -321,17 +321,17 @@
     {
       "sourceId": "ustr",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "2a419c71368433ef8b600a1be2a0a6c037c1668c9b9869aa19ff90dff99d52f8",
-      "etag": "\"1798035706-gzip\"",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "c93619ff57a8a5102694d0e02381bea515265542854cce45a0691168365dec23",
+      "etag": "\"1798125406-gzip\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "ofac",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "aea4fcce494db6509bfb59c9eb37e1fcea41ecc3e613e01e3345d49f7a9f30c0",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "cbaa908ce043309d84d363f64785921e09fb487faa83a2b6529d68e637a9dbe2",
       "etag": "W/\"d599108fb94adeed7d27c8409b1d21e2\"",
       "count": 1,
       "changed": true
@@ -339,7 +339,7 @@
     {
       "sourceId": "bls-ppi",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "error": "HTTP 403"
     },
     {
@@ -354,14 +354,14 @@
     {
       "sourceId": "bls-labor",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "error": "HTTP 403"
     },
     {
       "sourceId": "ides",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "b2cbb62542c930892326af43e68c4e44b9d6c2191384415cd70a3b3a4e191101",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "cb2326cd92089ffc50e4d0c14c6dbf3ec30e8fb53023e5127e82986e93d7db3b",
       "etag": null,
       "count": 1,
       "changed": true
@@ -369,7 +369,7 @@
     {
       "sourceId": "widwd",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "ce7beff136c43e95b356540ef3d51862985e6a9def98cfb4da6112f6417ec78a",
       "etag": null,
       "count": 1,
@@ -379,13 +379,13 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "dol",
       "status": "blocked"
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "sec",
       "status": "blocked"
     },
@@ -437,7 +437,7 @@
     {
       "sourceId": "deer-creek",
       "status": "error",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "dc5176ff4c4a438f89bb57cd273c77099548223cf1e1f87061a1c193354e9a54",
       "etag": null,
       "count": 0,
@@ -448,7 +448,7 @@
     {
       "sourceId": "gridley-local",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "abf38ae7d58846e736b2fbbb0794da4303f12ec67969abf361acbe73574dfe54",
       "etag": null,
       "count": 1,
@@ -527,7 +527,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "sourceId": "rockwell",
       "status": "blocked"
     },
@@ -543,11 +543,11 @@
     {
       "sourceId": "cisa-ransom",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "cf73febd4a40a0c9ddb6f6add27976b8de2f70257348d9f72cf207747e4413c0",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "nws-ilx-outlook",
@@ -561,8 +561,8 @@
     {
       "sourceId": "eia-industrial",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "99fcca7a64ede06f925b9222b304a918cd746fc578f7dffdde6461b95fb834b0",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "a99e0bd3224890ac82a9c5e2f57be2c68785ab732fccad131ca0d610f139aba3",
       "etag": null,
       "count": 2,
       "changed": true
@@ -570,13 +570,13 @@
     {
       "sourceId": "bls-peoria",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "error": "HTTP 403"
     },
     {
       "sourceId": "bls-milwaukee",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "error": "HTTP 403"
     },
     {
@@ -591,8 +591,8 @@
     {
       "sourceId": "eia-steo",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "e100fbd6d2a3879c2ea906dfec64afd39b9fa438103c80655b297382c208a10c",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "92355d222982165bfab88a85f4179a455a2a8c3165579cb746715c96c0a5103e",
       "etag": null,
       "count": 1,
       "changed": true
@@ -600,7 +600,7 @@
     {
       "sourceId": "gis-ir",
       "status": "blocked",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
       "hash": "a0c815413011d762630d255ce21f5e0fa67764a19cdd463c54e95b76108d92c6",
       "etag": "\"4f1fb70b397fbc4fd34f608228b27faf\"",
       "count": 1,
@@ -633,8 +633,8 @@
     {
       "sourceId": "widatcp",
       "status": "ok",
-      "fetchedAt": "2026-12-23T14:23:59.660Z",
-      "hash": "043a67ae1cc0cc596da94d2604867c4998c88645018bcc99f7adfe56df1f8be2",
+      "fetchedAt": "2026-12-24T15:23:16.063Z",
+      "hash": "5772004530e814d160c64989dfd92abf1a8b898173584dcaf3c70b9c1123d00a",
       "etag": null,
       "count": 1,
       "changed": true
@@ -647,7 +647,7 @@
       "title": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
       "summary": "Taylor; Clark; Jackson: The Winter Weather Advisory has been replaced. Please see the latest information from NWS La Crosse WI on this developing situation.",
       "observedAt": "2026-12-23T00:52:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -667,6 +667,1129 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Rusk; Chippewa; Eau Claire: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Rusk, Chippewa, and Eau Claire Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055107",
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "WIZ016",
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.003.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Polk; Barron; St. Croix; Pierce; Dunn; Pepin: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:50:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055095",
+          "055005",
+          "055109",
+          "055093",
+          "055033",
+          "055091"
+        ],
+        "UGC": [
+          "WIZ014",
+          "WIZ015",
+          "WIZ023",
+          "WIZ024",
+          "WIZ025",
+          "WIZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.2",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Wabasha; Taylor; Clark; Buffalo; Trempealeau; Jackson: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of southeast Minnesota and central, north central, and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027157",
+          "055119",
+          "055019",
+          "055011",
+          "055121",
+          "055053"
+        ],
+        "UGC": [
+          "MNZ079",
+          "WIZ017",
+          "WIZ029",
+          "WIZ032",
+          "WIZ033",
+          "WIZ034"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Juneau; Richland: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 35 mph. * WHERE...Juneau and Richland Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055057",
+          "055103"
+        ],
+        "UGC": [
+          "WIZ043",
+          "WIZ055"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.003.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Dodge; Olmsted; Winona; Mower; Fillmore; Houston; La Crosse; Monroe; Vernon; Crawford: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of north central and northeast Iowa, southeast Minnesota, and southwest and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan ",
+      "observedAt": "2026-12-24T05:49:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019089",
+          "019191",
+          "019005",
+          "019067",
+          "019037",
+          "019065",
+          "019043",
+          "027039",
+          "027109",
+          "027169",
+          "027099",
+          "027045",
+          "027055",
+          "055063",
+          "055081",
+          "055123",
+          "055023"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ009",
+          "IAZ010",
+          "IAZ011",
+          "IAZ018",
+          "IAZ019",
+          "IAZ029",
+          "IAZ030",
+          "MNZ086",
+          "MNZ087",
+          "MNZ088",
+          "MNZ094",
+          "MNZ095",
+          "MNZ096",
+          "WIZ041",
+          "WIZ042",
+          "WIZ053",
+          "WIZ054"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "ustr:page-change",
+      "sourceId": "ustr",
+      "title": "Home | United States Trade Representative",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://ustr.gov/",
+      "scope": "Retaliation, import/export policy and official implementation details"
+    },
+    {
+      "id": "stb:page-change",
+      "sourceId": "stb",
+      "title": "Surface Transportation Board",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.stb.gov/reports-data/rail-service-data/",
+      "scope": "Rail service conditions; facility use remains hypothesis"
+    },
+    {
+      "id": "ofac:page-change",
+      "sourceId": "ofac",
+      "title": "Recent Actions | Office of Foreign Assets Control",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://ofac.treasury.gov/recent-actions",
+      "scope": "Country/entity screening; no unsupported counterparty relationship"
+    },
+    {
+      "id": "eia-energy:page-change",
+      "sourceId": "eia-energy",
+      "title": "Opendata - U.S. Energy Information Administration (EIA)",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.eia.gov/opendata/",
+      "scope": "Daily/weekly gas and petroleum; monthly industrial electricity prices"
+    },
+    {
+      "id": "eia-diesel:page-change",
+      "sourceId": "eia-diesel",
+      "title": "Gasoline and Diesel Fuel Update - U.S. Energy Information Administration (EIA)",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
+      "scope": "Weekly Midwest benchmark; fuel surcharge clauses are unknown"
+    },
+    {
+      "id": "panama:page-change",
+      "sourceId": "panama",
+      "title": "Maritime Services - Autoridad del Canal de Panamá",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://pancanal.com/en/maritime-services/",
+      "scope": "Transit capacity and restrictions; no assumed route"
+    },
+    {
+      "id": "ams-dairy:page-change",
+      "sourceId": "ams-dairy",
+      "title": "Dairy | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Ingredient cost",
+      "sourceUrl": "https://www.ams.usda.gov/market-news/dairy",
+      "scope": "Milk, yogurt solids, butter, cheese and dry dairy products; weekly reports"
+    },
+    {
+      "id": "ams-specialty:page-change",
+      "sourceId": "ams-specialty",
+      "title": "Specialty Crops | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Ingredient cost",
+      "sourceUrl": "https://www.ams.usda.gov/market-news/fruits-vegetables",
+      "scope": "Fruit, vegetables, nuts and seeds; report-specific grade and region"
+    },
+    {
+      "id": "cbp:page-change",
+      "sourceId": "cbp",
+      "title": "Trade | U.S. Customs and Border Protection",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://www.cbp.gov/trade",
+      "scope": "Tariffs, enforcement and customs systems; HTS plus country plus entry date"
+    },
+    {
+      "id": "usitc:page-change",
+      "sourceId": "usitc",
+      "title": "Harmonized Tariff Schedule",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://hts.usitc.gov/",
+      "scope": "Do not assign a tariff from an ingredient name alone"
+    },
+    {
+      "id": "widatcp:page-change",
+      "sourceId": "widatcp",
+      "title": "DATCP Home News Releases",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://datcp.wi.gov/Pages/News_Media/NewsReleases.aspx",
+      "scope": "Wisconsin agency news including food alerts, agricultural grants and animal-disease notices; actual operator, ingredient and facility applicability must be resolved"
+    },
+    {
+      "id": "fda-trace:page-change",
+      "sourceId": "fda-trace",
+      "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+      "scope": "Separate proposed rules, enacted enforcement limits and final obligations"
+    },
+    {
+      "id": "fda-warning:page-change",
+      "sourceId": "fda-warning",
+      "title": "Warning Letters | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+      "scope": "Firm identity and observation dates; a warning letter is not a recall"
+    },
+    {
+      "id": "fda-fsma:page-change",
+      "sourceId": "fda-fsma",
+      "title": "Food Safety Modernization Act (FSMA) | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-safety-modernization-act-fsma",
+      "scope": "Human food, animal food, sanitation, FSVP and traceability applicability"
+    },
+    {
+      "id": "fda-cvm:page-change",
+      "sourceId": "fda-cvm",
+      "title": "Animal Foods &amp; Feeds | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/animal-veterinary/products/animal-foods-feeds",
+      "scope": "Pet labeling, claims, pathogens and animal-food preventive controls"
+    },
+    {
+      "id": "usda-transport:page-change",
+      "sourceId": "usda-transport",
+      "title": "Grain Transportation Report | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.ams.usda.gov/services/transportation-analysis/gtr",
+      "scope": "Weekly truck, rail, barge and ocean context, not Watershed lane pricing"
+    },
+    {
+      "id": "ides:page-change",
+      "sourceId": "ides",
+      "title": "Labor Market Information",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Labor",
+      "sourceUrl": "https://ides.illinois.gov/resources/labor-market-information.html",
+      "scope": "Central Illinois employment, local wages and WARN notices"
+    },
+    {
+      "id": "noaa-cpc:page-change",
+      "sourceId": "noaa-cpc",
+      "title": "Climate Prediction Center",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://www.cpc.ncep.noaa.gov/",
+      "scope": "Excessive heat, freeze, seasonal planting/harvest conditions"
+    },
+    {
+      "id": "eia-steo:page-change",
+      "sourceId": "eia-steo",
+      "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://www.eia.gov/outlooks/steo/",
+      "scope": "Distinguish agency forecasts and assumptions from observed conditions. Connect chokepoints through oil/distillates to fuel costs; actual routes unknown."
+    },
+    {
+      "id": "eia-industrial:Illinois:2026-10",
+      "sourceId": "eia-industrial",
+      "title": "Industrial electricity average price · 2026-10",
+      "summary": "Illinois: 11.68 cents/kWh. same month previous year; NSA. Reference period 2026-10; company applicability requires review.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+      "measurement": {
+        "id": "Illinois:2026-10",
+        "label": "Industrial electricity average price",
+        "referencePeriod": "2026-10",
+        "previousPeriod": "2025-10",
+        "unit": "cents/kWh",
+        "value": 11.68,
+        "previousValue": 9.68,
+        "yearOverYear": 20.661157024793386,
+        "comparison": "same month previous year",
+        "seasonalAdjustment": "NSA",
+        "geography": "Illinois",
+        "preliminary": true
+      },
+      "dateType": "Reference period is in the measurement; publication date not inferred",
+      "scope": "Public benchmark, not a Watershed price, volume, contract or operational fact."
+    },
+    {
+      "id": "eia-industrial:Wisconsin:2026-10",
+      "sourceId": "eia-industrial",
+      "title": "Industrial electricity average price · 2026-10",
+      "summary": "Wisconsin: 8.79 cents/kWh. same month previous year; NSA. Reference period 2026-10; company applicability requires review.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+      "measurement": {
+        "id": "Wisconsin:2026-10",
+        "label": "Industrial electricity average price",
+        "referencePeriod": "2026-10",
+        "previousPeriod": "2025-10",
+        "unit": "cents/kWh",
+        "value": 8.79,
+        "previousValue": 8.7,
+        "yearOverYear": 1.0344827586206806,
+        "comparison": "same month previous year",
+        "seasonalAdjustment": "NSA",
+        "geography": "Wisconsin",
+        "preliminary": true
+      },
+      "dateType": "Reference period is in the measurement; publication date not inferred",
+      "scope": "Public benchmark, not a Watershed price, volume, contract or operational fact."
+    },
+    {
+      "id": "federal-register:2026-26064",
+      "sourceId": "federal-register",
+      "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+      "summary": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; and removal's general consistency with the broad directives and administrative priorities discussed in Executive Orders 14163 and 14218.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-25972",
+      "sourceId": "federal-register",
+      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-25943",
+      "sourceId": "federal-register",
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+      "summary": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-25937",
+      "sourceId": "federal-register",
+      "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
+      "summary": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program, by the National Organic Standards Board.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-25936",
+      "sourceId": "federal-register",
+      "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue- Based Products (HCT/Ps).\" FDA is issuing this guidance to assist establishments that make donor eligibility determinations for donors of human cells, tissues, and cellular and tissue-based products, with recommendations for screening donors for evidence of, and risk factors for, infection with Mycobacterium tuberculosis, the organism that causes tuberculosis. The guidance identifies Mtb as a relevant communicable disease agent or disease (RCDAD) and supplements the recommendations contained in other donor eligibility guidance documents for donors of HCT/Ps. This guidance is being issued to add",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25935",
+      "sourceId": "federal-register",
+      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).\" FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by HCT/Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25933",
+      "sourceId": "federal-register",
+      "title": "Notice of Receipt of Amended Complaint; Solicitation of Comments Relating to the Public Interest",
+      "summary": "Notice is hereby given that the U.S. International Trade Commission has received an amended complaint entitled Certain Shrimp and Products Containing Same, DN 3945; the Commission is soliciting comments on any public interest issues raised by the amended complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25933/notice-of-receipt-of-amended-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25932",
+      "sourceId": "federal-register",
+      "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
+      "summary": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of 23 abbreviated new drug applications (ANDAs) from multiple applicants. The applicants notified the Agency in writing that the drug products were no longer marketed and requested that the approval of the applications be withdrawn.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25930",
+      "sourceId": "federal-register",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25930/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25929",
+      "sourceId": "federal-register",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fe",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25928",
+      "sourceId": "federal-register",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25928/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25924",
+      "sourceId": "federal-register",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25924/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25923",
+      "sourceId": "federal-register",
+      "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that ADLARITY (donepezil hydrochloride (HCl)) transdermal system, 5 milligrams (mg)/day and 10 mg/day, were not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for donepezil HCl, transdermal system, 5 mg/day and 10 mg/day, if all other legal and regulatory requirements are met.",
+      "observedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25923/determination-that-adlarity-donepezil-hydrochloride-transdermal-system-5-milligramsday-and-10",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26074",
+      "sourceId": "federal-register",
+      "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
+      "summary": "This NPRM proposes to remove and replace the Child Care and Development Fund (CCDF) Regulations, last revised in May 2026. If finalized, the revised CCDF Regulations would significantly reduce Federal bureaucratic burden on States, Territories, and Tribes; reduce unnecessary duplication of CCDF regulations with Federal statute and other regulations; continue to protect health and safety in child care settings; increase child care options for parents; and increase program integrity to ensure that CCDF funds are going to eligible children and providers.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-26069",
+      "sourceId": "federal-register",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
+      "summary": "The Food and Drug Administration (FDA or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26056",
+      "sourceId": "federal-register",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities Along the Beaufort Sea Coast in Alaska",
+      "summary": "NMFS, upon request from Hilcorp Alaska, LLC (Hilcorp), issues this final rule pursuant to the Marine Mammal Protection Act (MMPA) to govern the taking of marine mammals incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities along the Beaufort Sea Coast in Alaska over the course of 5 years (2026-2031) and an associated letter of authorization (LOA). Together, the final rule and LOA allow for the incidental take of marine mammals during the described specified activities and timeframes, prescribe the permissible methods of taking and other means of effecting the least practicable adverse impact on marine mammal species and their habitat, and establish requirements pertaining to the monitoring and reporting of such taking.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26055",
+      "sourceId": "federal-register",
+      "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+      "summary": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote honesty and fair dealing in the interest of consumers. This action will remove obsolete rules and reduce unnecessary and redundant regulatory requirements.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26039",
+      "sourceId": "federal-register",
+      "title": "Radiological Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-WRClear Device Sponsored By Whiterabbit.ai",
+      "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Radiological Devices Panel of the Medical Devices Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on the safety and effectiveness of marketed and investigational devices and make recommendations for their regulation. The meeting will be open to the public. FDA is establishing a docket for public comment.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devices-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-establishment",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26038",
+      "sourceId": "federal-register",
+      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program (ACCESS Pilot Program). The ACCESS Pilot Program is intended to provide a structured opportunity for comprehensive discussions between sponsors and FDA's Center for Drug Evaluation and Research (CDER) early in a nonprescription drug product development program for which consumer studies may be necessary to demonstrate that consumers can self-select and use the drug product safely and effectively without the supervision of a licensed healthcare practitioner. This ACCESS Pilot Program would augment the currently available formal meetings between FDA and sponsors by providing comprehensive meetings with enhanced features early in the nonprescription drug product development program, ",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26036",
+      "sourceId": "federal-register",
+      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric extrapolation in an organized, structured way. The draft guidance is intended to complement International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use guidance for industry E11A Pediatric Extrapolation (December 2024) to provide a comprehensive framework for implementing pediatric extrapolation to advance pediatric drug development",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26035",
+      "sourceId": "federal-register",
+      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing a request for information from the public to solicit feedback on test methods in certain over-the-counter (OTC) monographs for OTC monograph drugs to help inform FDA's consideration of possible updates to these test methods. Toward that end, FDA intends to use the information submitted in response to this notice to inform a future crowdsourcing to further refine the input on test methods in existing OTC monographs.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26035/evaluating-test-methods-in-over-the-counter-otc-monographs-for-otc-monograph-drugs-request-for",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26034",
+      "sourceId": "federal-register",
+      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Extension of Comment Period",
+      "summary": "The Food and Drug Administration (FDA or we) is extending the comment period for a draft guidance for industry titled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children,\" which appeared in the Federal Register of October 23, 2026. The draft guidance, when finalized, would establish action levels for cadmium in certain processed foods intended for babies and young children less than two years old. We are taking this action in response to requests from stakeholders to extend the comment period to allow additional time for interested persons to submit comments.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26034/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26032",
+      "sourceId": "federal-register",
+      "title": "Association Health Plans Under ERISA",
+      "summary": "This document contains a proposed regulation under Title I of the Employee Retirement Income Security Act (ERISA) that would clarify the criteria under ERISA section 3(5) for determining when employers who have joined together constitute a \"group or association of employers\" that is treated as the sole \"employer\" sponsor of a single multiple employer \"employee welfare benefit plan\" and \"group health plan\" as those terms are defined in Title I of ERISA. The Department of Labor (Department or DOL) seeks to clarify how the definition of \"employer\" under ERISA section 3(5) applies in determining whether a group or association constitutes a single employer for the purposes of sponsoring a single multiple employer employee welfare benefit plan that is a group health plan, referred to in this proposed regulation as an Association Health Plan (AH",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-26010",
+      "sourceId": "federal-register",
+      "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+      "summary": "This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualification periods and civil money penalty amounts for SNAP retailer violations to ensure all SNAP retailers effectuate the purposes of the program. This rule also proposes new penalties for retailers who facilitate unauthorized benefit redemption and entities that redeem benefits without authorization. Finally, this rule proposes modifications to Electronic Benefit Transfer (EBT) issuance regulations by requiring greater retailer validation for SNAP EBT transaction processing. A summary of this notice of proposed rulemaking is posted on regulations.gov at https://",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-25982",
+      "sourceId": "federal-register",
+      "title": "Notice of Approval of Product Under Voucher: Rare Pediatric Disease Priority Review Voucher; WILSERDLY (giredestrant)",
+      "summary": "The Food and Drug Administration (FDA) is announcing the approval of a product redeeming a priority review voucher. The Federal Food, Drug, and Cosmetic Act (FD&C Act) authorizes FDA to award priority review vouchers to sponsors of approved rare pediatric disease product applications that meet certain criteria. FDA is required to publish notice of the issuance of priority review vouchers as well as the approval of products redeeming a priority review voucher. FDA has determined that WILSERDLY (giredestrant), approved November 20, 2026, meets the criteria for redeeming a priority review voucher.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-25982/notice-of-approval-of-product-under-voucher-rare-pediatric-disease-priority-review-voucher-wilserdly",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-25964",
+      "sourceId": "federal-register",
+      "title": "Request for Information on Extending the Duration of Form SSA-827",
+      "summary": "When seeking information needed to fully evaluate a disability claim, we use Form SSA-827, Authorization to Disclose Information to the Social Security Administration (SSA), to obtain an individual's authorization for the release of their medical and other evidence to us. A signed SSA-827 form allows us to obtain medical records, educational records, and information related to the individual's ability to perform tasks. Currently, we consider a signed SSA-827 to be valid for one year from the date of signature. Through this Request for Information (RFI), we are seeking public input on the possibility of extending the validity period for a signed SSA-827 from one to three years.",
+      "observedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.7361450c6568c43a230a613d9a98c13830c30051.002.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 9:05AM CST until December 24 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida: * WHAT...Snow. Additional snow accumulations up to one inch. Winds gusting to 30 mph may create minor drifting snow. * WHERE...Oneida and Vilas Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions.",
+      "observedAt": "2026-12-24T09:05:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.002.1",
+      "sourceId": "nws-wi",
+      "title": "Blizzard Warning issued December 24 at 8:59AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Bayfield: * WHAT...Blizzard conditions. Additional snow accumulations between 2 and 4 inches. Expect locally higher amounts of 4 and 6 inches in the higher terrain of northern Bayfield County. Winds gusting as high as 40 mph. * WHERE...Bayfield County. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute. Whiteout conditions are expected, mainly in the northern half of these South Shore counties, and will make travel treacherous and potentially life-threatening, especially along State Route 13 and County Highway C on the South Shore where the highest snowfall rates and strongest wind gusts are expected.",
+      "observedAt": "2026-12-24T08:59:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Extreme",
+      "geocodes": {
+        "SAME": [
+          "055007"
+        ],
+        "UGC": [
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.009.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 8:59AM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy snow. Additional snow accumulations between 2 and 4 inches inches. Winds gusting as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute.",
+      "observedAt": "2026-12-24T08:59:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.010.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 8:59AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Price: * WHAT...Heavy snow. Additional snow accumulations up to two inches. * WHERE...Price County. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions.",
+      "observedAt": "2026-12-24T08:59:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055099"
+        ],
+        "UGC": [
+          "WIZ009"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.008.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 8:59AM CST until December 24 at 12:00PM CST by NWS Duluth MN",
+      "summary": "Douglas; Burnett; Washburn; Sawyer: * WHAT...Heavy snow. Additional snow accumulations between 1 and 3 inches. Winds gusting as high as 35 mph. * WHERE...Burnett, Douglas, Sawyer, and Washburn Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. Visibilities may drop below 1/4 mile due to falling and blowing snow.",
+      "observedAt": "2026-12-24T08:59:00-06:00",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T12:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055031",
+          "055013",
+          "055129",
+          "055113"
+        ],
+        "UGC": [
+          "WIZ001",
+          "WIZ006",
+          "WIZ007",
+          "WIZ008"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "federal-register:2026-26226",
+      "sourceId": "federal-register",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "summary": "The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the anal fistula closure device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26222",
+      "sourceId": "federal-register",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
+      "summary": "Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from Venture Global CP2 LNG, LLC (CP2 LNG) for authorization to take marine mammals incidental to in-water pile driving associated with the CP2 liquefied natural gas (LNG) Expansion Project on Monkey Island in Cameron Parish, Louisiana (LA). NMFS is requesting comments on its proposal to issue the requested incidental harassment authorization (IHA) and a possible one-time, 1-year renewal (see the Request for Public Comments section of this notice for more details). NMFS will consider public comments before deciding whether to issue the requested IHA.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26220",
+      "sourceId": "federal-register",
+      "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
+      "summary": "NMFS issues regulations to implement management measures described in Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). For the deep-water grouper (DWG) complex, this final rule revises the catch limits, sets a recreational annual catch limit (ACL), and revises the recreational accountability measure (AM). Amendment 58B also revises the status determination criteria and sector allocations for the DWG complex. The purposes of this final rule and Amendment 58B are to update catch levels, sector allocations, and AMs for the DWG complex consistent with the best scientific information available.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26208",
+      "sourceId": "federal-register",
+      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+      "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). As a result, aliens who are not \"qualified aliens\" under PRWORA are ineligible to receive the refunded portion of these refundable credits. These regulations generally affect aliens who are not \"qualified aliens\" under PRWORA and who are otherwise eligible for the following Federal income tax credits: the adoption tax credit, the American opportunity tax credit, the child tax credit, and the earned income credit.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26197",
+      "sourceId": "federal-register",
+      "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing amendments to the procedural framework rule for conducting risk evaluations under the Toxic Substances Control Act (TSCA). Specifically, EPA is amending rule provisions related to certain regulatory definitions, the scoping of risk evaluations, the scope of risk determinations, what EPA considers in conducting risk evaluations and making risk determinations, the process for revising risk evaluation documents, and the requirements for manufacturer-requested risk evaluations. These changes are intended to align the procedural framework rule with the best reading of the statute and to ensure that the procedural framework rule does not impede the timely completion of risk evaluations or impair the effective and efficient protection of health and the environment.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26196",
+      "sourceId": "federal-register",
+      "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+      "summary": "This rule, Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals, removes the Care and Treatment of Mentally Ill Nationals of the United States, Returned from Foreign Countries regulations to streamline regulations and to renumber the regulations under a different Part.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26196/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26195",
+      "sourceId": "federal-register",
+      "title": "Determination That VELTASSA (Patiromer) Powder for Oral Suspension, Equivalent to 25.2 Grams, Was Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that VELTASSA (patiromer) powder for oral suspension, equivalent to (EQ) 25.2 grams (g), was not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for patiromer powder for oral suspension, EQ 25.2 g, if all other legal and regulatory requirements are met.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26195/determination-that-veltassa-patiromer-powder-for-oral-suspension-equivalent-to-252-grams-was-not",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26189",
+      "sourceId": "federal-register",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Petro Marine Services Ketchikan Fuel Terminals Improvement Project in Ketchikan, Alaska",
+      "summary": "Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from Petro Marine Services (PM) for authorization to take marine mammals incidental to construction activities associated with the Ketchikan Fuel Terminals Improvement Project in Ketchikan, Alaska (AK). NMFS is requesting comments on its proposal to issue the requested incidental harassment authorization (IHA) and a possible one- time, 1-year renewal. NMFS will consider public comments before deciding whether to issue the requested IHA.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26189/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26181",
+      "sourceId": "federal-register",
+      "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+      "summary": "The Secretary of Agriculture is authorized by section 1614(c)(5) of the Agricultural Act of 2014 as amended (Act) to conduct mandatory surveys of dairy product manufacturing costs and dairy product yield information and publish the results biennially. This proposed rule offers procedures for the U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) to implement a Mandatory Cost of Manufacturing and Product Yield Survey (COMPYS) and publish a biennial Manufacturing Cost and Product Yield Report (Biennial Report). This proposed rule also requests public comments. AMS intends to request Office of Management and Budget (OMB) approval of new information collection request for reporting and recordkeeping requirements in accordance with this proposed rule. The information collection would be published in a separate Federal R",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+      "ruleStage": "Proposed Rule"
+    },
+    {
+      "id": "federal-register:2026-26166",
+      "sourceId": "federal-register",
+      "title": "Movement of Fresh Persian Lime Fruit for Consumption From Hawaii Into the Continental United States",
+      "summary": "We are advising the public of our decision to authorize the interstate movement of fresh Persian lime fruit (Citrus latifolia (Yu. Tanaka) Tanaka) for consumption into the continental United States under a systems approach as an alternative to the current mitigation structures. The interstate movement of fresh Persian lime fruit from Hawaii into the continental United States is currently authorized, provided that the limes are either subject to forced hot air treatment or irradiation. Based on the findings of a pest risk analysis, which we made available to the public for review and comment through a previous notice, we have determined that the application of one or more designated phytosanitary measures will be sufficient to mitigate the risks of introducing or disseminating plant pests or noxious weeds via the interstate movement of fre",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26166/movement-of-fresh-persian-lime-fruit-for-consumption-from-hawaii-into-the-continental-united-states",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26133",
+      "sourceId": "federal-register",
+      "title": "Extension of Tolerances for Emergency Exemptions; Multiple Chemicals",
+      "summary": "This regulation extends time-limited tolerances for residues of clothianidin, kasugamycin, and methyl bromide in or on various commodities as identified in this document. The preexisting time- limited tolerances, which expire on December 31, 2029, are in response to EPA's granting of emergency exemptions under section 18 of the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA) authorizing use of these pesticides. The Federal Food, Drug, and Cosmetic Act (FFDCA) requires EPA to establish a time-limited tolerance or exemption from the requirement for a tolerance for pesticide chemical residues in food that will result from the use of a pesticide under an emergency exemption granted by EPA under FIFRA. Additionally, EPA is removing the time-limited tolerance for residues of triclopyr in or on sugarcane, cane commodities.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals",
+      "ruleStage": "Rule"
+    },
+    {
+      "id": "federal-register:2026-26125",
+      "sourceId": "federal-register",
+      "title": "Procurement List; Deletions",
+      "summary": "This action deletes product(s) and service(s) from the Procurement List that were furnished by nonprofit agencies employing persons who are blind or have other severe disabilities.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26125/procurement-list-deletions",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26092",
+      "sourceId": "federal-register",
+      "title": "Frozen Warmwater Shrimp From the Socialist Republic of Vietnam: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to producers and exporters of frozen warmwater shrimp (shrimp) from the Socialist Republic of Vietnam (Vietnam). The period of review (POR) is April 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to 164 companies. Interested parties are invited to comment on these preliminary results.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26092/frozen-warmwater-shrimp-from-the-socialist-republic-of-vietnam-preliminary-results-and-rescission-in",
+      "ruleStage": "Notice"
+    },
+    {
+      "id": "federal-register:2026-26091",
+      "sourceId": "federal-register",
+      "title": "Frozen Warmwater Shrimp From India: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024-2025",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Devi Sea Foods Limited (Devi) and Sandhya Aqua Exports Pvt. Ltd. (Sandhya), producers and exporters of frozen warmwater shrimp (shrimp) from India. The period of review (POR) is April 1, 2024, through March 31, 2025. Interested parties are invited to comment on these preliminary results.",
+      "observedAt": "2026-12-23",
+      "retrievedAt": "2026-12-24T15:23:16.063Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26091/frozen-warmwater-shrimp-from-india-preliminary-results-and-intent-to-rescind-in-part-of",
+      "ruleStage": "Notice"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.011.1",
@@ -764,181 +1887,6 @@
         ],
         "UGC": [
           "WIZ002"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Rusk; Chippewa; Eau Claire: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Rusk, Chippewa, and Eau Claire Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:50:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.003.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:50AM CST until December 24 at 3:00PM CST by NWS Twin Cities/Chanhassen MN",
-      "summary": "Polk; Barron; St. Croix; Pierce; Dunn; Pepin: * WHAT...Light snow and blowing snow. Total snow accumulations up to two inches. Winds gusting as high as 35 mph. * WHERE...Barron, Polk, Dunn, Pepin, Pierce, and St. Croix Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Plan on slippery road conditions. Areas of blowing snow could significantly reduce visibility. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:50:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055095",
-          "055005",
-          "055109",
-          "055093",
-          "055033",
-          "055091"
-        ],
-        "UGC": [
-          "WIZ014",
-          "WIZ015",
-          "WIZ023",
-          "WIZ024",
-          "WIZ025",
-          "WIZ026"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.2",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Wabasha; Taylor; Clark; Buffalo; Trempealeau; Jackson: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of southeast Minnesota and central, north central, and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:49:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T12:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "027157",
-          "055119",
-          "055019",
-          "055011",
-          "055121",
-          "055053"
-        ],
-        "UGC": [
-          "MNZ079",
-          "WIZ017",
-          "WIZ029",
-          "WIZ032",
-          "WIZ033",
-          "WIZ034"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.004.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Juneau; Richland: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 35 mph. * WHERE...Juneau and Richland Counties. * WHEN...Until noon CST today. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday morning commute.",
-      "observedAt": "2026-12-24T05:49:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T12:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055057",
-          "055103"
-        ],
-        "UGC": [
-          "WIZ043",
-          "WIZ055"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.003.1",
-      "sourceId": "nws-wi",
-      "title": "Winter Weather Advisory issued December 24 at 5:49AM CST until December 24 at 12:00PM CST by NWS La Crosse WI",
-      "summary": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Dodge; Olmsted; Winona; Mower; Fillmore; Houston; La Crosse; Monroe; Vernon; Crawford: ...ONGOING GUSTY WINDS AND LIGHT SNOW THIS MORNING... .Light snow continues through the morning as strong wind gusts of 30 to 40 mph cause areas of blowing and drifting snow. Additional snowfall should mainly remain below 1 inch, but a few isolated locations across west central Wisconsin may receive 1-2 inches. Although conditions are gradually improving, slippery to hazardous road conditions continue this morning. * WHAT...Light snow. Additional snow accumulations up to one inch. Winds gusting as high as 40 mph. * WHERE...Portions of north central and northeast Iowa, southeast Minnesota, and southwest and west central Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Plan ",
-      "observedAt": "2026-12-24T05:49:00-06:00",
-      "retrievedAt": "2026-12-24T14:22:09.665Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-24T12:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "019131",
-          "019089",
-          "019191",
-          "019005",
-          "019067",
-          "019037",
-          "019065",
-          "019043",
-          "027039",
-          "027109",
-          "027169",
-          "027099",
-          "027045",
-          "027055",
-          "055063",
-          "055081",
-          "055123",
-          "055023"
-        ],
-        "UGC": [
-          "IAZ008",
-          "IAZ009",
-          "IAZ010",
-          "IAZ011",
-          "IAZ018",
-          "IAZ019",
-          "IAZ029",
-          "IAZ030",
-          "MNZ086",
-          "MNZ087",
-          "MNZ088",
-          "MNZ094",
-          "MNZ095",
-          "MNZ096",
-          "WIZ041",
-          "WIZ042",
-          "WIZ053",
-          "WIZ054"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -3591,201 +4539,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "ustr:page-change",
-      "sourceId": "ustr",
-      "title": "Home | United States Trade Representative",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://ustr.gov/",
-      "scope": "Retaliation, import/export policy and official implementation details"
-    },
-    {
-      "id": "stb:page-change",
-      "sourceId": "stb",
-      "title": "Surface Transportation Board",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.stb.gov/reports-data/rail-service-data/",
-      "scope": "Rail service conditions; facility use remains hypothesis"
-    },
-    {
-      "id": "ofac:page-change",
-      "sourceId": "ofac",
-      "title": "Recent Actions | Office of Foreign Assets Control",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://ofac.treasury.gov/recent-actions",
-      "scope": "Country/entity screening; no unsupported counterparty relationship"
-    },
-    {
-      "id": "eia-energy:page-change",
-      "sourceId": "eia-energy",
-      "title": "Opendata - U.S. Energy Information Administration (EIA)",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.eia.gov/opendata/",
-      "scope": "Daily/weekly gas and petroleum; monthly industrial electricity prices"
-    },
-    {
-      "id": "eia-diesel:page-change",
-      "sourceId": "eia-diesel",
-      "title": "Gasoline and Diesel Fuel Update - U.S. Energy Information Administration (EIA)",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
-      "scope": "Weekly Midwest benchmark; fuel surcharge clauses are unknown"
-    },
-    {
-      "id": "panama:page-change",
-      "sourceId": "panama",
-      "title": "Maritime Services - Autoridad del Canal de Panamá",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://pancanal.com/en/maritime-services/",
-      "scope": "Transit capacity and restrictions; no assumed route"
-    },
-    {
-      "id": "ams-dairy:page-change",
-      "sourceId": "ams-dairy",
-      "title": "Dairy | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Ingredient cost",
-      "sourceUrl": "https://www.ams.usda.gov/market-news/dairy",
-      "scope": "Milk, yogurt solids, butter, cheese and dry dairy products; weekly reports"
-    },
-    {
-      "id": "ams-specialty:page-change",
-      "sourceId": "ams-specialty",
-      "title": "Specialty Crops | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Ingredient cost",
-      "sourceUrl": "https://www.ams.usda.gov/market-news/fruits-vegetables",
-      "scope": "Fruit, vegetables, nuts and seeds; report-specific grade and region"
-    },
-    {
-      "id": "cbp:page-change",
-      "sourceId": "cbp",
-      "title": "Trade | U.S. Customs and Border Protection",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://www.cbp.gov/trade",
-      "scope": "Tariffs, enforcement and customs systems; HTS plus country plus entry date"
-    },
-    {
-      "id": "usitc:page-change",
-      "sourceId": "usitc",
-      "title": "Harmonized Tariff Schedule",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://hts.usitc.gov/",
-      "scope": "Do not assign a tariff from an ingredient name alone"
-    },
-    {
-      "id": "widatcp:page-change",
-      "sourceId": "widatcp",
-      "title": "DATCP Home News Releases",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://datcp.wi.gov/Pages/News_Media/NewsReleases.aspx",
-      "scope": "Wisconsin agency news including food alerts, agricultural grants and animal-disease notices; actual operator, ingredient and facility applicability must be resolved"
-    },
-    {
-      "id": "fda-trace:page-change",
-      "sourceId": "fda-trace",
-      "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
-      "scope": "Separate proposed rules, enacted enforcement limits and final obligations"
-    },
-    {
-      "id": "fda-warning:page-change",
-      "sourceId": "fda-warning",
-      "title": "Warning Letters | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
-      "scope": "Firm identity and observation dates; a warning letter is not a recall"
-    },
-    {
-      "id": "fda-fsma:page-change",
-      "sourceId": "fda-fsma",
-      "title": "Food Safety Modernization Act (FSMA) | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-safety-modernization-act-fsma",
-      "scope": "Human food, animal food, sanitation, FSVP and traceability applicability"
-    },
-    {
-      "id": "fda-cvm:page-change",
-      "sourceId": "fda-cvm",
-      "title": "Animal Foods &amp; Feeds | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/animal-veterinary/products/animal-foods-feeds",
-      "scope": "Pet labeling, claims, pathogens and animal-food preventive controls"
-    },
-    {
       "id": "idph:page-change",
       "sourceId": "idph",
       "title": "Food Safety",
@@ -3799,45 +4552,6 @@
       "scope": "State food protection and notices"
     },
     {
-      "id": "usda-transport:page-change",
-      "sourceId": "usda-transport",
-      "title": "Grain Transportation Report | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.ams.usda.gov/services/transportation-analysis/gtr",
-      "scope": "Weekly truck, rail, barge and ocean context, not Watershed lane pricing"
-    },
-    {
-      "id": "ides:page-change",
-      "sourceId": "ides",
-      "title": "Labor Market Information",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Labor",
-      "sourceUrl": "https://ides.illinois.gov/resources/labor-market-information.html",
-      "scope": "Central Illinois employment, local wages and WARN notices"
-    },
-    {
-      "id": "noaa-cpc:page-change",
-      "sourceId": "noaa-cpc",
-      "title": "Climate Prediction Center",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://www.cpc.ncep.noaa.gov/",
-      "scope": "Excessive heat, freeze, seasonal planting/harvest conditions"
-    },
-    {
       "id": "cisa-ransom:page-change",
       "sourceId": "cisa-ransom",
       "title": "Stop Ransomware | CISA",
@@ -3849,75 +4563,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/stopransomware",
       "scope": "Food-sector, ERP/cloud/identity and supply-chain incidents with explicit pathways"
-    },
-    {
-      "id": "eia-steo:page-change",
-      "sourceId": "eia-steo",
-      "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://www.eia.gov/outlooks/steo/",
-      "scope": "Distinguish agency forecasts and assumptions from observed conditions. Connect chokepoints through oil/distillates to fuel costs; actual routes unknown."
-    },
-    {
-      "id": "eia-industrial:Illinois:2026-10",
-      "sourceId": "eia-industrial",
-      "title": "Industrial electricity average price · 2026-10",
-      "summary": "Illinois: 11.68 cents/kWh. same month previous year; NSA. Reference period 2026-10; company applicability requires review.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "measurement": {
-        "id": "Illinois:2026-10",
-        "label": "Industrial electricity average price",
-        "referencePeriod": "2026-10",
-        "previousPeriod": "2025-10",
-        "unit": "cents/kWh",
-        "value": 11.68,
-        "previousValue": 9.68,
-        "yearOverYear": 20.661157024793386,
-        "comparison": "same month previous year",
-        "seasonalAdjustment": "NSA",
-        "geography": "Illinois",
-        "preliminary": true
-      },
-      "dateType": "Reference period is in the measurement; publication date not inferred",
-      "scope": "Public benchmark, not a Watershed price, volume, contract or operational fact."
-    },
-    {
-      "id": "eia-industrial:Wisconsin:2026-10",
-      "sourceId": "eia-industrial",
-      "title": "Industrial electricity average price · 2026-10",
-      "summary": "Wisconsin: 8.79 cents/kWh. same month previous year; NSA. Reference period 2026-10; company applicability requires review.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-23T14:23:59.660Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "measurement": {
-        "id": "Wisconsin:2026-10",
-        "label": "Industrial electricity average price",
-        "referencePeriod": "2026-10",
-        "previousPeriod": "2025-10",
-        "unit": "cents/kWh",
-        "value": 8.79,
-        "previousValue": 8.7,
-        "yearOverYear": 1.0344827586206806,
-        "comparison": "same month previous year",
-        "seasonalAdjustment": "NSA",
-        "geography": "Wisconsin",
-        "preliminary": true
-      },
-      "dateType": "Reference period is in the measurement; publication date not inferred",
-      "scope": "Public benchmark, not a Watershed price, volume, contract or operational fact."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.a6f2fa831888c88dd0b96629354784e550dc00d3.004.1",
@@ -4985,175 +5630,6 @@
       "ruleStage": "Rule"
     },
     {
-      "id": "federal-register:2026-26064",
-      "sourceId": "federal-register",
-      "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
-      "summary": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; and removal's general consistency with the broad directives and administrative priorities discussed in Executive Orders 14163 and 14218.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-25972",
-      "sourceId": "federal-register",
-      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-25943",
-      "sourceId": "federal-register",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
-      "summary": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-      "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-25937",
-      "sourceId": "federal-register",
-      "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
-      "summary": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program, by the National Organic Standards Board.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
-      "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-25936",
-      "sourceId": "federal-register",
-      "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue- Based Products (HCT/Ps).\" FDA is issuing this guidance to assist establishments that make donor eligibility determinations for donors of human cells, tissues, and cellular and tissue-based products, with recommendations for screening donors for evidence of, and risk factors for, infection with Mycobacterium tuberculosis, the organism that causes tuberculosis. The guidance identifies Mtb as a relevant communicable disease agent or disease (RCDAD) and supplements the recommendations contained in other donor eligibility guidance documents for donors of HCT/Ps. This guidance is being issued to add",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25935",
-      "sourceId": "federal-register",
-      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).\" FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by HCT/Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25933",
-      "sourceId": "federal-register",
-      "title": "Notice of Receipt of Amended Complaint; Solicitation of Comments Relating to the Public Interest",
-      "summary": "Notice is hereby given that the U.S. International Trade Commission has received an amended complaint entitled Certain Shrimp and Products Containing Same, DN 3945; the Commission is soliciting comments on any public interest issues raised by the amended complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25933/notice-of-receipt-of-amended-complaint-solicitation-of-comments-relating-to-the-public-interest",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25932",
-      "sourceId": "federal-register",
-      "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
-      "summary": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of 23 abbreviated new drug applications (ANDAs) from multiple applicants. The applicants notified the Agency in writing that the drug products were no longer marketed and requested that the approval of the applications be withdrawn.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25930",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25930/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25929",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fe",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25928",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25928/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25924",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25924/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25923",
-      "sourceId": "federal-register",
-      "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that ADLARITY (donepezil hydrochloride (HCl)) transdermal system, 5 milligrams (mg)/day and 10 mg/day, were not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for donepezil HCl, transdermal system, 5 mg/day and 10 mg/day, if all other legal and regulatory requirements are met.",
-      "observedAt": "2026-12-21",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25923/determination-that-adlarity-donepezil-hydrochloride-transdermal-system-5-milligramsday-and-10",
-      "ruleStage": "Notice"
-    },
-    {
       "id": "federal-register:2026-25904",
       "sourceId": "federal-register",
       "title": "Regulations for Grazing Administration, Exclusive of Alaska",
@@ -5269,175 +5745,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/21/2026-25879/filing-of-food-additive-petition-from-clean-works-inc-hydroxyl-radicals-as-an-antimicrobial-agent",
       "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-26074",
-      "sourceId": "federal-register",
-      "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
-      "summary": "This NPRM proposes to remove and replace the Child Care and Development Fund (CCDF) Regulations, last revised in May 2026. If finalized, the revised CCDF Regulations would significantly reduce Federal bureaucratic burden on States, Territories, and Tribes; reduce unnecessary duplication of CCDF regulations with Federal statute and other regulations; continue to protect health and safety in child care settings; increase child care options for parents; and increase program integrity to ensure that CCDF funds are going to eligible children and providers.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-26069",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
-      "summary": "The Food and Drug Administration (FDA or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26056",
-      "sourceId": "federal-register",
-      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities Along the Beaufort Sea Coast in Alaska",
-      "summary": "NMFS, upon request from Hilcorp Alaska, LLC (Hilcorp), issues this final rule pursuant to the Marine Mammal Protection Act (MMPA) to govern the taking of marine mammals incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities along the Beaufort Sea Coast in Alaska over the course of 5 years (2026-2031) and an associated letter of authorization (LOA). Together, the final rule and LOA allow for the incidental take of marine mammals during the described specified activities and timeframes, prescribe the permissible methods of taking and other means of effecting the least practicable adverse impact on marine mammal species and their habitat, and establish requirements pertaining to the monitoring and reporting of such taking.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea",
-      "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-26055",
-      "sourceId": "federal-register",
-      "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
-      "summary": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote honesty and fair dealing in the interest of consumers. This action will remove obsolete rules and reduce unnecessary and redundant regulatory requirements.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
-      "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-26039",
-      "sourceId": "federal-register",
-      "title": "Radiological Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-WRClear Device Sponsored By Whiterabbit.ai",
-      "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Radiological Devices Panel of the Medical Devices Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on the safety and effectiveness of marketed and investigational devices and make recommendations for their regulation. The meeting will be open to the public. FDA is establishing a docket for public comment.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devices-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-establishment",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26038",
-      "sourceId": "federal-register",
-      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program (ACCESS Pilot Program). The ACCESS Pilot Program is intended to provide a structured opportunity for comprehensive discussions between sponsors and FDA's Center for Drug Evaluation and Research (CDER) early in a nonprescription drug product development program for which consumer studies may be necessary to demonstrate that consumers can self-select and use the drug product safely and effectively without the supervision of a licensed healthcare practitioner. This ACCESS Pilot Program would augment the currently available formal meetings between FDA and sponsors by providing comprehensive meetings with enhanced features early in the nonprescription drug product development program, ",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26036",
-      "sourceId": "federal-register",
-      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric extrapolation in an organized, structured way. The draft guidance is intended to complement International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use guidance for industry E11A Pediatric Extrapolation (December 2024) to provide a comprehensive framework for implementing pediatric extrapolation to advance pediatric drug development",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26035",
-      "sourceId": "federal-register",
-      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing a request for information from the public to solicit feedback on test methods in certain over-the-counter (OTC) monographs for OTC monograph drugs to help inform FDA's consideration of possible updates to these test methods. Toward that end, FDA intends to use the information submitted in response to this notice to inform a future crowdsourcing to further refine the input on test methods in existing OTC monographs.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26035/evaluating-test-methods-in-over-the-counter-otc-monographs-for-otc-monograph-drugs-request-for",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26034",
-      "sourceId": "federal-register",
-      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Extension of Comment Period",
-      "summary": "The Food and Drug Administration (FDA or we) is extending the comment period for a draft guidance for industry titled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children,\" which appeared in the Federal Register of October 23, 2026. The draft guidance, when finalized, would establish action levels for cadmium in certain processed foods intended for babies and young children less than two years old. We are taking this action in response to requests from stakeholders to extend the comment period to allow additional time for interested persons to submit comments.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26034/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-26032",
-      "sourceId": "federal-register",
-      "title": "Association Health Plans Under ERISA",
-      "summary": "This document contains a proposed regulation under Title I of the Employee Retirement Income Security Act (ERISA) that would clarify the criteria under ERISA section 3(5) for determining when employers who have joined together constitute a \"group or association of employers\" that is treated as the sole \"employer\" sponsor of a single multiple employer \"employee welfare benefit plan\" and \"group health plan\" as those terms are defined in Title I of ERISA. The Department of Labor (Department or DOL) seeks to clarify how the definition of \"employer\" under ERISA section 3(5) applies in determining whether a group or association constitutes a single employer for the purposes of sponsoring a single multiple employer employee welfare benefit plan that is a group health plan, referred to in this proposed regulation as an Association Health Plan (AH",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-26010",
-      "sourceId": "federal-register",
-      "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
-      "summary": "This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualification periods and civil money penalty amounts for SNAP retailer violations to ensure all SNAP retailers effectuate the purposes of the program. This rule also proposes new penalties for retailers who facilitate unauthorized benefit redemption and entities that redeem benefits without authorization. Finally, this rule proposes modifications to Electronic Benefit Transfer (EBT) issuance regulations by requiring greater retailer validation for SNAP EBT transaction processing. A summary of this notice of proposed rulemaking is posted on regulations.gov at https://",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-25982",
-      "sourceId": "federal-register",
-      "title": "Notice of Approval of Product Under Voucher: Rare Pediatric Disease Priority Review Voucher; WILSERDLY (giredestrant)",
-      "summary": "The Food and Drug Administration (FDA) is announcing the approval of a product redeeming a priority review voucher. The Federal Food, Drug, and Cosmetic Act (FD&C Act) authorizes FDA to award priority review vouchers to sponsors of approved rare pediatric disease product applications that meet certain criteria. FDA is required to publish notice of the issuance of priority review vouchers as well as the approval of products redeeming a priority review voucher. FDA has determined that WILSERDLY (giredestrant), approved November 20, 2026, meets the criteria for redeeming a priority review voucher.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-25982/notice-of-approval-of-product-under-voucher-rare-pediatric-disease-priority-review-voucher-wilserdly",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-25964",
-      "sourceId": "federal-register",
-      "title": "Request for Information on Extending the Duration of Form SSA-827",
-      "summary": "When seeking information needed to fully evaluate a disability claim, we use Form SSA-827, Authorization to Disclose Information to the Social Security Administration (SSA), to obtain an individual's authorization for the release of their medical and other evidence to us. A signed SSA-827 form allows us to obtain medical records, educational records, and information related to the individual's ability to perform tasks. Currently, we consider a signed SSA-827 to be valid for one year from the date of signature. Through this Request for Information (RFI), we are seeking public input on the possibility of extending the validity period for a signed SSA-827 from one to three years.",
-      "observedAt": "2026-12-22",
-      "retrievedAt": "2026-12-22T13:23:13.091Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827",
-      "ruleStage": "Notice"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.cf4a0317dd5bd1fd69ccf00a20ee4fcd703664a4.007.2",
@@ -36020,484 +36327,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.9aadd092630e437ca25cfeab81df846a2544f185.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 6:28AM CDT until October 4 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. * WHAT...Minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Sunday afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 6:00 AM CDT Saturday the stage was 10.6 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above flood stage this afternoon to a crest of 11.1 feet this evening. It will then fall below flood stage tomorrow morning. - Flood stage ",
-      "observedAt": "2026-10-03T06:28:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T18:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.9aadd092630e437ca25cfeab81df846a2544f185.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued October 3 at 6:28AM CDT until October 4 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Illinois...Wisconsin... Fox River Lower Near New Munster affecting Lake and Kenosha Counties. * WHAT...Minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Sunday afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 6:00 AM CDT Saturday the stage was 10.6 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above flood stage this afternoon to a crest of 11.1 feet this evening. It will then fall below flood stage tomorrow morning. - Flood stage ",
-      "observedAt": "2026-10-03T06:28:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T18:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c6dee21f47ec85ed698bbe516715f336dfaffa02.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 3 at 3:30AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Northern Cook/Northern Lake; Southern Cook/North Shore; Bayfield; Sawyer; Price: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...In Minnesota, Northern Cook and Lake and Southern Cook Counties. In Wisconsin, Price, Bayfield, and Sawyer Counties. * WHEN...Until 7 AM CDT this morning. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered. * ADDITIONAL DETAILS...This Advisory is primarily for areas away from the immediate shorelines as those lakeshore area temperatures only drop down to the upper 30s where frost is not expected.",
-      "observedAt": "2026-10-03T03:30:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027031",
-          "027075",
-          "055007",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "MNZ012",
-          "MNZ021",
-          "WIZ002",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c6dee21f47ec85ed698bbe516715f336dfaffa02.001.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 3 at 3:30AM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Ashland; Iron: * WHAT...Sub-freezing temperatures as low as 30. * WHERE...Ashland and Iron Counties. * WHEN...Until 7 AM CDT this morning. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-03T03:30:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055003",
-          "055051"
-        ],
-        "UGC": [
-          "WIZ003",
-          "WIZ004"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.b96096883897220a6fd76cbf1aec02f9758ab5db.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 3 at 2:00AM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Oneida; Lincoln; Langlade; Menominee; Northern Oconto County; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures in the lower to middle 30s will result in frost formation. * WHERE...Langlade, Lincoln, Oneida, Menominee, Northern Oconto County, Southern Marinette County, and Southern Oconto counties. * WHEN...Until 7 AM CDT this morning. * IMPACTS...Frost could kill sensitive outdoor vegetation if left uncovered.",
-      "observedAt": "2026-10-03T02:00:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055085",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ010",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.b96096883897220a6fd76cbf1aec02f9758ab5db.001.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 3 at 2:00AM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Forest; Florence; Northern Marinette County: * WHAT...Sub-freezing temperatures as low as 28 degrees. * WHERE...Vilas, Florence, Forest, and Northern Marinette counties. * WHEN...Until 7 AM CDT this morning. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-03T02:00:00-05:00",
-      "retrievedAt": "2026-10-03T11:46:42.889Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055041",
-          "055037",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-19700",
-      "sourceId": "federal-register",
-      "title": "Dermatologic and Ophthalmic Drugs Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application (NDA) 219694 for Atropine Sulfate Ophthalmic Solution, 0.01%",
-      "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Dermatologic and Ophthalmic Drugs Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on regulatory issues. The meeting will be open to the public. FDA is establishing a docket for public comment on this document.",
-      "observedAt": "2026-09-25",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/25/2026-19700/dermatologic-and-ophthalmic-drugs-advisory-committee-notice-of-meeting-establishment-of-a-public",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-19660",
-      "sourceId": "federal-register",
-      "title": "Reauthorization of the Biosimilar User Fee Act; Public Meeting; Request for Comments",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is hosting a hybrid public meeting to discuss proposed recommendations for the reauthorization of the Biosimilar User Fee Act (BsUFA) for fiscal years (FYs) 2028 through 2032. The BsUFA authorizes FDA to collect user fees to support the process for the review of biosimilar biological product applications. The current legislative authority for BsUFA expires in September 2027. At that time, new legislation will be required for FDA to continue collecting user fees in future fiscal years. Following discussions with the regulated industry and periodic consultations with public stakeholders, the Federal Food, Drug, and Cosmetic Act (the FD&C Act) directs FDA to publish the recommendations for the reauthorized program in the Federal Register, hold a meeting at which the public may present",
-      "observedAt": "2026-09-25",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/25/2026-19660/reauthorization-of-the-biosimilar-user-fee-act-public-meeting-request-for-comments",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-19658",
-      "sourceId": "federal-register",
-      "title": "Filing of Color Additive Petition From Doehler GmbH; Request To Amend the Color Additive Regulations To Provide for the Safe Use of Calcium Sulfate in Various Foods at Levels Consistent With Good Manufacturing Practice",
-      "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a color additive petition, submitted by Doehler GmbH, c/o Hogan Lovells Cadwalader, proposing that we amend our color additive regulations to provide for the safe use of calcium sulfate in various foods at levels consistent with good manufacturing practice.",
-      "observedAt": "2026-09-25",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/25/2026-19658/filing-of-color-additive-petition-from-doehler-gmbh-request-to-amend-the-color-additive-regulations",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.1e831bb71c79c8686c7ea911a7d1abc28ef25abc.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 9:43PM CDT until October 4 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Wisconsin...Illinois... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Sunday afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 9:00 PM CDT Friday the stage was 10.5 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above flood stage early tomorrow afternoon to a crest of 11.1 feet tomorrow evening. It will then fall below flood stage Sunday morning. - Fl",
-      "observedAt": "2026-10-02T21:43:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T09:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.1e831bb71c79c8686c7ea911a7d1abc28ef25abc.001.1",
-      "sourceId": "nws-wi",
-      "title": "Flood Warning issued October 2 at 9:43PM CDT until October 4 at 1:00PM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Lake, IL; Kenosha, WI: ...The Flood Warning continues for the following rivers in Wisconsin...Illinois... Fox River Lower Near New Munster affecting Kenosha and Lake Counties. * WHAT...Minor flooding is forecast. * WHERE...Fox River Lower near New Munster. * WHEN...Until Sunday afternoon. * IMPACTS...At 11.0 feet, Floodwaters begin to affect 77th St. in the Town of Wheatland. Floodwaters are near some homes along Riverside Dr, Shorewood Dr, and Highway W in the Village of Salem Lakes and Town of Wheatland areas. Fox River Park boat launch starts to flood. * ADDITIONAL DETAILS... - At 9:00 PM CDT Friday the stage was 10.5 feet. - Bankfull stage is 10.0 feet. - Forecast...The river is expected to rise above flood stage early tomorrow afternoon to a crest of 11.1 feet tomorrow evening. It will then fall below flood stage Sunday morning. - Fl",
-      "observedAt": "2026-10-02T21:43:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T09:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097",
-          "055059"
-        ],
-        "UGC": [
-          "ILC097",
-          "WIC059"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.66a2278f2f342fd221aabda30ddd08bc1754ac3e.001.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 2 at 9:29PM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Forest; Florence; Northern Marinette County: * WHAT...Sub-freezing temperatures as low as 28 expected. * WHERE...Vilas, Florence, Forest, and Northern Marinette counties. * WHEN...Until 7 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-02T21:29:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T05:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055041",
-          "055037",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.66a2278f2f342fd221aabda30ddd08bc1754ac3e.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 9:29PM CDT until October 3 at 7:00AM CDT by NWS Green Bay WI",
-      "summary": "Oneida; Lincoln; Langlade; Menominee; Northern Oconto County; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures in the lower to middle 30s will result in frost formation. * WHERE...Langlade, Lincoln, Oneida, Menominee, Northern Oconto County, Southern Marinette County, and Southern Oconto counties. * WHEN...Until 7 AM CDT Saturday. * IMPACTS...Frost could kill sensitive outdoor vegetation if left uncovered.",
-      "observedAt": "2026-10-02T21:29:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T05:30:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055085",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ010",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d6be3926f2d416f06924a00dd00822985186a41e.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 2 at 8:07PM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Northern Cook/Northern Lake; Southern Cook/North Shore; Bayfield; Sawyer; Price: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...In Minnesota, Northern Cook and Lake and Southern Cook Counties. In Wisconsin, Price, Bayfield, and Sawyer Counties. * WHEN...Until 7 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-02T20:07:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027031",
-          "027075",
-          "055007",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "MNZ012",
-          "MNZ021",
-          "WIZ002",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.d6be3926f2d416f06924a00dd00822985186a41e.001.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 2 at 8:07PM CDT until October 3 at 7:00AM CDT by NWS Duluth MN",
-      "summary": "Ashland; Iron: * WHAT...Sub-freezing temperatures as low as 28 expected. * WHERE...Ashland and Iron Counties. * WHEN...Until 7 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-02T20:07:00-05:00",
-      "retrievedAt": "2026-10-03T05:25:11.198Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-03T07:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055003",
-          "055051"
-        ],
-        "UGC": [
-          "WIZ003",
-          "WIZ004"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.3a264cdf8102aa5fc9e3249f4bf654b1affca786.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 8:35AM CDT until October 3 at 10:00AM CDT by NWS Chicago IL",
-      "summary": "La Salle, IL: ...The Flood Warning is extended for the following rivers in Illinois... Fox River at Dayton affecting La Salle County. Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Fox River from Millington downstream to confluence with the Illinois River, including the Dayton gauge. * WHEN...Until Saturday morning. * IMPACTS...At 12.0 feet, Water overflows low-lying banks in Wedron and Sheridan. At 12.5 feet, 2062nd Road threatened in Wedron. Low-lying agricultural land inundated near Wedron. * ADDITIONAL DETAILS... - At 7:45 AM CDT Friday the stage was 12.3 feet. - Forecast...The river is expected to crest near 12.6 feet this evening and fall below flood stage tomorrow morning. - Flood stage is 12.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-02T08:35:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T02:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017099"
-        ],
-        "UGC": [
-          "ILC099"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.3a264cdf8102aa5fc9e3249f4bf654b1affca786.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 8:35AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning is extended for the following rivers in Illinois... Fox River at Dayton affecting La Salle County. Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until further notice. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 7:30 AM CDT Friday the stage was 7.1 feet. - Forecast...The river is expected to remain in minor flood stage into next week. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-02T08:35:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T02:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.01c3b93387983a84e9b6041577e83f2d50dda480.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 8:23AM CDT until October 3 at 10:00PM CDT by NWS Lincoln IL",
-      "summary": "Fulton, IL; Knox, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Spoon River at London Mills affecting Knox and Fulton Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Spoon River at London Mills. * WHEN...Until Saturday evening. * IMPACTS...At 15.0 feet, Minor flooding begins to agricultural land near the river. * ADDITIONAL DETAILS... - At 7:45 AM CDT Friday the stage was 13.6 feet. - Forecast...The river is expected to rise above flood stage late this morning to a crest of 16.9 feet just after midnight tonight. It will then fall below flood stage tomorrow afternoon. - Flood stage is 15.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-02T08:23:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-02T20:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017057",
-          "017095"
-        ],
-        "UGC": [
-          "ILC057",
-          "ILC095"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.eaf4792d46ec8f3614cb3bd7438eeb8874d20ebb.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 2 at 11:34AM CDT until October 8 at 1:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The National Weather Service in St Louis has issued a Flood Warning for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...From late Saturday night to Thursday afternoon. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 11:00 AM CDT Friday the stage was 12.6 feet. - Forecast...The river is expected to rise above flood stage early Sunday morning to a crest of 15.6 feet early Monday morning. It will then fall below flood stage Wednesday morning. - Flood stage is 15.",
-      "observedAt": "2026-10-02T11:34:00-05:00",
-      "retrievedAt": "2026-10-02T23:50:06.334Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-03T23:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 2,
+  "attempted": 42,
   "remaining": 0,
-  "collectedAt": "2026-12-24T14:22:09.665Z",
+  "collectedAt": "2026-12-24T15:23:16.063Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -114469,7 +114303,7 @@
     },
     {
       "date": "2026-12-24",
-      "asOf": "2026-12-24T14:22:09.918Z",
+      "asOf": "2026-12-24T15:23:37.341Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
