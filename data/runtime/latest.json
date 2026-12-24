@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-24T20:22:49.493Z",
-      "hash": "7f7cab1d6452ccd5e510cc7c2f3424cb195b1a6c9154a77fda4b0b4c95c4889f",
-      "etag": "W/\"6b7096e092b24a3314fb27275f70fe62\"",
+      "fetchedAt": "2026-12-24T22:22:13.279Z",
+      "hash": "e67f60b07e43d82643dce1bf8d11f535fd74556e1f3c278079f1fa5c54a53ee2",
+      "etag": "W/\"2be3d0558f91cd849ab1a4dc43da175d\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-24T20:22:49.493Z",
-      "hash": "d85b5a78cb486eac51c6e7ef5cc1881fbe195b927b8f3004d077339b09e12c73",
-      "etag": "W/\"a927738de906c8958e9b5e131c5d2782\"",
-      "count": 7,
+      "fetchedAt": "2026-12-24T22:22:13.279Z",
+      "hash": "ffe1a090819685db131b221029e989ee960c95aa0d5dc7bc2e96cafe4a7af17b",
+      "etag": "W/\"2a164b0a60dcf1b388f1f7f65058815b\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -641,6 +641,59 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.0f5fc146536f3702a6fe8679f268a4b80b41073c.005.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Weather Advisory issued December 24 at 2:52PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Carlton/South St. Louis; Douglas; Bayfield: * WHAT...Snow. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...In Minnesota, Carlton and South St. Louis County. In Wisconsin, Bayfield and Douglas Counties. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute.",
+      "observedAt": "2026-12-24T14:52:00-06:00",
+      "retrievedAt": "2026-12-24T22:22:13.279Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "027017",
+          "027137",
+          "055031",
+          "055007"
+        ],
+        "UGC": [
+          "MNZ037",
+          "WIZ001",
+          "WIZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.0f5fc146536f3702a6fe8679f268a4b80b41073c.004.1",
+      "sourceId": "nws-wi",
+      "title": "Winter Storm Warning issued December 24 at 2:52PM CST until December 24 at 6:00PM CST by NWS Duluth MN",
+      "summary": "Ashland; Iron: * WHAT...Heavy snow. Additional snow accumulations up to two inches. Winds gusting as high as 40 mph. * WHERE...Ashland and Iron Counties. * WHEN...Until 6 PM CST this evening. * IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Thursday evening commute.",
+      "observedAt": "2026-12-24T14:52:00-06:00",
+      "retrievedAt": "2026-12-24T22:22:13.279Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-24T18:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "055003",
+          "055051"
+        ],
+        "UGC": [
+          "WIZ003",
+          "WIZ004"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
       "sourceId": "nws-wi",
@@ -36286,61 +36339,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.9b130e5dee55a6866bca7277d45272b72e84841a.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 11:10AM CDT until October 7 at 7:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...From this evening to Wednesday evening. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 11:00 AM CDT Saturday the stage was 14.6 feet. - Forecast...The river is expected to rise above flood stage this evening to a crest of 15.6 feet early tomorrow afternoon. It will then fall below flood stage early Tuesday afternoon. - Flood stage is 15.0 feet.",
-      "observedAt": "2026-10-03T11:10:00-05:00",
-      "retrievedAt": "2026-10-04T02:43:22.452Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.9b130e5dee55a6866bca7277d45272b72e84841a.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 11:10AM CDT until October 8 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...From this evening to late Wednesday night. * IMPACTS...At 25.5 feet, State Route P east of Elsberry begins flooding just east of the levee. * ADDITIONAL DETAILS... - At 11:00 AM CDT Saturday the stage was 24.2 feet. - Forecast...The river is expected to rise above flood stage late this evening to a crest of 25.7 feet Monday morning. It will then fall below flood stage Tuesday evening. - Flood stage is 25.0 feet.",
-      "observedAt": "2026-10-03T11:10:00-05:00",
-      "retrievedAt": "2026-10-04T02:43:22.452Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-24T21:22:05.816Z",
+  "collectedAt": "2026-12-24T22:22:13.279Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -114312,7 +114315,7 @@
     },
     {
       "date": "2026-12-24",
-      "asOf": "2026-12-24T21:22:05.817Z",
+      "asOf": "2026-12-24T22:22:13.679Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
