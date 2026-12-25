@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T00:39:14.032Z",
-      "hash": "294d668cc42dc9161d64a3b448d3ea0a4412ef88ae97fa8630652426b39de119",
-      "etag": "W/\"e2e3b130991d22b278c5f9d59819a7f9\"",
-      "count": 0,
+      "fetchedAt": "2026-12-25T02:25:30.972Z",
+      "hash": "d8331d4355ae3447688d386cd2bc760b14104d72bb0e4739210ccc19fa17e6d8",
+      "etag": "W/\"47e82705c0e1316c992f4ada2cc0ea3e\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T00:39:14.032Z",
-      "hash": "75ef7d2e8f36d5929888728930746fc7a8e9adad55fc98ce253de9109dd911d8",
-      "etag": "W/\"10fcc755ec1a932654f73cf63ac0b154\"",
+      "fetchedAt": "2026-12-25T02:25:30.972Z",
+      "hash": "d56af9ef6d88edc4043330cef6ed223b5ce9d659e56c9e219149926aebebca30",
+      "etag": "W/\"34c08e876af7fda811a694fcd26dfdb1\"",
       "count": 0,
       "changed": true
     },
@@ -641,6 +641,31 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.12e40bef7b0af4b2ad23af5e703398f60a1d0cf5.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...From late tonight to Saturday morning. * IMPACTS...At 18.5 feet, Wilcox Bridge Lane floods just east of the Little Wabash River near the gage location. Blueflower Lane southeast of the gage begins to flood. * ADDITIONAL DETAILS... - At 5:30 PM CST Thursday the stage was 17.6 feet. - Forecast...The river is expected to rise above flood stage just after midnight tonight to a crest of 18.3 feet early tomorrow afternoon. It will then",
+      "observedAt": "2026-12-24T18:47:00-06:00",
+      "retrievedAt": "2026-12-25T02:25:30.972Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-25T07:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-ilx-outlook:page-change",
       "sourceId": "nws-ilx-outlook",
@@ -36296,54 +36321,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.5865d6148d36db0c7c8ed1034e6077ddec3b3e96.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 1:00AM CDT until October 5 at 8:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Lincoln; Langlade; Menominee; Northern Oconto County; Marathon; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures as low as 34 will result in frost formation. * WHERE...Portions of central, north central, and northeast Wisconsin. * WHEN...From 2 AM to 8 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T01:00:00-05:00",
-      "retrievedAt": "2026-10-04T09:53:49.060Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-04T10:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085",
-          "055041",
-          "055037",
-          "055075",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055073"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ030",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-25T01:22:20.415Z",
+  "collectedAt": "2026-12-25T02:25:30.972Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115102,7 +115084,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T01:22:20.416Z",
+      "asOf": "2026-12-25T02:25:31.231Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
