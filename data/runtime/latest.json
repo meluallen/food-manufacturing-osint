@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T10:22:14.629Z",
-      "hash": "ddce79fbb9b5f292c4da6ec84ba844c16031377d5c264b3abba9f01759406243",
-      "etag": "W/\"fa3e46c8ca587478ed4f5d95cd103fa1\"",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
+      "hash": "b4c58bb3a0b78ad374c9218682175d213a4a5600b1e4ad0b90c82c7d30476bfa",
+      "etag": "W/\"5b9c1a6b46eae16d20d4de83d9842672\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T10:22:14.629Z",
-      "hash": "5d121874baca434ad6ef286bf6a019268e3f25552545df58fdc9a24db64ae878",
-      "etag": "W/\"56e4518d25029c1ecb78bbb3408f904d\"",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
+      "hash": "ea5fabe6924de6af2aedcd9e8cd06d5b96ec4d0ff032fac71ded3a883c9718df",
+      "etag": "W/\"52f66c67cc2c2a65e0df377b459885da\"",
       "count": 0,
       "changed": true
     },
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "a2486be4a72334fecfafeac819d2c9721f1bb76c81c22bf848ba868ff84c89a5",
       "etag": "W/\"1f79d-KbBHf1mC+gfUWJYBe5iIq5ZKy2k\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
       "etag": "\"1eb564-66350b15a7588\"",
       "count": 0,
@@ -75,22 +75,20 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
-      "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
+      "hash": "d0c5fd986c41d15b147c9b27c0005a8de854c86909ce79124b1abd60969a12da",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "usgs",
-      "status": "error",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
       "etag": "W/\"16539-1791225934719-gzip\"",
-      "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-24T23:22:19.235Z",
-      "error": "fetch failed"
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "ams-dairy",
@@ -145,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
-      "hash": "dd4e2fd406974a341088e8cf8b9d2e035918fa85c873ce2eaaabd566a2e77712",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
+      "hash": "eabd79006dc6942be1ae8cc08036a6e3002b0d9d4667526cf099d160ef674b7f",
       "etag": null,
       "count": 1,
       "changed": true
@@ -183,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -205,11 +203,11 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "1a8562aa38e904bee098f5f963b06326af5d456a9ea6478e82a7def2e25baa44",
-      "etag": "\"1798163772\"",
-      "count": 1,
-      "changed": true
+      "etag": "\"1798163794\"",
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "fda-warning",
@@ -263,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -271,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -536,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
       "hash": "7b4849a0488ed2bea00355d985b968acef6d2366c8ce3429ca36cf47ac3c7902",
       "etag": null,
       "count": 0,
@@ -554,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-25T08:24:54.671Z",
-      "hash": "2ca187471d658db13efc60d30d1b4abf98830df3985d92347849ab29495dea42",
+      "fetchedAt": "2026-12-25T12:26:39.914Z",
+      "hash": "23fca3829d1b7de6225106c3e5cfefc4de88cce7cb5889b99ac4621608b4e573",
       "etag": null,
       "count": 1,
       "changed": true
@@ -649,7 +647,7 @@
       "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
       "summary": "Clay, IL; Richland, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...From late tonight to Saturday morning. * IMPACTS...At 18.5 feet, Wilcox Bridge Lane floods just east of the Little Wabash River near the gage location. Blueflower Lane southeast of the gage begins to flood. * ADDITIONAL DETAILS... - At 5:30 PM CST Thursday the stage was 17.6 feet. - Forecast...The river is expected to rise above flood stage just after midnight tonight to a crest of 18.3 feet early tomorrow afternoon. It will then",
       "observedAt": "2026-12-24T18:47:00-06:00",
-      "retrievedAt": "2026-12-25T10:22:14.629Z",
+      "retrievedAt": "2026-12-25T12:26:39.914Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -674,7 +672,7 @@
       "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-25T08:24:54.671Z",
+      "retrievedAt": "2026-12-25T12:26:39.914Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -687,12 +685,25 @@
       "title": "MISO |Midcontinent Independent System Operator",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-25T05:23:17.325Z",
+      "retrievedAt": "2026-12-25T12:26:39.914Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Energy / utilities",
       "sourceUrl": "https://www.misoenergy.org/",
       "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "river:page-change",
+      "sourceId": "river",
+      "title": "National Water Prediction Service - NOAA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-25T12:26:39.914Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://water.noaa.gov/",
+      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "fda-alerts:page-change",
@@ -772,19 +783,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "river:page-change",
-      "sourceId": "river",
-      "title": "National Water Prediction Service - NOAA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-24T23:22:19.235Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://water.noaa.gov/",
-      "scope": "Mississippi/Illinois river; no assumed company barge use"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
@@ -36325,9 +36323,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-25T11:22:11.956Z",
+  "collectedAt": "2026-12-25T12:26:39.914Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115086,7 +115084,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T11:22:11.957Z",
+      "asOf": "2026-12-25T12:26:50.012Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
