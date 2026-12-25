@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T04:25:04.508Z",
-      "hash": "3c2198ee88651c96301ef39907c5882d874346448ba6d9429a77b051c4ed8421",
-      "etag": "W/\"ae190d4668d7d5bae6f435bdb128c07c\"",
+      "fetchedAt": "2026-12-25T06:31:34.208Z",
+      "hash": "c4fe83f0b10b9a7f2cb91c249c8683a78d998170a491bdb23506a4b192a6657f",
+      "etag": "W/\"e1f55f54df31bfad36a2e0e5cf892f98\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T04:25:04.508Z",
-      "hash": "d37b77fa101501da357fb4dc54c9cbdb3e2ad45e22ebe82bfc0b635ca30b4465",
-      "etag": "W/\"9ddd25dba4066a9d6c6bf3c10d4e3312\"",
+      "fetchedAt": "2026-12-25T06:31:34.208Z",
+      "hash": "c396a22b361c008b372cb07a42cf5313cdc1eb71f9d84ab2b4b4283f90eb510a",
+      "etag": "W/\"04ddb4720f960a17bb73bddbfcc326ec\"",
       "count": 0,
       "changed": true
     },
@@ -644,6 +644,31 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.12e40bef7b0af4b2ad23af5e703398f60a1d0cf5.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...From late tonight to Saturday morning. * IMPACTS...At 18.5 feet, Wilcox Bridge Lane floods just east of the Little Wabash River near the gage location. Blueflower Lane southeast of the gage begins to flood. * ADDITIONAL DETAILS... - At 5:30 PM CST Thursday the stage was 17.6 feet. - Forecast...The river is expected to rise above flood stage just after midnight tonight to a crest of 18.3 feet early tomorrow afternoon. It will then",
+      "observedAt": "2026-12-24T18:47:00-06:00",
+      "retrievedAt": "2026-12-25T06:31:34.208Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-25T07:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -668,31 +693,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.12e40bef7b0af4b2ad23af5e703398f60a1d0cf5.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
-      "summary": "Clay, IL; Richland, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...From late tonight to Saturday morning. * IMPACTS...At 18.5 feet, Wilcox Bridge Lane floods just east of the Little Wabash River near the gage location. Blueflower Lane southeast of the gage begins to flood. * ADDITIONAL DETAILS... - At 5:30 PM CST Thursday the stage was 17.6 feet. - Forecast...The river is expected to rise above flood stage just after midnight tonight to a crest of 18.3 feet early tomorrow afternoon. It will then",
-      "observedAt": "2026-12-24T18:47:00-06:00",
-      "retrievedAt": "2026-12-25T04:25:04.508Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-25T07:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017025",
-          "017159"
-        ],
-        "UGC": [
-          "ILC025",
-          "ILC159"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-ilx-outlook:page-change",
@@ -36325,9 +36325,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-25T05:23:17.325Z",
+  "collectedAt": "2026-12-25T06:31:34.208Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115086,7 +115086,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T05:23:28.320Z",
+      "asOf": "2026-12-25T06:31:34.699Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
