@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T18:24:20.057Z",
-      "hash": "978c53b81db94675ffbeda6000154b1c09a2eb853dff451d461a13c945175f41",
-      "etag": "W/\"0c511dc05f47e279b356b7678302778c\"",
+      "fetchedAt": "2026-12-25T20:22:19.925Z",
+      "hash": "8bf74891ecddfd66dc175f25c4839af957853a426f90c1f62c3468bb2b7158ad",
+      "etag": "W/\"f1528b937fb477db32d3918f221a7001\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T18:24:20.057Z",
-      "hash": "bc53ab51a3c58e3fbff1108a03994cde8892e7d3f67bfec0a74d680258c70d6a",
-      "etag": "W/\"d238d25f26641d1c4b3cd65b7074aa31\"",
+      "fetchedAt": "2026-12-25T20:22:19.925Z",
+      "hash": "b739b1f179c40716c070d98a5d536225df12807dcf3765156325e3ac0faa301a",
+      "etag": "W/\"56b23105849b461b0239addf9137d010\"",
       "count": 0,
       "changed": true
     },
@@ -552,7 +552,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-25T16:22:48.237Z",
+      "fetchedAt": "2026-12-25T20:22:19.925Z",
       "hash": "23fca3829d1b7de6225106c3e5cfefc4de88cce7cb5889b99ac4621608b4e573",
       "etag": null,
       "count": 0,
@@ -642,6 +642,31 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.e6a1125ee9691e1d3c1ef143880b9a98845103ce.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 25 at 10:57AM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The Flood Warning continues for the following rivers in Illinois... Little Wabash River below Clay City affecting Richland and Clay Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...Until Saturday morning. * IMPACTS...At 18.0 feet, Water begins to flood left bank farmland. * ADDITIONAL DETAILS... - At 9:30 AM CST Friday the stage was 18.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:30 AM CST Friday was 18.2 feet. - Forecast...The river is expected to rise to a crest of 18.2 feet this afternoon. It will then fall below flood stage late tonight. - Flood stage is 18.0 feet. - http://w",
+      "observedAt": "2026-12-25T10:57:00-06:00",
+      "retrievedAt": "2026-12-25T20:22:19.925Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-25T23:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -692,31 +717,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.e6a1125ee9691e1d3c1ef143880b9a98845103ce.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued December 25 at 10:57AM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
-      "summary": "Clay, IL; Richland, IL: ...The Flood Warning continues for the following rivers in Illinois... Little Wabash River below Clay City affecting Richland and Clay Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...Until Saturday morning. * IMPACTS...At 18.0 feet, Water begins to flood left bank farmland. * ADDITIONAL DETAILS... - At 9:30 AM CST Friday the stage was 18.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:30 AM CST Friday was 18.2 feet. - Forecast...The river is expected to rise to a crest of 18.2 feet this afternoon. It will then fall below flood stage late tonight. - Flood stage is 18.0 feet. - http://w",
-      "observedAt": "2026-12-25T10:57:00-06:00",
-      "retrievedAt": "2026-12-25T18:24:20.057Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-25T23:00:00-06:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017025",
-          "017159"
-        ],
-        "UGC": [
-          "ILC025",
-          "ILC159"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "ustr:page-change",
@@ -36239,9 +36239,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-25T19:21:50.320Z",
+  "collectedAt": "2026-12-25T20:22:19.925Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115000,7 +115000,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T19:22:01.749Z",
+      "asOf": "2026-12-25T20:22:20.287Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
