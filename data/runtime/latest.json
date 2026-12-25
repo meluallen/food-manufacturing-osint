@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T06:31:34.208Z",
-      "hash": "c4fe83f0b10b9a7f2cb91c249c8683a78d998170a491bdb23506a4b192a6657f",
-      "etag": "W/\"e1f55f54df31bfad36a2e0e5cf892f98\"",
+      "fetchedAt": "2026-12-25T08:24:54.671Z",
+      "hash": "508ea11db46c00ca9c787eac4f8a7adbce085ecb44acffb2d4629d268f2dde4c",
+      "etag": "W/\"977bb18c1e3b24736b33a79a7e459023\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T06:31:34.208Z",
-      "hash": "c396a22b361c008b372cb07a42cf5313cdc1eb71f9d84ab2b4b4283f90eb510a",
-      "etag": "W/\"04ddb4720f960a17bb73bddbfcc326ec\"",
+      "fetchedAt": "2026-12-25T08:24:54.671Z",
+      "hash": "dd89bcec01f487cc0c230bdc97511195496d05c823d386eb17078abbfee97852",
+      "etag": "W/\"62fda22ed292ef3dcf2d6657285de92b\"",
       "count": 0,
       "changed": true
     },
@@ -554,8 +554,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-25T04:25:04.508Z",
-      "hash": "3dd4723aff4297f2dce295fb777ba730afdb9364e3431cb4593d2cb6e9d4f563",
+      "fetchedAt": "2026-12-25T08:24:54.671Z",
+      "hash": "2ca187471d658db13efc60d30d1b4abf98830df3985d92347849ab29495dea42",
       "etag": null,
       "count": 1,
       "changed": true
@@ -649,7 +649,7 @@
       "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
       "summary": "Clay, IL; Richland, IL: ...The National Weather Service in Lincoln has issued a Flood Warning for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...From late tonight to Saturday morning. * IMPACTS...At 18.5 feet, Wilcox Bridge Lane floods just east of the Little Wabash River near the gage location. Blueflower Lane southeast of the gage begins to flood. * ADDITIONAL DETAILS... - At 5:30 PM CST Thursday the stage was 17.6 feet. - Forecast...The river is expected to rise above flood stage just after midnight tonight to a crest of 18.3 feet early tomorrow afternoon. It will then",
       "observedAt": "2026-12-24T18:47:00-06:00",
-      "retrievedAt": "2026-12-25T06:31:34.208Z",
+      "retrievedAt": "2026-12-25T08:24:54.671Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -667,6 +667,19 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-25T08:24:54.671Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "miso:page-change",
@@ -693,19 +706,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-25T04:25:04.508Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.0f5fc146536f3702a6fe8679f268a4b80b41073c.005.1",
@@ -36325,9 +36325,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-25T07:23:32.602Z",
+  "collectedAt": "2026-12-25T08:24:54.671Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115086,7 +115086,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T07:23:32.603Z",
+      "asOf": "2026-12-25T08:24:55.223Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
