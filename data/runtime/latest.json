@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-25T16:22:48.237Z",
-      "hash": "df6134bd5c885ecda7b616e26492bdbca6482af07c68e4d807f090ad165ffe32",
-      "etag": "W/\"9845ddb743e17ba295a309a909ac6a9f\"",
+      "fetchedAt": "2026-12-25T18:24:20.057Z",
+      "hash": "978c53b81db94675ffbeda6000154b1c09a2eb853dff451d461a13c945175f41",
+      "etag": "W/\"0c511dc05f47e279b356b7678302778c\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-25T16:22:48.237Z",
-      "hash": "8bb1dbabcbaff07d8fa9727a8fc6a81b1f74bc8f71855ec4feb23293dad8115c",
-      "etag": "W/\"1341bcea6b35d49fc58a30fe5c83b2bf\"",
+      "fetchedAt": "2026-12-25T18:24:20.057Z",
+      "hash": "bc53ab51a3c58e3fbff1108a03994cde8892e7d3f67bfec0a74d680258c70d6a",
+      "etag": "W/\"d238d25f26641d1c4b3cd65b7074aa31\"",
       "count": 0,
       "changed": true
     },
@@ -641,6 +641,31 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.e6a1125ee9691e1d3c1ef143880b9a98845103ce.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 25 at 10:57AM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The Flood Warning continues for the following rivers in Illinois... Little Wabash River below Clay City affecting Richland and Clay Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...Until Saturday morning. * IMPACTS...At 18.0 feet, Water begins to flood left bank farmland. * ADDITIONAL DETAILS... - At 9:30 AM CST Friday the stage was 18.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:30 AM CST Friday was 18.2 feet. - Forecast...The river is expected to rise to a crest of 18.2 feet this afternoon. It will then fall below flood stage late tonight. - Flood stage is 18.0 feet. - http://w",
+      "observedAt": "2026-12-25T10:57:00-06:00",
+      "retrievedAt": "2026-12-25T18:24:20.057Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-25T23:00:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -36212,36 +36237,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.ed096a8d4d2558b3591ef9213052b541cd65fbd8.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 10:08PM CDT until October 7 at 7:00AM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and forecast. * WHERE...Mississippi River at Louisiana. * WHEN...Until Wednesday morning. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 9:30 PM CDT Saturday the stage was 15.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:30 PM CDT Saturday was 15.1 feet. - Forecast...The river is expected to rise to a crest of 15.3 feet tomorrow morning. It will then fall below flood stage early Tuesday morning. -",
-      "observedAt": "2026-10-03T22:08:00-05:00",
-      "retrievedAt": "2026-10-04T15:24:32.893Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-05T10:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-25T17:21:53.885Z",
+  "collectedAt": "2026-12-25T18:24:20.057Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115000,7 +115000,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T17:21:53.886Z",
+      "asOf": "2026-12-25T18:24:20.485Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
