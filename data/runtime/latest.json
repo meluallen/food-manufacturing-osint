@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "a2486be4a72334fecfafeac819d2c9721f1bb76c81c22bf848ba868ff84c89a5",
       "etag": "W/\"1f79d-KbBHf1mC+gfUWJYBe5iIq5ZKy2k\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
       "etag": "\"1eb564-66350b15a7588\"",
       "count": 0,
@@ -75,20 +75,22 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "e3e241b4b35b7e967c536579144d4701e7f482ac5a9b7b93f54e190f7e1efdd7",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "usgs",
-      "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "status": "error",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
       "etag": "W/\"16539-1791225934719-gzip\"",
       "count": 1,
-      "changed": true
+      "changed": true,
+      "lastSuccessAt": "2026-12-24T23:22:19.235Z",
+      "error": "fetch failed"
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +145,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
-      "hash": "614db6f8667def5651fb8fb2f0f23e5b9c4fd49c1f039e337ebe8cb44fa18bd4",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "hash": "dd4e2fd406974a341088e8cf8b9d2e035918fa85c873ce2eaaabd566a2e77712",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +183,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -203,9 +205,9 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
-      "hash": "207e5096ca0da9baf3659f75ff379696f83510011b5f57fbf469e2f2532ba5e2",
-      "etag": "\"1798097724\"",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
+      "hash": "1a8562aa38e904bee098f5f963b06326af5d456a9ea6478e82a7def2e25baa44",
+      "etag": "\"1798163772\"",
       "count": 1,
       "changed": true
     },
@@ -261,7 +263,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -269,7 +271,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,7 +536,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:22:19.235Z",
+      "fetchedAt": "2026-12-25T05:23:17.325Z",
       "hash": "7b4849a0488ed2bea00355d985b968acef6d2366c8ce3429ca36cf47ac3c7902",
       "etag": null,
       "count": 0,
@@ -642,6 +644,32 @@
   ],
   "candidates": [
     {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-25T05:23:17.325Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-25T05:23:17.325Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.12e40bef7b0af4b2ad23af5e703398f60a1d0cf5.001.1",
       "sourceId": "nws-il",
       "title": "Flood Warning issued December 24 at 6:47PM CST until December 26 at 9:00AM CST by NWS Lincoln IL",
@@ -733,19 +761,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-24T23:22:19.235Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
       "id": "usgs:page-change",
       "sourceId": "usgs",
       "title": "Water Services Web",
@@ -770,19 +785,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://water.noaa.gov/",
       "scope": "Mississippi/Illinois river; no assumed company barge use"
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-24T23:22:19.235Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.004.2",
@@ -36323,9 +36325,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 3,
+  "attempted": 10,
   "remaining": 0,
-  "collectedAt": "2026-12-25T04:25:04.508Z",
+  "collectedAt": "2026-12-25T05:23:17.325Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115084,7 +115086,7 @@
     },
     {
       "date": "2026-12-25",
-      "asOf": "2026-12-25T04:25:04.984Z",
+      "asOf": "2026-12-25T05:23:28.320Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
