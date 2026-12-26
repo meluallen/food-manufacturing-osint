@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-26T00:38:44.284Z",
-      "hash": "76da13ed888d10ce45a682e5aa190572efdf4b72414187a3ff2cc36a5aa24385",
-      "etag": "W/\"7b73f99f552988ca2ef186d4fed60d72\"",
+      "fetchedAt": "2026-12-26T02:24:12.639Z",
+      "hash": "920fdb8f8c4880f9df3efe69759c489e7e54c9b294c3176d13f88ddd6e566514",
+      "etag": "W/\"bd9b8d32e3c33288f858eb08c6431f24\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-26T00:38:44.284Z",
-      "hash": "5482e923455d3552e3653bac76f931d7d19623c76be16bb939ff9bd4f946b90f",
-      "etag": "W/\"3433874ecb68845be7bf289c1d0f9fbd\"",
+      "fetchedAt": "2026-12-26T02:24:12.639Z",
+      "hash": "7e5f8e6752f3539471a06a7bc836b49828f1a091454bbba5022512413f935654",
+      "etag": "W/\"3a1ffe6d3f73676f84e72cd223825fd7\"",
       "count": 0,
       "changed": true
     },
@@ -641,6 +641,31 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.705fd234598578575821828ca018b50d687e8880.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 25 at 7:23PM CST until December 26 at 12:00PM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The Flood Warning is extended for the following rivers in Illinois... Little Wabash River below Clay City affecting Richland and Clay Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Little Wabash River below Clay City. * WHEN...Until Saturday afternoon. * IMPACTS...At 18.0 feet, Water begins to flood left bank farmland. * ADDITIONAL DETAILS... - At 6:30 PM CST Friday the stage was 18.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 6:30 PM CST Friday was 18.2 feet. - Forecast...The river is expected to fall below flood stage tomorrow morning and continue falling to 8.6 feet Wednesday evening. - Flood stage is 18.0 feet. - http://",
+      "observedAt": "2026-12-25T19:23:00-06:00",
+      "retrievedAt": "2026-12-26T02:24:12.639Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-26T07:30:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -36214,34 +36239,11 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.de2d153d4df3b1a76c6ff82675202c470aa28493.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 3 at 8:03PM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning continues for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until further notice. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 7:30 PM CDT Saturday the stage was 7.3 feet. - Recent Activity...The river continues to gradually rise. The maximum river stage in the 24 hours ending at 7:30 PM CDT Saturday was 7.3 feet. - Forecast...The river is expected to rise to a crest of 7.4 feet early tomorrow afternoon. The river is forecast to remain above flood stage through at least the middle of the week. - Floo",
-      "observedAt": "2026-10-03T20:03:00-05:00",
-      "retrievedAt": "2026-10-04T15:24:32.893Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-04T14:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-26T01:22:12.459Z",
+  "collectedAt": "2026-12-26T02:24:12.639Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115787,7 +115789,7 @@
     },
     {
       "date": "2026-12-26",
-      "asOf": "2026-12-26T01:22:23.787Z",
+      "asOf": "2026-12-26T02:24:13.029Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
