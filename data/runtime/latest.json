@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-26T10:22:01.251Z",
-      "hash": "6ebfaf3a3e8459fd01d1638b15e74817fb81738a4d7bcde0c88c8fc107257e5d",
-      "etag": "W/\"aaa0decff1fce9e560626813f6669fb2\"",
+      "fetchedAt": "2026-12-26T12:25:12.726Z",
+      "hash": "799adb1339b0663bfb41a6f03e6c1edeee978d8e87b337c80e8b5355b2abbbcb",
+      "etag": "W/\"1692a8d7157de31606bd6b69ceac0ddb\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-26T10:22:01.251Z",
-      "hash": "fd5b0b273d6b6cfd6dbcab1e0f85c30f3567aba9d7b5854d76196c477dd03345",
-      "etag": "W/\"a377976235e0aca3bb505610be8ea085\"",
+      "fetchedAt": "2026-12-26T12:25:12.726Z",
+      "hash": "0d1a23bd9629784212e5984480b8f01d76360d091d5d9a5cfde159c2580678b4",
+      "etag": "W/\"7ee2ed2bfbfe1f3272b5700fefbb402d\"",
       "count": 0,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-26T08:23:00.180Z",
-      "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
+      "fetchedAt": "2026-12-26T12:25:12.726Z",
+      "hash": "541ade905b810c73e69f024cbb8d03eae61ae27393342dab7aee6386503b3cfd",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,44 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-26T12:25:12.726Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.9d1093b4aa5891e4b6944da5d8958843a9d1b3e7.001.1",
+      "sourceId": "nws-il",
+      "title": "Flood Warning issued December 26 at 6:07AM CST until December 26 at 11:30AM CST by NWS Lincoln IL",
+      "summary": "Clay, IL; Richland, IL: ...The Flood Warning continues for the following rivers in Illinois... Little Wabash River below Clay City affecting Clay and Richland Counties. .The following forecasts are based on observed precipitation, soil moisture conditions, and forecast precipitation. * WHAT...Minor flooding is occurring. * WHERE...Little Wabash River below Clay City. * WHEN...Until this morning. * IMPACTS...At 18.0 feet, Water begins to flood left bank farmland. * ADDITIONAL DETAILS... - At 5:30 AM CST Saturday the stage was 18.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 5:30 AM CST Saturday was 18.2 feet. - Forecast...The river is expected to fall to 8.6 feet Wednesday evening. - Flood stage is 18.0 feet. - http://www.weather.gov/safety/flood",
+      "observedAt": "2026-12-26T06:07:00-06:00",
+      "retrievedAt": "2026-12-26T12:25:12.726Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-26T11:30:00-06:00",
+      "severity": "Severe",
+      "geocodes": {
+        "SAME": [
+          "017025",
+          "017159"
+        ],
+        "UGC": [
+          "ILC025",
+          "ILC159"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.705fd234598578575821828ca018b50d687e8880.001.1",
       "sourceId": "nws-il",
@@ -729,19 +767,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-26T00:38:44.284Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "river:page-change",
@@ -36226,24 +36251,11 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-75650",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-75650 · Adobe Commerce and Magento",
-      "summary": "Adobe Commerce and Magento Open Source contain an improper neutralization of special elements used in a template engine vulnerability that could allow an attacker to execute arbitrary code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-08",
-      "retrievedAt": "2026-10-04T19:41:07.172Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-26T11:21:41.242Z",
+  "collectedAt": "2026-12-26T12:25:12.726Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -115789,7 +115801,7 @@
     },
     {
       "date": "2026-12-26",
-      "asOf": "2026-12-26T11:21:41.244Z",
+      "asOf": "2026-12-26T12:25:13.005Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
