@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "7b3a54b92f55781e4fde3bccee128b562dbe40a65fc460184b07dcca1a346205",
-      "etag": "W/\"f286499f2e9bdcd7c17a0e3eafa38380\"",
-      "count": 0,
+      "fetchedAt": "2026-12-27T20:22:15.333Z",
+      "hash": "46937b0e56118c91b6c95cacb7f4f2e3a7ced5c1a52bfeffc534b5af3e8e94bb",
+      "etag": "W/\"791b1ac0bc6decdc93ba6a7a1edddc0e\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "94dc88b30952573be6632511f79b61550cc9eb1e2b2ea0622e63f43691c4ac1e",
-      "etag": "W/\"1fe095e26a118a5d62a6c2fcc2673e94\"",
+      "fetchedAt": "2026-12-27T20:22:15.333Z",
+      "hash": "d9337c3a6a3a1f17a6add182dbb43113b3c733d463aea6a8540d8341b2df082c",
+      "etag": "W/\"ffae6f93752631886045035ee5540de6\"",
       "count": 0,
       "changed": true
     },
@@ -552,7 +552,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-27T16:22:24.430Z",
+      "fetchedAt": "2026-12-27T20:22:15.333Z",
       "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
       "etag": null,
       "count": 0,
@@ -641,6 +641,71 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.86578e207b70497a8bf82936555fde783373fdba.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 27 at 2:05PM CST by NWS Lincoln IL",
+      "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Visibility may fall below one mile at times through early Monday morning, leading to potentially hazardous travel conditions. With temperatures expected to drop below freezing, a few slick spots may develop on untreated roads during the Monday morning commute. Expect rapid changes in visibility over short distances. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-27T14:05:00-06:00",
+      "retrievedAt": "2026-12-27T20:22:15.333Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T04:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017107",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ042",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -36238,24 +36303,11 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-81963",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-81963 · Microsoft Windows",
-      "summary": "Microsoft Windows Update Stack contains a link following vulnerability that allows a local attacker to escalate privileges locally up to SYSTEM. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-08",
-      "retrievedAt": "2026-10-04T19:41:07.172Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-27T19:21:33.680Z",
+  "collectedAt": "2026-12-27T20:22:15.333Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -116588,7 +116640,7 @@
     },
     {
       "date": "2026-12-27",
-      "asOf": "2026-12-27T19:21:33.682Z",
+      "asOf": "2026-12-27T20:22:15.716Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
