@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T08:27:49.153Z",
-      "hash": "a991d37e1525d6f5970fd762c08e4a4bdb3a17ab0cac0e1b6821d7552c5a093c",
-      "etag": "W/\"22e4c79a26d6fd77fbdd9d03fc291a02\"",
-      "count": 4,
+      "fetchedAt": "2026-12-28T10:22:38.161Z",
+      "hash": "77f471e7b8063a769d809f39d94f3adee81b7c0bcacd788f368a5cfe6d8b3241",
+      "etag": "W/\"8332b64d7e80b310f5219529b6d34026\"",
+      "count": 3,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T08:27:49.153Z",
-      "hash": "ce858398f08b1561f0e80d4a1b2dfd50f3ebcd1de7b1fd818dd57bb2abf9cff0",
-      "etag": "W/\"301b2dd9acaffc6543feef5f176cdcdb\"",
+      "fetchedAt": "2026-12-28T10:22:38.161Z",
+      "hash": "cf8e2bb0702932f635cabc7632a0cb6924d678021c96bd17a5534c8d298d9b73",
+      "etag": "W/\"40eb5fd9467f80d44d920a528379b1a1\"",
       "count": 0,
       "changed": true
     },
@@ -642,6 +642,99 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Kankakee; Iroquois; Eastern Will: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Iroquois, Eastern Will, and Kankakee Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T02:10:00-06:00",
+      "retrievedAt": "2026-12-28T10:22:38.161Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017075",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ033",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Livingston; Ford: * WHAT...Areas of dense fog, currently mainly east of I-57 will expand westward this morning. Visibilities of one quarter mile or less are expected in dense fog. * WHERE...Livingston and Ford Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T02:10:00-06:00",
+      "retrievedAt": "2026-12-28T10:22:38.161Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017105",
+          "017053"
+        ],
+        "UGC": [
+          "ILZ032",
+          "ILZ039"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.75104d0dd73d7f418a91b3bfef6ea4950f7529c3.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 1:48AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "McLean; De Witt; Piatt; Champaign; Vermilion; Macon; Moultrie; Douglas; Coles; Edgar: * WHAT...Areas of dense fog will develop over east central IL overnight and lift during late morning. Visibility will be restricted to a quarter mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures below freezing, the fog will cause slick spots especially on bridge decks and overpasses.",
+      "observedAt": "2026-12-28T01:48:00-06:00",
+      "retrievedAt": "2026-12-28T10:22:38.161Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.86578e207b70497a8bf82936555fde783373fdba.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued December 27 at 2:05PM CST by NWS Lincoln IL",
@@ -702,99 +795,6 @@
           "ILZ071",
           "ILZ072",
           "ILZ073"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.002.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
-      "summary": "Kankakee; Iroquois; Eastern Will: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Iroquois, Eastern Will, and Kankakee Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
-      "observedAt": "2026-12-28T02:10:00-06:00",
-      "retrievedAt": "2026-12-28T08:27:49.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-28T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017091",
-          "017075",
-          "017197"
-        ],
-        "UGC": [
-          "ILZ023",
-          "ILZ033",
-          "ILZ108"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.001.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
-      "summary": "Livingston; Ford: * WHAT...Areas of dense fog, currently mainly east of I-57 will expand westward this morning. Visibilities of one quarter mile or less are expected in dense fog. * WHERE...Livingston and Ford Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
-      "observedAt": "2026-12-28T02:10:00-06:00",
-      "retrievedAt": "2026-12-28T08:27:49.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-28T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017105",
-          "017053"
-        ],
-        "UGC": [
-          "ILZ032",
-          "ILZ039"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.75104d0dd73d7f418a91b3bfef6ea4950f7529c3.001.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 28 at 1:48AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
-      "summary": "McLean; De Witt; Piatt; Champaign; Vermilion; Macon; Moultrie; Douglas; Coles; Edgar: * WHAT...Areas of dense fog will develop over east central IL overnight and lift during late morning. Visibility will be restricted to a quarter mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures below freezing, the fog will cause slick spots especially on bridge decks and overpasses.",
-      "observedAt": "2026-12-28T01:48:00-06:00",
-      "retrievedAt": "2026-12-28T08:27:49.153Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-28T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017113",
-          "017039",
-          "017147",
-          "017019",
-          "017183",
-          "017115",
-          "017139",
-          "017041",
-          "017029",
-          "017045"
-        ],
-        "UGC": [
-          "ILZ038",
-          "ILZ043",
-          "ILZ044",
-          "ILZ045",
-          "ILZ046",
-          "ILZ053",
-          "ILZ054",
-          "ILZ055",
-          "ILZ056",
-          "ILZ057"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36359,9 +36359,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-28T09:26:12.685Z",
+  "collectedAt": "2026-12-28T10:22:38.161Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117481,7 +117481,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T09:26:12.686Z",
+      "asOf": "2026-12-28T10:22:38.530Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
