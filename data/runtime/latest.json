@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T12:28:34.948Z",
-      "hash": "d2439e5083d31e0670714ddda46e09d513d39b9bcda97b40dc8e1a107634e180",
-      "etag": "W/\"bc2fa4df09f0085e7d9b79ff3fd3e976\"",
+      "fetchedAt": "2026-12-28T14:23:30.309Z",
+      "hash": "8c6d4db9f9ecff5095afbca4e29d5b9b470d28a827286a8da576120615df3aa2",
+      "etag": "W/\"76464fa99476a706dd7eaf957d51cf4c\"",
       "count": 5,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T12:28:34.948Z",
-      "hash": "0eda133a67337d213ae10c50ad1cf48be61b8f06ffd088bab5a8d3078dc4cf59",
-      "etag": "W/\"d6ea6202c5cfce938e16f552c38e91e9\"",
-      "count": 1,
+      "fetchedAt": "2026-12-28T14:23:30.309Z",
+      "hash": "b6443f3be9b6d5aece4858d1eea2d57acb1a7f7a2582b6466227404304a38be3",
+      "etag": "W/\"f5f41d80192872ff334a42af3cab12e1\"",
+      "count": 0,
       "changed": true
     },
     {
@@ -644,38 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-28T12:28:34.948Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-28T12:28:34.948Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.7a69eefb44131dc1a61e968fdb6518252ea0ee53.002.1",
       "sourceId": "nws-il",
       "title": "Dense Fog Advisory issued December 28 at 6:16AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
       "summary": "McLean; De Witt; Piatt; Champaign; Vermilion; Macon; Moultrie; Douglas; Coles; Edgar: * WHAT...Visibility less than one mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
       "observedAt": "2026-12-28T06:16:00-06:00",
-      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "retrievedAt": "2026-12-28T14:23:30.309Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -716,7 +690,7 @@
       "title": "Dense Fog Advisory issued December 28 at 6:16AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
       "summary": "Cumberland; Clark: * WHAT...Visibility below one-quarter mile in dense fog. * WHERE...A portion of east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
       "observedAt": "2026-12-28T06:16:00-06:00",
-      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "retrievedAt": "2026-12-28T14:23:30.309Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -741,7 +715,7 @@
       "title": "Special Weather Statement issued December 28 at 5:16AM CST by NWS Chicago IL",
       "summary": "Boone; McHenry; Lake; De Kalb; Kane; DuPage; La Salle; Kendall; Northern Cook; Southern Cook; Northern Will: Areas of freezing fog may reduce visibilities to under one half mile on a localized basis this morning. With temperatures in the 20s, some slick spots may develop, particularly on untreated surfaces, overpasses, and bridge decks. Motorists should use extra caution if traveling this morning. Slow down, use low beam headlights, and leave extra distance ahead of you.",
       "observedAt": "2026-12-28T05:16:00-06:00",
-      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "retrievedAt": "2026-12-28T14:23:30.309Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -776,6 +750,95 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "De Kalb; Kane; La Salle; Kendall: * WHAT...Visibility less than a half mile in dense fog. * WHERE...De Kalb, La Salle, Kane, and Kendall Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T08:10:00-06:00",
+      "retrievedAt": "2026-12-28T14:23:30.309Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017037",
+          "017089",
+          "017099",
+          "017093"
+        ],
+        "UGC": [
+          "ILZ011",
+          "ILZ012",
+          "ILZ019",
+          "ILZ020"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.003.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Grundy; Kankakee; Livingston; Iroquois; Ford; Southern Will; Eastern Will: * WHAT...Visibility less than a half mile in dense fog. * WHERE...Livingston, Ford, Iroquois, Eastern Will, Grundy, Kankakee, and Southern Will Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T08:10:00-06:00",
+      "retrievedAt": "2026-12-28T14:23:30.309Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017063",
+          "017091",
+          "017105",
+          "017075",
+          "017053",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ021",
+          "ILZ023",
+          "ILZ032",
+          "ILZ033",
+          "ILZ039",
+          "ILZ107",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.32d010462c86684328ccbba96bbb4d45fa6d3a71.002.1",
@@ -36298,79 +36361,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.cd0d5c289f02af7850f9eab62a2222ecaadc7735.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 9:48AM CDT until October 5 at 8:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Lincoln; Langlade; Menominee; Northern Oconto County; Marathon; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures from 31 to 36 degrees will result in frost formation. * WHERE...Portions of central, north central, and northeast Wisconsin. * WHEN...From 2 AM to 8 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T09:48:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-04T23:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085",
-          "055041",
-          "055037",
-          "055075",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055073"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ030",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.c3d6ad78bf087c455c3f8273d6dc660ef0913cd0.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 4 at 11:05AM CDT until October 6 at 7:00PM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...Until Tuesday evening. * IMPACTS...At 25.3 feet, The road to Port Marmac, a riverside community of about 13 homes just south of Clarksville, begins flooding. * ADDITIONAL DETAILS... - At 10:30 AM CDT Sunday the stage was 25.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM CDT Sunday was 25.2 feet. - Forecast...The river is expected",
-      "observedAt": "2026-10-04T11:05:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-05T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-28T13:24:09.150Z",
+  "collectedAt": "2026-12-28T14:23:30.309Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117490,7 +117485,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T13:24:09.151Z",
+      "asOf": "2026-12-28T14:23:30.539Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
