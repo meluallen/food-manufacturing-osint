@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T14:23:30.309Z",
-      "hash": "8c6d4db9f9ecff5095afbca4e29d5b9b470d28a827286a8da576120615df3aa2",
-      "etag": "W/\"76464fa99476a706dd7eaf957d51cf4c\"",
-      "count": 5,
+      "fetchedAt": "2026-12-28T16:23:22.148Z",
+      "hash": "cc28d45f093f13f46593082ece9c4ba38d8eeed4aae1bf59fac1cb063ba5efad",
+      "etag": "W/\"62dea18f6e931c2381e95d6c8d1db869\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T14:23:30.309Z",
-      "hash": "b6443f3be9b6d5aece4858d1eea2d57acb1a7f7a2582b6466227404304a38be3",
-      "etag": "W/\"f5f41d80192872ff334a42af3cab12e1\"",
+      "fetchedAt": "2026-12-28T16:23:22.148Z",
+      "hash": "d8983155d1be55ff4c004c94c5b8c456669807f6e99bc429c1d8de9332787917",
+      "etag": "W/\"b0195d5eb194ff84e4b1a87e701251c3\"",
       "count": 0,
       "changed": true
     },
@@ -554,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-28T12:28:34.948Z",
+      "fetchedAt": "2026-12-28T16:23:22.148Z",
       "hash": "68e0451f31770d8c39e2a616b9677fe5c0598b9b5bbaf827c31a08d89f7e8d2e",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -643,6 +643,139 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "De Kalb; Kane; La Salle; Kendall: * WHAT...Visibility less than a half mile in dense fog. * WHERE...De Kalb, La Salle, Kane, and Kendall Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T08:10:00-06:00",
+      "retrievedAt": "2026-12-28T16:23:22.148Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017037",
+          "017089",
+          "017099",
+          "017093"
+        ],
+        "UGC": [
+          "ILZ011",
+          "ILZ012",
+          "ILZ019",
+          "ILZ020"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.003.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Grundy; Kankakee; Livingston; Iroquois; Ford; Southern Will; Eastern Will: * WHAT...Visibility less than a half mile in dense fog. * WHERE...Livingston, Ford, Iroquois, Eastern Will, Grundy, Kankakee, and Southern Will Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T08:10:00-06:00",
+      "retrievedAt": "2026-12-28T16:23:22.148Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017063",
+          "017091",
+          "017105",
+          "017075",
+          "017053",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ021",
+          "ILZ023",
+          "ILZ032",
+          "ILZ033",
+          "ILZ039",
+          "ILZ107",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.3e57a7e1f97c95eaa00d8bb86a572117114ac00b.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 9:07AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Moultrie; Douglas; Coles; Edgar; Cumberland; Clark: * WHAT...Visibility down to one-quarter mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T09:07:00-06:00",
+      "retrievedAt": "2026-12-28T16:23:22.148Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017035",
+          "017023"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ062",
+          "ILZ063"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.866872b476b25c29d7d5078f4ae5f2179f4928c1.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 28 at 8:57AM CST by NWS Chicago IL",
+      "summary": "Winnebago; Boone; McHenry; Ogle; Lee: Areas of freezing fog may reduce visibilities to under a mile on a localized basis this morning. With temperatures in the 20s, some slick spots may develop, particularly on untreated surfaces, overpasses, and bridge decks. Motorists should use extra caution if traveling this morning. Slow down, use low beam headlights, and leave extra distance ahead of you.",
+      "observedAt": "2026-12-28T08:57:00-06:00",
+      "retrievedAt": "2026-12-28T16:23:22.148Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017201",
+          "017007",
+          "017111",
+          "017141",
+          "017103"
+        ],
+        "UGC": [
+          "ILZ003",
+          "ILZ004",
+          "ILZ005",
+          "ILZ008",
+          "ILZ010"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.7a69eefb44131dc1a61e968fdb6518252ea0ee53.002.1",
       "sourceId": "nws-il",
@@ -747,69 +880,6 @@
           "ILZ103",
           "ILZ105",
           "ILZ106"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.002.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
-      "summary": "De Kalb; Kane; La Salle; Kendall: * WHAT...Visibility less than a half mile in dense fog. * WHERE...De Kalb, La Salle, Kane, and Kendall Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-28T08:10:00-06:00",
-      "retrievedAt": "2026-12-28T14:23:30.309Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-28T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017037",
-          "017089",
-          "017099",
-          "017093"
-        ],
-        "UGC": [
-          "ILZ011",
-          "ILZ012",
-          "ILZ019",
-          "ILZ020"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.003.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 28 at 8:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
-      "summary": "Grundy; Kankakee; Livingston; Iroquois; Ford; Southern Will; Eastern Will: * WHAT...Visibility less than a half mile in dense fog. * WHERE...Livingston, Ford, Iroquois, Eastern Will, Grundy, Kankakee, and Southern Will Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-28T08:10:00-06:00",
-      "retrievedAt": "2026-12-28T14:23:30.309Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-28T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017063",
-          "017091",
-          "017105",
-          "017075",
-          "017053",
-          "017197"
-        ],
-        "UGC": [
-          "ILZ021",
-          "ILZ023",
-          "ILZ032",
-          "ILZ033",
-          "ILZ039",
-          "ILZ107",
-          "ILZ108"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36273,99 +36343,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.cd784496c0233b0a3826d8cf582fae6f256f1642.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 5 at 2:00AM CDT until October 5 at 8:00AM CDT by NWS Green Bay WI",
-      "summary": "Vilas; Oneida; Forest; Florence; Northern Marinette County; Lincoln; Langlade; Menominee; Northern Oconto County; Marathon; Southern Marinette County; Southern Oconto County: * WHAT...Temperatures as low as 33 degrees will result in frost formation. * WHERE...Portions of central, north central, and northeast Wisconsin. * WHEN...Until 8 AM CDT this morning. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-05T02:00:00-05:00",
-      "retrievedAt": "2026-10-05T09:11:39.762Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T08:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055125",
-          "055085",
-          "055041",
-          "055037",
-          "055075",
-          "055069",
-          "055067",
-          "055078",
-          "055083",
-          "055073"
-        ],
-        "UGC": [
-          "WIZ005",
-          "WIZ010",
-          "WIZ011",
-          "WIZ012",
-          "WIZ013",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ021",
-          "WIZ030",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.70d264284c8bdcdf7e2b29fa21f8cd08223ced2c.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 9:52PM CDT until October 5 at 9:00AM CDT by NWS Twin Cities/Chanhassen MN",
-      "summary": "Todd; Morrison; Mille Lacs; Kanabec; Benton; Isanti; Chisago; Polk; Barron; Rusk; Chippewa; Eau Claire: * WHAT...Temperatures as low as 35 will result in frost formation. * WHERE...In Minnesota, Benton, Morrison, Todd, Chisago, Isanti, Kanabec, and Mille Lacs Counties. In Wisconsin, Barron, Polk, Rusk, Chippewa, and Eau Claire Counties. * WHEN...From 1 AM to 9 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T21:52:00-05:00",
-      "retrievedAt": "2026-10-05T09:11:39.762Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T09:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027153",
-          "027097",
-          "027095",
-          "027065",
-          "027009",
-          "027059",
-          "027025",
-          "055095",
-          "055005",
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "MNZ042",
-          "MNZ043",
-          "MNZ044",
-          "MNZ045",
-          "MNZ050",
-          "MNZ052",
-          "MNZ053",
-          "WIZ014",
-          "WIZ015",
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-28T15:23:00.778Z",
+  "collectedAt": "2026-12-28T16:23:22.148Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117485,7 +117467,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T15:23:00.778Z",
+      "asOf": "2026-12-28T16:23:22.766Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
