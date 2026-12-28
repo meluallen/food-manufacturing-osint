@@ -3,26 +3,26 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T16:23:22.148Z",
-      "hash": "cc28d45f093f13f46593082ece9c4ba38d8eeed4aae1bf59fac1cb063ba5efad",
-      "etag": "W/\"62dea18f6e931c2381e95d6c8d1db869\"",
-      "count": 4,
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "30addf75f2edd632b46f960f7038d634bc6a255cdf1937acbcfd7992a05900d7",
+      "etag": "W/\"bdc6a79b01ad8cddf861a9cbe7dc2596\"",
+      "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T16:23:22.148Z",
-      "hash": "d8983155d1be55ff4c004c94c5b8c456669807f6e99bc429c1d8de9332787917",
-      "etag": "W/\"b0195d5eb194ff84e4b1a87e701251c3\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "97d8b779e366116f029fad00d32ef20a67c9beeb3c6a6519dbca31433238ddf9",
+      "etag": "W/\"77a6acf016fdc9739ada3e53f32cc58e\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "eia-diesel",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "38ef1d6fc22f1a0afb7543e3b8d3353853194cdc643a8ba6f9942ab1657d74da",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "10f28bc7390ea5c8335aa341851c37ecfa738ca82f893dc812dcf7f8ec42f1aa",
       "etag": null,
       "count": 1,
       "changed": true
@@ -39,9 +39,9 @@
     {
       "sourceId": "fda-trace",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "ce2997f00ca3b5048602b55a155671bfa979e740caa49d51e3605ba5b849c44a",
-      "etag": "\"1798335663\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "66a79eab5c177960cfc51332c4a837ce2cf70674fd4249da8f2e397c748e7efe",
+      "etag": "\"1798471518\"",
       "count": 1,
       "changed": true
     },
@@ -66,7 +66,7 @@
     {
       "sourceId": "noaa-cpc",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "ec97f77f5ea1c1d9a0f69f2017401812feb0057744cdd308346e1bb8664fbacd",
       "etag": null,
       "count": 0,
@@ -93,8 +93,8 @@
     {
       "sourceId": "ams-dairy",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "1ee4a83a15985325dc2cee5ed6153623117ceaa699fcc592a748be4b03683a02",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "2a05ffaa9c60440e85232349264cfeec5e3227f6cf722a6327754435036b1a56",
       "etag": null,
       "count": 1,
       "changed": true
@@ -102,8 +102,8 @@
     {
       "sourceId": "ams-specialty",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "a79d82eaec14722be6ca13c1c882a5af627529c3ff3af8cc2065d1e686a8b882",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "f6cc934317d1efe0d8ad0a92d6cb62fa19e7702b95435d952a4399849548edd9",
       "etag": null,
       "count": 1,
       "changed": true
@@ -111,7 +111,7 @@
     {
       "sourceId": "nass",
       "status": "error",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "19844ef4863af37fb3e3b9b736e8763ca3b53bb857ae202782749fc875cdc107",
       "etag": null,
       "count": 0,
@@ -121,21 +121,21 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "wasde",
       "status": "blocked"
     },
     {
       "error": "fetch failed",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "fas",
       "status": "error"
     },
     {
       "sourceId": "eia-energy",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "0ffe555c2390abba82a7c020bccf01566a6d332b7bc4da305789323ea2b18b56",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "54fb15ff03f9ec7df704a54026c38b2e75d5ce6328d4b99e30b4930c7f70dbe9",
       "etag": null,
       "count": 1,
       "changed": true
@@ -152,8 +152,8 @@
     {
       "sourceId": "usda-transport",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "8589992f4e44193c4e8b2085e83133c546448b009e81c57be2330c863e2a816f",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "28193ff4130acdb3160653101f41ede49eb67cb91e882c264446d52b0eea6ae1",
       "etag": null,
       "count": 1,
       "changed": true
@@ -167,15 +167,15 @@
     {
       "sourceId": "stb",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "eb60a38568a807e836be28075b0d7607aa539fc1eda76a67021f6e4f4c00289d",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "33c150b70333d8f93128cc1c981741ed5affa10c5ff7cacd354583a3b7d9ba9f",
       "etag": null,
       "count": 1,
       "changed": true
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "usace",
       "status": "blocked"
     },
@@ -188,8 +188,8 @@
     {
       "sourceId": "panama",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "033d36a80aa4d6b5991edfac6ec4e529dbc17781473f6fea723d423f17ca55af",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "b597208d39ce3ee56020cba79afb9469bfb3ac0cf08bcbccc1537ee70db5fdf4",
       "etag": null,
       "count": 1,
       "changed": true
@@ -214,16 +214,16 @@
     {
       "sourceId": "fda-warning",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "bacb2058c268e638d515ecc20b273977fcce5af45b82e69fbe94ffdeb7f0a6d8",
-      "etag": "\"1798377665\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "4aed905b2dbc0a20f94662cfa9cb2417aa16416252c15021448e0e7474cf8d24",
+      "etag": "\"1798474168\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-import",
       "status": "error",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "019e482fb6d18b343c574dd79446b5be8555ac24a40d3c576c0d8b010909eafb",
       "etag": "\"62736b64e46dd1:0\"",
       "count": 1,
@@ -234,25 +234,25 @@
     {
       "sourceId": "fda-fsma",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "290db3dd000db5cc3932b7ee9b552c3b613ac1c3dd32f710a5cff853337e8cea",
-      "etag": "\"1798380470\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "62ac9bb68f3b46e9a3df3651a8e616385ab3bf5cb12289878d13879e103da7ad",
+      "etag": "\"1798411927\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-cvm",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "66482d1c776ab35edd62bd8e589d7830b90a110db732a69ab168d9998af8f2a0",
-      "etag": "\"1798395826\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "7f7e7216766198b840d48e33f46fcf983c1977189572dde0b5db2d7d79ff76f1",
+      "etag": "\"1798422921\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "fda-toddler",
       "status": "error",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "80f033a160dc2a9903416e925ea98b5fd1bbf1af1ab531258930342477c99db3",
       "etag": "\"1792661408\"",
       "count": 1,
@@ -278,11 +278,11 @@
     {
       "sourceId": "idph",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "3cca7bad4904b3d0e7e882c93447d5ac3ba6be7190d13353b0cf252d1768ca87",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "sqfi",
@@ -296,7 +296,7 @@
     {
       "sourceId": "federal-register",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "df6ce3efab335ba55f47cc849331c9a5eb60f59029af21407133e0d6be64ee1a",
       "etag": null,
       "count": 0,
@@ -305,17 +305,17 @@
     {
       "sourceId": "cbp",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "2b35279dee2d6aaadb49f4453c0100e31a7cb9f5bf434cbd18223af953029fec",
-      "etag": "\"1798394207\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "64385002c98619681571927a7dfc8e9c1c615862fa01cfc530e8924032868a1e",
+      "etag": "\"1798481660\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "usitc",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "d6c9b1a8c69e17d270433349093eac80c2472683a55a6a0ba64cbd5d885eecea",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "c2a7b45bde3aaa167037c6aacf891b51a0a4043c16e83f2255193369f8a7d9bd",
       "etag": null,
       "count": 1,
       "changed": true
@@ -323,17 +323,17 @@
     {
       "sourceId": "ustr",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "93a8987d52aa411ace746a08adfa119acc5888e698282616d161a83d09eb0ee7",
-      "etag": "\"1798395414-gzip\"",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "71c3570efb7680c39304b65c114803b4c3c1b4a8b61c843284cfb7c947061ea1",
+      "etag": "\"1798481996-gzip\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "ofac",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "5bfd9ef987dc90db014d0bfa4a020168a34628b2094c56bf30e1e4ef399cbd5f",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "4169a0b5a4c558fec41fef702d480e1bfa660e5e3bb8c22c4ea92faf0c87c4ba",
       "etag": "W/\"d599108fb94adeed7d27c8409b1d21e2\"",
       "count": 1,
       "changed": true
@@ -341,7 +341,7 @@
     {
       "sourceId": "bls-ppi",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "error": "HTTP 403"
     },
     {
@@ -356,14 +356,14 @@
     {
       "sourceId": "bls-labor",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "error": "HTTP 403"
     },
     {
       "sourceId": "ides",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "b2cbb62542c930892326af43e68c4e44b9d6c2191384415cd70a3b3a4e191101",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "f1c3462c87c34e27604ec344bf08557bfcfe6e853297d7d7782c8c1c83df30e4",
       "etag": null,
       "count": 1,
       "changed": true
@@ -371,7 +371,7 @@
     {
       "sourceId": "widwd",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "ce7beff136c43e95b356540ef3d51862985e6a9def98cfb4da6112f6417ec78a",
       "etag": null,
       "count": 1,
@@ -381,13 +381,13 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "dol",
       "status": "blocked"
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "sec",
       "status": "blocked"
     },
@@ -439,7 +439,7 @@
     {
       "sourceId": "deer-creek",
       "status": "error",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "dc5176ff4c4a438f89bb57cd273c77099548223cf1e1f87061a1c193354e9a54",
       "etag": null,
       "count": 0,
@@ -450,7 +450,7 @@
     {
       "sourceId": "gridley-local",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "abf38ae7d58846e736b2fbbb0794da4303f12ec67969abf361acbe73574dfe54",
       "etag": null,
       "count": 1,
@@ -529,7 +529,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "sourceId": "rockwell",
       "status": "blocked"
     },
@@ -545,7 +545,7 @@
     {
       "sourceId": "cisa-ransom",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "cf73febd4a40a0c9ddb6f6add27976b8de2f70257348d9f72cf207747e4413c0",
       "etag": null,
       "count": 0,
@@ -563,7 +563,7 @@
     {
       "sourceId": "eia-industrial",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "a99e0bd3224890ac82a9c5e2f57be2c68785ab732fccad131ca0d610f139aba3",
       "etag": null,
       "count": 0,
@@ -572,13 +572,13 @@
     {
       "sourceId": "bls-peoria",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "error": "HTTP 403"
     },
     {
       "sourceId": "bls-milwaukee",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "error": "HTTP 403"
     },
     {
@@ -593,7 +593,7 @@
     {
       "sourceId": "eia-steo",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "92355d222982165bfab88a85f4179a455a2a8c3165579cb746715c96c0a5103e",
       "etag": null,
       "count": 0,
@@ -602,7 +602,7 @@
     {
       "sourceId": "gis-ir",
       "status": "blocked",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
       "hash": "a0c815413011d762630d255ce21f5e0fa67764a19cdd463c54e95b76108d92c6",
       "etag": "\"4f1fb70b397fbc4fd34f608228b27faf\"",
       "count": 1,
@@ -635,14 +635,235 @@
     {
       "sourceId": "widatcp",
       "status": "ok",
-      "fetchedAt": "2026-12-27T18:23:36.051Z",
-      "hash": "505452b5ba7d6fff8af66cdadebb271eaad40530d06a86c9cb8df44e4ae377d1",
+      "fetchedAt": "2026-12-28T18:24:54.885Z",
+      "hash": "6da8f7f32b9424ad6257728e7ed3b9d434f2793fbe005803c9824b86c366dcf7",
       "etag": null,
       "count": 1,
       "changed": true
     }
   ],
   "candidates": [
+    {
+      "id": "ustr:page-change",
+      "sourceId": "ustr",
+      "title": "Home | United States Trade Representative",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://ustr.gov/",
+      "scope": "Retaliation, import/export policy and official implementation details"
+    },
+    {
+      "id": "stb:page-change",
+      "sourceId": "stb",
+      "title": "Surface Transportation Board",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.stb.gov/reports-data/rail-service-data/",
+      "scope": "Rail service conditions; facility use remains hypothesis"
+    },
+    {
+      "id": "ofac:page-change",
+      "sourceId": "ofac",
+      "title": "Recent Actions | Office of Foreign Assets Control",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://ofac.treasury.gov/recent-actions",
+      "scope": "Country/entity screening; no unsupported counterparty relationship"
+    },
+    {
+      "id": "eia-energy:page-change",
+      "sourceId": "eia-energy",
+      "title": "Opendata - U.S. Energy Information Administration (EIA)",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.eia.gov/opendata/",
+      "scope": "Daily/weekly gas and petroleum; monthly industrial electricity prices"
+    },
+    {
+      "id": "eia-diesel:page-change",
+      "sourceId": "eia-diesel",
+      "title": "Gasoline and Diesel Fuel Update - U.S. Energy Information Administration (EIA)",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
+      "scope": "Weekly Midwest benchmark; fuel surcharge clauses are unknown"
+    },
+    {
+      "id": "panama:page-change",
+      "sourceId": "panama",
+      "title": "Maritime Services - Autoridad del Canal de Panamá",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://pancanal.com/en/maritime-services/",
+      "scope": "Transit capacity and restrictions; no assumed route"
+    },
+    {
+      "id": "ams-dairy:page-change",
+      "sourceId": "ams-dairy",
+      "title": "Dairy | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Ingredient cost",
+      "sourceUrl": "https://www.ams.usda.gov/market-news/dairy",
+      "scope": "Milk, yogurt solids, butter, cheese and dry dairy products; weekly reports"
+    },
+    {
+      "id": "ams-specialty:page-change",
+      "sourceId": "ams-specialty",
+      "title": "Specialty Crops | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Ingredient cost",
+      "sourceUrl": "https://www.ams.usda.gov/market-news/fruits-vegetables",
+      "scope": "Fruit, vegetables, nuts and seeds; report-specific grade and region"
+    },
+    {
+      "id": "cbp:page-change",
+      "sourceId": "cbp",
+      "title": "Trade | U.S. Customs and Border Protection",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://www.cbp.gov/trade",
+      "scope": "Tariffs, enforcement and customs systems; HTS plus country plus entry date"
+    },
+    {
+      "id": "usitc:page-change",
+      "sourceId": "usitc",
+      "title": "Harmonized Tariff Schedule",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Geopolitical / trade",
+      "sourceUrl": "https://hts.usitc.gov/",
+      "scope": "Do not assign a tariff from an ingredient name alone"
+    },
+    {
+      "id": "widatcp:page-change",
+      "sourceId": "widatcp",
+      "title": "DATCP Home News Releases",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://datcp.wi.gov/Pages/News_Media/NewsReleases.aspx",
+      "scope": "Wisconsin agency news including food alerts, agricultural grants and animal-disease notices; actual operator, ingredient and facility applicability must be resolved"
+    },
+    {
+      "id": "fda-trace:page-change",
+      "sourceId": "fda-trace",
+      "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+      "scope": "Separate proposed rules, enacted enforcement limits and final obligations"
+    },
+    {
+      "id": "fda-warning:page-change",
+      "sourceId": "fda-warning",
+      "title": "Warning Letters | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+      "scope": "Firm identity and observation dates; a warning letter is not a recall"
+    },
+    {
+      "id": "fda-fsma:page-change",
+      "sourceId": "fda-fsma",
+      "title": "Food Safety Modernization Act (FSMA) | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-safety-modernization-act-fsma",
+      "scope": "Human food, animal food, sanitation, FSVP and traceability applicability"
+    },
+    {
+      "id": "fda-cvm:page-change",
+      "sourceId": "fda-cvm",
+      "title": "Animal Foods &amp; Feeds | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/animal-veterinary/products/animal-foods-feeds",
+      "scope": "Pet labeling, claims, pathogens and animal-food preventive controls"
+    },
+    {
+      "id": "usda-transport:page-change",
+      "sourceId": "usda-transport",
+      "title": "Grain Transportation Report | Agricultural Marketing Service",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://www.ams.usda.gov/services/transportation-analysis/gtr",
+      "scope": "Weekly truck, rail, barge and ocean context, not Watershed lane pricing"
+    },
+    {
+      "id": "ides:page-change",
+      "sourceId": "ides",
+      "title": "Labor Market Information",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T18:24:54.885Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Labor",
+      "sourceUrl": "https://ides.illinois.gov/resources/labor-market-information.html",
+      "scope": "Central Illinois employment, local wages and WARN notices"
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.7e8a3c1bdcac27fbc064dd109eb8f716da38dcdb.002.1",
       "sourceId": "nws-il",
@@ -1176,227 +1397,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "ustr:page-change",
-      "sourceId": "ustr",
-      "title": "Home | United States Trade Representative",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://ustr.gov/",
-      "scope": "Retaliation, import/export policy and official implementation details"
-    },
-    {
-      "id": "stb:page-change",
-      "sourceId": "stb",
-      "title": "Surface Transportation Board",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.stb.gov/reports-data/rail-service-data/",
-      "scope": "Rail service conditions; facility use remains hypothesis"
-    },
-    {
-      "id": "ofac:page-change",
-      "sourceId": "ofac",
-      "title": "Recent Actions | Office of Foreign Assets Control",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://ofac.treasury.gov/recent-actions",
-      "scope": "Country/entity screening; no unsupported counterparty relationship"
-    },
-    {
-      "id": "eia-energy:page-change",
-      "sourceId": "eia-energy",
-      "title": "Opendata - U.S. Energy Information Administration (EIA)",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.eia.gov/opendata/",
-      "scope": "Daily/weekly gas and petroleum; monthly industrial electricity prices"
-    },
-    {
-      "id": "eia-diesel:page-change",
-      "sourceId": "eia-diesel",
-      "title": "Gasoline and Diesel Fuel Update - U.S. Energy Information Administration (EIA)",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
-      "scope": "Weekly Midwest benchmark; fuel surcharge clauses are unknown"
-    },
-    {
-      "id": "panama:page-change",
-      "sourceId": "panama",
-      "title": "Maritime Services - Autoridad del Canal de Panamá",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://pancanal.com/en/maritime-services/",
-      "scope": "Transit capacity and restrictions; no assumed route"
-    },
-    {
-      "id": "ams-dairy:page-change",
-      "sourceId": "ams-dairy",
-      "title": "Dairy | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Ingredient cost",
-      "sourceUrl": "https://www.ams.usda.gov/market-news/dairy",
-      "scope": "Milk, yogurt solids, butter, cheese and dry dairy products; weekly reports"
-    },
-    {
-      "id": "ams-specialty:page-change",
-      "sourceId": "ams-specialty",
-      "title": "Specialty Crops | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Ingredient cost",
-      "sourceUrl": "https://www.ams.usda.gov/market-news/fruits-vegetables",
-      "scope": "Fruit, vegetables, nuts and seeds; report-specific grade and region"
-    },
-    {
-      "id": "cbp:page-change",
-      "sourceId": "cbp",
-      "title": "Trade | U.S. Customs and Border Protection",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://www.cbp.gov/trade",
-      "scope": "Tariffs, enforcement and customs systems; HTS plus country plus entry date"
-    },
-    {
-      "id": "usitc:page-change",
-      "sourceId": "usitc",
-      "title": "Harmonized Tariff Schedule",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Geopolitical / trade",
-      "sourceUrl": "https://hts.usitc.gov/",
-      "scope": "Do not assign a tariff from an ingredient name alone"
-    },
-    {
-      "id": "widatcp:page-change",
-      "sourceId": "widatcp",
-      "title": "DATCP Home News Releases",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://datcp.wi.gov/Pages/News_Media/NewsReleases.aspx",
-      "scope": "Wisconsin agency news including food alerts, agricultural grants and animal-disease notices; actual operator, ingredient and facility applicability must be resolved"
-    },
-    {
-      "id": "fda-trace:page-change",
-      "sourceId": "fda-trace",
-      "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
-      "scope": "Separate proposed rules, enacted enforcement limits and final obligations"
-    },
-    {
-      "id": "fda-warning:page-change",
-      "sourceId": "fda-warning",
-      "title": "Warning Letters | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
-      "scope": "Firm identity and observation dates; a warning letter is not a recall"
-    },
-    {
-      "id": "fda-fsma:page-change",
-      "sourceId": "fda-fsma",
-      "title": "Food Safety Modernization Act (FSMA) | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-safety-modernization-act-fsma",
-      "scope": "Human food, animal food, sanitation, FSVP and traceability applicability"
-    },
-    {
-      "id": "fda-cvm:page-change",
-      "sourceId": "fda-cvm",
-      "title": "Animal Foods &amp; Feeds | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/animal-veterinary/products/animal-foods-feeds",
-      "scope": "Pet labeling, claims, pathogens and animal-food preventive controls"
-    },
-    {
-      "id": "usda-transport:page-change",
-      "sourceId": "usda-transport",
-      "title": "Grain Transportation Report | Agricultural Marketing Service",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://www.ams.usda.gov/services/transportation-analysis/gtr",
-      "scope": "Weekly truck, rail, barge and ocean context, not Watershed lane pricing"
-    },
-    {
-      "id": "ides:page-change",
-      "sourceId": "ides",
-      "title": "Labor Market Information",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-27T18:23:36.051Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Labor",
-      "sourceUrl": "https://ides.illinois.gov/resources/labor-market-information.html",
-      "scope": "Central Illinois employment, local wages and WARN notices"
     },
     {
       "id": "idph:page-change",
@@ -36345,9 +36345,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 42,
   "remaining": 0,
-  "collectedAt": "2026-12-28T17:22:28.464Z",
+  "collectedAt": "2026-12-28T18:24:54.885Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117467,7 +117467,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T17:22:28.465Z",
+      "asOf": "2026-12-28T18:25:14.445Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
