@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T10:22:38.161Z",
-      "hash": "77f471e7b8063a769d809f39d94f3adee81b7c0bcacd788f368a5cfe6d8b3241",
-      "etag": "W/\"8332b64d7e80b310f5219529b6d34026\"",
-      "count": 3,
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
+      "hash": "d2439e5083d31e0670714ddda46e09d513d39b9bcda97b40dc8e1a107634e180",
+      "etag": "W/\"bc2fa4df09f0085e7d9b79ff3fd3e976\"",
+      "count": 5,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T10:22:38.161Z",
-      "hash": "cf8e2bb0702932f635cabc7632a0cb6924d678021c96bd17a5534c8d298d9b73",
-      "etag": "W/\"40eb5fd9467f80d44d920a528379b1a1\"",
-      "count": 0,
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
+      "hash": "0eda133a67337d213ae10c50ad1cf48be61b8f06ffd088bab5a8d3078dc4cf59",
+      "etag": "W/\"d6ea6202c5cfce938e16f552c38e91e9\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "a2486be4a72334fecfafeac819d2c9721f1bb76c81c22bf848ba868ff84c89a5",
       "etag": "W/\"1f79d-KbBHf1mC+gfUWJYBe5iIq5ZKy2k\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
       "etag": "\"1eb564-66350b15a7588\"",
       "count": 0,
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "ad1d9e83de80c978d378a1f97f99dd87abe20e1e4f4ffe88f9bc2f73087942b4",
       "etag": null,
       "count": 0,
@@ -84,11 +84,11 @@
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
       "etag": "W/\"16539-1791225934719-gzip\"",
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "ams-dairy",
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
-      "hash": "080e855e7cf2edff4a5f662a8c3d95352e017e0053a887c5a621923f5b86ffda",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
+      "hash": "90e484be1731a9bfe99668d9d8bcc4c1147f63a4a652f559db53f84478b0fe96",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -202,12 +202,14 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "status": "error",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "68e1fd558c2d3eef90597de187dd6553e8ddbdbe04a5b6a38444ad5c83b101bb",
       "etag": "\"1798391488\"",
       "count": 1,
-      "changed": true
+      "changed": true,
+      "lastSuccessAt": "2026-12-28T05:25:10.247Z",
+      "error": "fetch failed"
     },
     {
       "sourceId": "fda-warning",
@@ -261,7 +263,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -269,7 +271,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -534,7 +536,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-28T05:25:10.247Z",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
       "hash": "7b4849a0488ed2bea00355d985b968acef6d2366c8ce3429ca36cf47ac3c7902",
       "etag": null,
       "count": 0,
@@ -552,11 +554,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-28T08:27:49.153Z",
-      "hash": "33b7789e0f3c631a2c0ade9dbec618d162e2193626090ba24d13f0febbe8bf5e",
+      "fetchedAt": "2026-12-28T12:28:34.948Z",
+      "hash": "68e0451f31770d8c39e2a616b9677fe5c0598b9b5bbaf827c31a08d89f7e8d2e",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +643,223 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7a69eefb44131dc1a61e968fdb6518252ea0ee53.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 6:16AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "McLean; De Witt; Piatt; Champaign; Vermilion; Macon; Moultrie; Douglas; Coles; Edgar: * WHAT...Visibility less than one mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T06:16:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.7a69eefb44131dc1a61e968fdb6518252ea0ee53.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 6:16AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Cumberland; Clark: * WHAT...Visibility below one-quarter mile in dense fog. * WHERE...A portion of east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-28T06:16:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017035",
+          "017023"
+        ],
+        "UGC": [
+          "ILZ062",
+          "ILZ063"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.131138ef55c5427f235ca8d4c9e4b89a7f064d06.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 28 at 5:16AM CST by NWS Chicago IL",
+      "summary": "Boone; McHenry; Lake; De Kalb; Kane; DuPage; La Salle; Kendall; Northern Cook; Southern Cook; Northern Will: Areas of freezing fog may reduce visibilities to under one half mile on a localized basis this morning. With temperatures in the 20s, some slick spots may develop, particularly on untreated surfaces, overpasses, and bridge decks. Motorists should use extra caution if traveling this morning. Slow down, use low beam headlights, and leave extra distance ahead of you.",
+      "observedAt": "2026-12-28T05:16:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017007",
+          "017111",
+          "017097",
+          "017037",
+          "017089",
+          "017043",
+          "017099",
+          "017093",
+          "017031",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ004",
+          "ILZ005",
+          "ILZ006",
+          "ILZ011",
+          "ILZ012",
+          "ILZ013",
+          "ILZ019",
+          "ILZ020",
+          "ILZ103",
+          "ILZ105",
+          "ILZ106"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.32d010462c86684328ccbba96bbb4d45fa6d3a71.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 5:02AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Kankakee; Livingston; Iroquois; Ford; Eastern Will: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Livingston, Ford, Iroquois, Eastern Will, and Kankakee Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T05:02:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017105",
+          "017075",
+          "017053",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ032",
+          "ILZ033",
+          "ILZ039",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.32d010462c86684328ccbba96bbb4d45fa6d3a71.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 5:02AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Grundy; Southern Will: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Grundy and Southern Will Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T05:02:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017063",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ021",
+          "ILZ107"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.5ef488458321d8f029f50729673f60ff3bc585b7.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 28 at 5:31AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Walworth; Racine; Kenosha: Areas of freezing fog may reduce visibilities to around 1 mile on localized basis this morning. With temperatures below freezing, some slicks spots may develop, particularly on untreated and elevated surfaces. Motorists should use caution if traveling this morning.",
+      "observedAt": "2026-12-28T05:31:00-06:00",
+      "retrievedAt": "2026-12-28T12:28:34.948Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-28T07:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055127",
+          "055101",
+          "055059"
+        ],
+        "UGC": [
+          "WIZ070",
+          "WIZ071",
+          "WIZ072"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.002.1",
       "sourceId": "nws-il",
@@ -800,19 +1019,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-28T05:25:10.247Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
-    },
-    {
       "id": "fda-alerts:page-change",
       "sourceId": "fda-alerts",
       "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
@@ -837,19 +1043,6 @@
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-28T00:42:11.749Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "ustr:page-change",
@@ -36173,195 +36366,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.c3d6ad78bf087c455c3f8273d6dc660ef0913cd0.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 4 at 11:05AM CDT until October 7 at 1:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...Until Wednesday afternoon. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 10:30 AM CDT Sunday the stage was 15.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM CDT Sunday was 15.3 feet. - Forecast...The river is expected to rise ",
-      "observedAt": "2026-10-04T11:05:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-05T23:15:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.9100a42b9b14fbc23b39237106407ac6263906d9.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 1:02PM CDT until October 5 at 9:00AM CDT by NWS Twin Cities/Chanhassen MN",
-      "summary": "Todd; Morrison; Mille Lacs; Kanabec; Benton; Isanti; Chisago; Polk; Barron; Rusk; Chippewa; Eau Claire: * WHAT...Temperatures as low as 35 will result in frost formation. * WHERE...In Minnesota, Benton, Morrison, Todd, Chisago, Isanti, Kanabec, and Mille Lacs Counties. In Wisconsin, Barron, Polk, Rusk, Chippewa, and Eau Claire Counties. * WHEN...From 1 AM to 9 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T13:02:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T01:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "027153",
-          "027097",
-          "027095",
-          "027065",
-          "027009",
-          "027059",
-          "027025",
-          "055095",
-          "055005",
-          "055107",
-          "055017",
-          "055035"
-        ],
-        "UGC": [
-          "MNZ042",
-          "MNZ043",
-          "MNZ044",
-          "MNZ045",
-          "MNZ050",
-          "MNZ052",
-          "MNZ053",
-          "WIZ014",
-          "WIZ015",
-          "WIZ016",
-          "WIZ027",
-          "WIZ028"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.2052452da18f351bed267d5ba3c53b607745275e.002.1",
-      "sourceId": "nws-wi",
-      "title": "Freeze Warning issued October 4 at 12:56PM CDT until October 5 at 9:00AM CDT by NWS Duluth MN",
-      "summary": "Ashland; Iron: * WHAT...Sub-freezing temperatures as low as 30 expected. * WHERE...Ashland and Iron Counties. * WHEN...From 1 AM to 9 AM CDT Monday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-04T12:56:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T05:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "055003",
-          "055051"
-        ],
-        "UGC": [
-          "WIZ003",
-          "WIZ004"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.2052452da18f351bed267d5ba3c53b607745275e.005.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 12:56PM CDT until October 5 at 9:00AM CDT by NWS Duluth MN",
-      "summary": "Douglas; Bayfield; Burnett; Washburn; Sawyer; Price: * WHAT...Temperatures as low as 33 will result in frost formation. * WHERE...Price, Bayfield, Burnett, Douglas, Sawyer, and Washburn Counties. * WHEN...From 1 AM to 9 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T12:56:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T05:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055031",
-          "055007",
-          "055013",
-          "055129",
-          "055113",
-          "055099"
-        ],
-        "UGC": [
-          "WIZ001",
-          "WIZ002",
-          "WIZ006",
-          "WIZ007",
-          "WIZ008",
-          "WIZ009"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.921a9f62ea77656f41b361ee67435e569638a9ad.001.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 4 at 12:25PM CDT until October 5 at 9:00AM CDT by NWS La Crosse WI",
-      "summary": "Taylor; Clark; Jackson; Monroe; Juneau; Adams: * WHAT...Temperatures as low as 34 will result in frost formation. * WHERE...Adams, Clark, Juneau, Taylor, Jackson, and Monroe Counties. * WHEN...From 1 AM to 9 AM CDT Monday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-04T12:25:00-05:00",
-      "retrievedAt": "2026-10-05T02:06:33.370Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-05T09:00:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055119",
-          "055019",
-          "055053",
-          "055081",
-          "055057",
-          "055001"
-        ],
-        "UGC": [
-          "WIZ017",
-          "WIZ029",
-          "WIZ034",
-          "WIZ042",
-          "WIZ043",
-          "WIZ044"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.736a98bb707ba580088753f2433706591d5d0191.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 4 at 10:47AM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning continues for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until further notice. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 9:30 AM CDT Sunday the stage was 7.3 feet. - Recent Activity...The river is gradually climbing. - Forecast...The river is expected to crest later today and then begin a slow fall. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-04T10:47:00-05:00",
-      "retrievedAt": "2026-10-04T23:15:21.876Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-05T05:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-28T11:22:19.336Z",
+  "collectedAt": "2026-12-28T12:28:34.948Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117481,7 +117490,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T11:22:19.337Z",
+      "asOf": "2026-12-28T12:28:43.959Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
