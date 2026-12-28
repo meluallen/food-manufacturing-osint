@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-28T06:41:24.302Z",
-      "hash": "b5485da36fab76b53df4e762df9c1517aa1d945b953b0bdbe6192181e9d464bf",
-      "etag": "W/\"baa7021d60124a7086ef69cad370bde8\"",
-      "count": 1,
+      "fetchedAt": "2026-12-28T08:27:49.153Z",
+      "hash": "a991d37e1525d6f5970fd762c08e4a4bdb3a17ab0cac0e1b6821d7552c5a093c",
+      "etag": "W/\"22e4c79a26d6fd77fbdd9d03fc291a02\"",
+      "count": 4,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-28T06:41:24.302Z",
-      "hash": "42c56bd42d9203a2dc48b540a2c7426d750e29d5a77d98c4ff75cbf06d2802f9",
-      "etag": "W/\"c1c669705c7f7c5df3d1770a59a71ef5\"",
+      "fetchedAt": "2026-12-28T08:27:49.153Z",
+      "hash": "ce858398f08b1561f0e80d4a1b2dfd50f3ebcd1de7b1fd818dd57bb2abf9cff0",
+      "etag": "W/\"301b2dd9acaffc6543feef5f176cdcdb\"",
       "count": 0,
       "changed": true
     },
@@ -552,7 +552,7 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-28T04:26:59.247Z",
+      "fetchedAt": "2026-12-28T08:27:49.153Z",
       "hash": "33b7789e0f3c631a2c0ade9dbec618d162e2193626090ba24d13f0febbe8bf5e",
       "etag": null,
       "count": 0,
@@ -647,7 +647,7 @@
       "title": "Special Weather Statement issued December 27 at 2:05PM CST by NWS Lincoln IL",
       "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: Visibility may fall below one mile at times through early Monday morning, leading to potentially hazardous travel conditions. With temperatures expected to drop below freezing, a few slick spots may develop on untreated roads during the Monday morning commute. Expect rapid changes in visibility over short distances. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
       "observedAt": "2026-12-27T14:05:00-06:00",
-      "retrievedAt": "2026-12-28T06:41:24.302Z",
+      "retrievedAt": "2026-12-28T08:27:49.153Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -702,6 +702,99 @@
           "ILZ071",
           "ILZ072",
           "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Kankakee; Iroquois; Eastern Will: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Iroquois, Eastern Will, and Kankakee Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T02:10:00-06:00",
+      "retrievedAt": "2026-12-28T08:27:49.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017091",
+          "017075",
+          "017197"
+        ],
+        "UGC": [
+          "ILZ023",
+          "ILZ033",
+          "ILZ108"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.2ae62e8b9489f9388e2abc49b79ad2b39b65a307.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 2:10AM CST until December 28 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Livingston; Ford: * WHAT...Areas of dense fog, currently mainly east of I-57 will expand westward this morning. Visibilities of one quarter mile or less are expected in dense fog. * WHERE...Livingston and Ford Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area tonight.",
+      "observedAt": "2026-12-28T02:10:00-06:00",
+      "retrievedAt": "2026-12-28T08:27:49.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017105",
+          "017053"
+        ],
+        "UGC": [
+          "ILZ032",
+          "ILZ039"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.75104d0dd73d7f418a91b3bfef6ea4950f7529c3.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 28 at 1:48AM CST until December 28 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "McLean; De Witt; Piatt; Champaign; Vermilion; Macon; Moultrie; Douglas; Coles; Edgar: * WHAT...Areas of dense fog will develop over east central IL overnight and lift during late morning. Visibility will be restricted to a quarter mile in dense fog. * WHERE...Portions of central and east central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. With temperatures below freezing, the fog will cause slick spots especially on bridge decks and overpasses.",
+      "observedAt": "2026-12-28T01:48:00-06:00",
+      "retrievedAt": "2026-12-28T08:27:49.153Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-28T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36264,50 +36357,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-85046",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-85046 · Google Chromium V8",
-      "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-04",
-      "retrievedAt": "2026-10-04T19:41:07.172Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-85880",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-85880 · Microsoft Windows",
-      "summary": "Microsoft Windows Advanced Local Procedure Call contains a heap-based buffer overflow vulnerability that allows an attacker to elevate privileges locally. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-08",
-      "retrievedAt": "2026-10-04T19:41:07.172Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "cisa-kev:CVE-2026-86218",
-      "sourceId": "cisa-kev",
-      "title": "CVE-2026-86218 · N-able N-central",
-      "summary": "N-able N-central contains a static code injection vulnerability that could allow for pre-authentication remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "observedAt": "2026-09-08",
-      "retrievedAt": "2026-10-04T19:41:07.172Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Cyber / OT",
-      "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "scope": "Inventory match required. No Watershed installed technology asserted."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-28T07:25:49.816Z",
+  "collectedAt": "2026-12-28T08:27:49.153Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -117427,7 +117481,7 @@
     },
     {
       "date": "2026-12-28",
-      "asOf": "2026-12-28T07:25:49.816Z",
+      "asOf": "2026-12-28T08:27:49.479Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
