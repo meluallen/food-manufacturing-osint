@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T15:23:02.890Z",
-      "hash": "705e077c717b82b13acac78f6dbb458094ecb0b58c0b0bbbd5e8d8cb6e6e4e30",
-      "etag": "W/\"c6a8aaf80ed818b27dd487a4b6ab1727\"",
-      "count": 8,
+      "fetchedAt": "2026-12-29T16:23:57.410Z",
+      "hash": "c2e58dc7a09f3013a2dd88597db4e3c5e3576061aedfa40e5af94a990446d66c",
+      "etag": "W/\"146748d6a9ee5c10e2341b04daf16093\"",
+      "count": 5,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T15:23:02.890Z",
-      "hash": "54b69bfcd004b152e8706ae1caddf45efafa93493caa62807111a6469c45af59",
-      "etag": "W/\"4a1140390ba71b942514155380ff6d2d\"",
+      "fetchedAt": "2026-12-29T16:23:57.410Z",
+      "hash": "3f4a14265b9b68e6d96253f5911c3a839c7cfe1f7c910daf75511e1a322aa745",
+      "etag": "W/\"d05c2825698f40a61d4fd925aa7953c6\"",
       "count": 8,
       "changed": true
     },
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-29T12:26:58.108Z",
+      "fetchedAt": "2026-12-29T16:23:57.410Z",
       "hash": "4c69e403573a1f01b95898d9d53dc0dd06220358dd7267f2136c259855d207df",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,553 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8a8658a21e0051e8e9c5bc751a13580a703c7a48.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 8:07AM CST until December 29 at 11:00AM CST by NWS La Crosse WI",
+      "summary": "Crawford; Grant: * WHAT...Visibility 1/4 mile or less in dense fog. Moisture from this fog may result in some ice covered roads this morning. * WHERE...Crawford and Grant Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, moisture deposited by this fog could make untreated roads slippery.",
+      "observedAt": "2026-12-29T08:07:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055023",
+          "055043"
+        ],
+        "UGC": [
+          "WIZ054",
+          "WIZ061"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8a8658a21e0051e8e9c5bc751a13580a703c7a48.003.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 8:07AM CST until December 29 at 11:00AM CST by NWS La Crosse WI",
+      "summary": "Taylor; Clark; Jackson; Monroe; Juneau; Adams; Vernon; Richland: * WHAT...Visibility 1/4 mile or less in dense fog. Moisture from this fog may result in some ice covered roads this morning. * WHERE...Adams, Clark, Juneau, Taylor, Richland, Vernon, Jackson, and Monroe Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, moisture deposited by this fog could make untreated roads slippery.",
+      "observedAt": "2026-12-29T08:07:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019",
+          "055053",
+          "055081",
+          "055057",
+          "055001",
+          "055123",
+          "055103"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029",
+          "WIZ034",
+          "WIZ042",
+          "WIZ043",
+          "WIZ044",
+          "WIZ053",
+          "WIZ055"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.588d017d96fec587877b30ea1479de03e57fd0a2.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 29 at 8:46AM CST by NWS Paducah KY",
+      "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: There are areas of patchy dense fog around the Quad State this morning that may reduce visibility to a quarter of a mile or less at times. Be sure to slow down, use fog lights, and be cautious when encountering areas of dense fog. Conditions should improve by 11 AM CST.",
+      "observedAt": "2026-12-29T08:46:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017081",
+          "017191",
+          "017047",
+          "017185",
+          "017145",
+          "017055",
+          "017065",
+          "017193",
+          "017077",
+          "017199",
+          "017165",
+          "017059",
+          "017181",
+          "017087",
+          "017151",
+          "017069",
+          "017003",
+          "017153",
+          "017127",
+          "018051",
+          "018125",
+          "018129",
+          "018163",
+          "018173",
+          "018147",
+          "021075",
+          "021105",
+          "021039",
+          "021007",
+          "021145",
+          "021083",
+          "021139",
+          "021157",
+          "021035",
+          "021055",
+          "021143",
+          "021221",
+          "021033",
+          "021225",
+          "021233",
+          "021107",
+          "021047",
+          "021101",
+          "021059",
+          "021149",
+          "021177",
+          "021219",
+          "029157",
+          "029017",
+          "029031",
+          "029223",
+          "029035",
+          "029181",
+          "029023",
+          "029207",
+          "029201",
+          "029133",
+          "029143"
+        ],
+        "UGC": [
+          "ILZ075",
+          "ILZ076",
+          "ILZ077",
+          "ILZ078",
+          "ILZ080",
+          "ILZ081",
+          "ILZ082",
+          "ILZ083",
+          "ILZ084",
+          "ILZ085",
+          "ILZ086",
+          "ILZ087",
+          "ILZ088",
+          "ILZ089",
+          "ILZ090",
+          "ILZ091",
+          "ILZ092",
+          "ILZ093",
+          "ILZ094",
+          "INZ081",
+          "INZ082",
+          "INZ085",
+          "INZ086",
+          "INZ087",
+          "INZ088",
+          "KYZ001",
+          "KYZ002",
+          "KYZ003",
+          "KYZ004",
+          "KYZ005",
+          "KYZ006",
+          "KYZ007",
+          "KYZ008",
+          "KYZ009",
+          "KYZ010",
+          "KYZ011",
+          "KYZ012",
+          "KYZ013",
+          "KYZ014",
+          "KYZ015",
+          "KYZ016",
+          "KYZ017",
+          "KYZ018",
+          "KYZ019",
+          "KYZ020",
+          "KYZ021",
+          "KYZ022",
+          "MOZ076",
+          "MOZ086",
+          "MOZ087",
+          "MOZ100",
+          "MOZ107",
+          "MOZ108",
+          "MOZ109",
+          "MOZ110",
+          "MOZ111",
+          "MOZ112",
+          "MOZ114"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.3451f92b39823b8f0f15551b8eed810fd502b67d.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 29 at 8:32AM CST by NWS Green Bay WI",
+      "summary": "Oneida; Lincoln; Langlade; Menominee; Shawano; Outagamie; Brown; Winnebago; Calumet: Surface observations and webcams continue to show patchy fog across much of central, north-central, and east central Wisconsin this morning, including the Fox Valley and Green Bay areas. With temperatures in the mid 20s freezing fog is possible and may create isolated icy spots. Slow improvement in conditions are expected over the next few hours. If you encounter dense fog while driving, be sure to use your low-beam headlights and maintain plenty of distance between your vehicle and other vehicles. Allow extra time to reach your destination, and drive at a speed that will allow you to safely maneuver your vehicle around any object or animal you unexpectedly encounter on the road.",
+      "observedAt": "2026-12-29T08:32:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055085",
+          "055069",
+          "055067",
+          "055078",
+          "055115",
+          "055087",
+          "055009",
+          "055139",
+          "055015"
+        ],
+        "UGC": [
+          "WIZ010",
+          "WIZ018",
+          "WIZ019",
+          "WIZ020",
+          "WIZ031",
+          "WIZ038",
+          "WIZ039",
+          "WIZ048",
+          "WIZ049"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.43ea0745e5e2adf266e3bbc289ca5fed1abee039.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 8:29AM CST until December 29 at 11:00AM CST by NWS Green Bay WI",
+      "summary": "Marathon; Wood; Portage: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Marathon, Portage, and Wood Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T08:29:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055073",
+          "055141",
+          "055097"
+        ],
+        "UGC": [
+          "WIZ030",
+          "WIZ035",
+          "WIZ036"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.43ea0745e5e2adf266e3bbc289ca5fed1abee039.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 8:29AM CST until December 29 at 11:00AM CST by NWS Green Bay WI",
+      "summary": "Waupaca; Waushara: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Waushara and Waupaca Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T08:29:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ037",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.a06658ea004de1354a11413279aaf3b255b7d615.002.1",
+      "sourceId": "nws-il",
+      "title": "Freezing Fog Advisory issued December 29 at 10:06AM CST until December 29 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Marshall; Woodford; Tazewell; McLean; Mason; Logan; De Witt; Piatt; Champaign; Vermilion; Cass; Menard; Scott; Morgan; Sangamon; Christian; Macon; Moultrie; Douglas; Shelby: * WHAT...Visibility as low as one-quarter mile in freezing fog. * WHERE...Portions of central, east central, and west central Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T10:06:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T11:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017123",
+          "017203",
+          "017179",
+          "017113",
+          "017125",
+          "017107",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017017",
+          "017129",
+          "017171",
+          "017137",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017173"
+        ],
+        "UGC": [
+          "ILZ030",
+          "ILZ031",
+          "ILZ037",
+          "ILZ038",
+          "ILZ041",
+          "ILZ042",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ047",
+          "ILZ048",
+          "ILZ049",
+          "ILZ050",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ061"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.1f04fabd6c73a08d8bbcb2ddf0531cc3014df3da.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 29 at 10:06AM CST by NWS Quad Cities IA IL",
+      "summary": "Delaware; Dubuque; Linn; Johnson; Muscatine; Scott; Jo Daviess; Stephenson; Carroll; Rock Island; Henry; Bureau; Mercer; Warren: ..Patchy Dense Fog Continues... Patchy dense fog, with visibilities less than a quarter mile along with near freezing temperatures may allow for some slick spots to develop where fog is particularly dense, especially on untreated surfaces and overpasses. Motorists should use extra caution if traveling this morning. Slow down, use low beam headlights, and leave extra distance ahead of you.",
+      "observedAt": "2026-12-29T10:06:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T11:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019055",
+          "019061",
+          "019113",
+          "019103",
+          "019139",
+          "019163",
+          "017085",
+          "017177",
+          "017015",
+          "017161",
+          "017073",
+          "017011",
+          "017131",
+          "017187"
+        ],
+        "UGC": [
+          "IAZ041",
+          "IAZ042",
+          "IAZ052",
+          "IAZ064",
+          "IAZ067",
+          "IAZ068",
+          "ILZ001",
+          "ILZ002",
+          "ILZ007",
+          "ILZ015",
+          "ILZ016",
+          "ILZ017",
+          "ILZ024",
+          "ILZ026"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.5f595edf782cd2459ce288c5f116747ba6c30181.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 29 at 9:55AM CST by NWS Lincoln IL",
+      "summary": "Knox; Stark; Peoria; Fulton: Patchy dense fog is being observerd across portions of west-central Illinois in the last couple of hours. Visibility may fall below one- quarter mile at times through this morning, leading to potentially hazardous travel conditions. Below freezing temperatures may result in slippery spots developing on untreated surfaces, bridges, and overpasses. Expect rapid changes in visibility over short distances, with visibility possibly even near zero at times. Be sure to slow down if you encounter dense fog. Use low beam headlights if driving, and leave plenty of distance between you and the vehicle ahead.",
+      "observedAt": "2026-12-29T09:55:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017095",
+          "017175",
+          "017143",
+          "017057"
+        ],
+        "UGC": [
+          "ILZ027",
+          "ILZ028",
+          "ILZ029",
+          "ILZ036"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.41fff2471f842d7693dc1ba92d2b1b48758c9c33.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 29 at 9:40AM CST until December 29 at 11:00AM CST by NWS Chicago IL",
+      "summary": "Livingston; Ford: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Livingston and Ford Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area this morning.",
+      "observedAt": "2026-12-29T09:40:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017105",
+          "017053"
+        ],
+        "UGC": [
+          "ILZ032",
+          "ILZ039"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.08628611e7a18e46fa84815754f9f1d2a5d3e741.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 9:58AM CST until December 29 at 12:00PM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Sauk; Columbia; Dodge; Iowa; Dane; Jefferson; Lafayette; Green; Rock: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of south central and southeast Wisconsin. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T09:58:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055111",
+          "055021",
+          "055027",
+          "055049",
+          "055025",
+          "055055",
+          "055065",
+          "055045",
+          "055105"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ056",
+          "WIZ057",
+          "WIZ058",
+          "WIZ062",
+          "WIZ063",
+          "WIZ064",
+          "WIZ067",
+          "WIZ068",
+          "WIZ069"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.08628611e7a18e46fa84815754f9f1d2a5d3e741.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 9:58AM CST until December 29 at 12:00PM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Waukesha; Walworth: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Walworth and Waukesha Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T09:58:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055133",
+          "055127"
+        ],
+        "UGC": [
+          "WIZ065",
+          "WIZ070"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.1a41c0c0aec68b25123de22e4bcfec24c7ba7909.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 9:54AM CST until December 29 at 12:00PM CST by NWS Twin Cities/Chanhassen MN",
+      "summary": "Chippewa; Eau Claire: * WHAT...Visibility as low as one quarter mile in dense fog. * WHERE...Chippewa and Eau Claire Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, the combination of dense fog and sub-freezing temperatures may result in slick spots on untreated surfaces.",
+      "observedAt": "2026-12-29T09:54:00-06:00",
+      "retrievedAt": "2026-12-29T16:23:57.410Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055017",
+          "055035"
+        ],
+        "UGC": [
+          "WIZ027",
+          "WIZ028"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.38bc33268cc1a19dcba3fb6e51da9c0de558afe5.001.1",
       "sourceId": "nws-il",
@@ -862,68 +1409,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8a8658a21e0051e8e9c5bc751a13580a703c7a48.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 29 at 8:07AM CST until December 29 at 11:00AM CST by NWS La Crosse WI",
-      "summary": "Crawford; Grant: * WHAT...Visibility 1/4 mile or less in dense fog. Moisture from this fog may result in some ice covered roads this morning. * WHERE...Crawford and Grant Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, moisture deposited by this fog could make untreated roads slippery.",
-      "observedAt": "2026-12-29T08:07:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055023",
-          "055043"
-        ],
-        "UGC": [
-          "WIZ054",
-          "WIZ061"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8a8658a21e0051e8e9c5bc751a13580a703c7a48.003.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 29 at 8:07AM CST until December 29 at 11:00AM CST by NWS La Crosse WI",
-      "summary": "Taylor; Clark; Jackson; Monroe; Juneau; Adams; Vernon; Richland: * WHAT...Visibility 1/4 mile or less in dense fog. Moisture from this fog may result in some ice covered roads this morning. * WHERE...Adams, Clark, Juneau, Taylor, Richland, Vernon, Jackson, and Monroe Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, moisture deposited by this fog could make untreated roads slippery.",
-      "observedAt": "2026-12-29T08:07:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055119",
-          "055019",
-          "055053",
-          "055081",
-          "055057",
-          "055001",
-          "055123",
-          "055103"
-        ],
-        "UGC": [
-          "WIZ017",
-          "WIZ029",
-          "WIZ034",
-          "WIZ042",
-          "WIZ043",
-          "WIZ044",
-          "WIZ053",
-          "WIZ055"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.714e06d05bea9ca97a67200e8ab92d39ed1883b2.001.1",
       "sourceId": "nws-wi",
       "title": "Dense Fog Advisory issued December 29 at 7:11AM CST until December 29 at 11:00AM CST by NWS Twin Cities/Chanhassen MN",
@@ -1034,143 +1519,6 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.588d017d96fec587877b30ea1479de03e57fd0a2.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 29 at 8:46AM CST by NWS Paducah KY",
-      "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid: There are areas of patchy dense fog around the Quad State this morning that may reduce visibility to a quarter of a mile or less at times. Be sure to slow down, use fog lights, and be cautious when encountering areas of dense fog. Conditions should improve by 11 AM CST.",
-      "observedAt": "2026-12-29T08:46:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017081",
-          "017191",
-          "017047",
-          "017185",
-          "017145",
-          "017055",
-          "017065",
-          "017193",
-          "017077",
-          "017199",
-          "017165",
-          "017059",
-          "017181",
-          "017087",
-          "017151",
-          "017069",
-          "017003",
-          "017153",
-          "017127",
-          "018051",
-          "018125",
-          "018129",
-          "018163",
-          "018173",
-          "018147",
-          "021075",
-          "021105",
-          "021039",
-          "021007",
-          "021145",
-          "021083",
-          "021139",
-          "021157",
-          "021035",
-          "021055",
-          "021143",
-          "021221",
-          "021033",
-          "021225",
-          "021233",
-          "021107",
-          "021047",
-          "021101",
-          "021059",
-          "021149",
-          "021177",
-          "021219",
-          "029157",
-          "029017",
-          "029031",
-          "029223",
-          "029035",
-          "029181",
-          "029023",
-          "029207",
-          "029201",
-          "029133",
-          "029143"
-        ],
-        "UGC": [
-          "ILZ075",
-          "ILZ076",
-          "ILZ077",
-          "ILZ078",
-          "ILZ080",
-          "ILZ081",
-          "ILZ082",
-          "ILZ083",
-          "ILZ084",
-          "ILZ085",
-          "ILZ086",
-          "ILZ087",
-          "ILZ088",
-          "ILZ089",
-          "ILZ090",
-          "ILZ091",
-          "ILZ092",
-          "ILZ093",
-          "ILZ094",
-          "INZ081",
-          "INZ082",
-          "INZ085",
-          "INZ086",
-          "INZ087",
-          "INZ088",
-          "KYZ001",
-          "KYZ002",
-          "KYZ003",
-          "KYZ004",
-          "KYZ005",
-          "KYZ006",
-          "KYZ007",
-          "KYZ008",
-          "KYZ009",
-          "KYZ010",
-          "KYZ011",
-          "KYZ012",
-          "KYZ013",
-          "KYZ014",
-          "KYZ015",
-          "KYZ016",
-          "KYZ017",
-          "KYZ018",
-          "KYZ019",
-          "KYZ020",
-          "KYZ021",
-          "KYZ022",
-          "MOZ076",
-          "MOZ086",
-          "MOZ087",
-          "MOZ100",
-          "MOZ107",
-          "MOZ108",
-          "MOZ109",
-          "MOZ110",
-          "MOZ111",
-          "MOZ112",
-          "MOZ114"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.3263c4ebceece779fba783d2221443dde80a3b11.002.1",
       "sourceId": "nws-wi",
       "title": "Dense Fog Advisory issued December 29 at 9:05AM CST until December 29 at 11:00AM CST by NWS Milwaukee/Sullivan WI",
@@ -1230,97 +1578,6 @@
         "UGC": [
           "WIZ058",
           "WIZ064"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.3451f92b39823b8f0f15551b8eed810fd502b67d.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued December 29 at 8:32AM CST by NWS Green Bay WI",
-      "summary": "Oneida; Lincoln; Langlade; Menominee; Shawano; Outagamie; Brown; Winnebago; Calumet: Surface observations and webcams continue to show patchy fog across much of central, north-central, and east central Wisconsin this morning, including the Fox Valley and Green Bay areas. With temperatures in the mid 20s freezing fog is possible and may create isolated icy spots. Slow improvement in conditions are expected over the next few hours. If you encounter dense fog while driving, be sure to use your low-beam headlights and maintain plenty of distance between your vehicle and other vehicles. Allow extra time to reach your destination, and drive at a speed that will allow you to safely maneuver your vehicle around any object or animal you unexpectedly encounter on the road.",
-      "observedAt": "2026-12-29T08:32:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055085",
-          "055069",
-          "055067",
-          "055078",
-          "055115",
-          "055087",
-          "055009",
-          "055139",
-          "055015"
-        ],
-        "UGC": [
-          "WIZ010",
-          "WIZ018",
-          "WIZ019",
-          "WIZ020",
-          "WIZ031",
-          "WIZ038",
-          "WIZ039",
-          "WIZ048",
-          "WIZ049"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.43ea0745e5e2adf266e3bbc289ca5fed1abee039.002.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 29 at 8:29AM CST until December 29 at 11:00AM CST by NWS Green Bay WI",
-      "summary": "Marathon; Wood; Portage: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Marathon, Portage, and Wood Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-29T08:29:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055073",
-          "055141",
-          "055097"
-        ],
-        "UGC": [
-          "WIZ030",
-          "WIZ035",
-          "WIZ036"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.43ea0745e5e2adf266e3bbc289ca5fed1abee039.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 29 at 8:29AM CST until December 29 at 11:00AM CST by NWS Green Bay WI",
-      "summary": "Waupaca; Waushara: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Waushara and Waupaca Counties. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-29T08:29:00-06:00",
-      "retrievedAt": "2026-12-29T15:23:02.890Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T11:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055135",
-          "055137"
-        ],
-        "UGC": [
-          "WIZ037",
-          "WIZ045"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -36563,345 +36820,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/06/2026-20427/design-and-safety-considerations-for-clinical-trials-involving-ibogaine-drug-products-request-for",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20425",
-      "sourceId": "federal-register",
-      "title": "Notice of OFAC Sanctions Action",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons are blocked, and U.S. persons are generally prohibited from engaging in transactions with them.",
-      "observedAt": "2026-10-06",
-      "retrievedAt": "2026-10-08T22:09:23.167Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/06/2026-20425/notice-of-ofac-sanctions-action",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "bls-paperboard-api:WPU0914:2026-08",
-      "sourceId": "bls-paperboard-api",
-      "title": "Paperboard · 2026-08",
-      "summary": "United States: 373.349 index, 1982=100. index level; not a transaction price; NSA. Reference period 2026-08; company applicability requires review.",
-      "observedAt": null,
-      "retrievedAt": "2026-10-08T22:09:23.167Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Packaging",
-      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/WPU0914",
-      "measurement": {
-        "id": "WPU0914:2026-08",
-        "label": "Paperboard",
-        "seriesCode": "WPU0914",
-        "referencePeriod": "2026-08",
-        "unit": "index, 1982=100",
-        "value": 373.349,
-        "comparison": "index level; not a transaction price",
-        "seasonalAdjustment": "NSA",
-        "geography": "United States",
-        "preliminary": true,
-        "history": [
-          {
-            "period": "2026-08",
-            "value": 373.349,
-            "preliminary": true
-          },
-          {
-            "period": "2026-07",
-            "value": 365.103,
-            "preliminary": true
-          },
-          {
-            "period": "2026-06",
-            "value": 361.011,
-            "preliminary": true
-          },
-          {
-            "period": "2026-05",
-            "value": 360.182,
-            "preliminary": true
-          },
-          {
-            "period": "2026-04",
-            "value": 353.107,
-            "preliminary": false
-          },
-          {
-            "period": "2026-03",
-            "value": 353.904,
-            "preliminary": false
-          },
-          {
-            "period": "2026-02",
-            "value": 354.541,
-            "preliminary": false
-          },
-          {
-            "period": "2026-01",
-            "value": 356.681,
-            "preliminary": false
-          },
-          {
-            "period": "2025-12",
-            "value": 356.438,
-            "preliminary": false
-          },
-          {
-            "period": "2025-11",
-            "value": 356.324,
-            "preliminary": false
-          },
-          {
-            "period": "2025-10",
-            "value": 357.05,
-            "preliminary": false
-          },
-          {
-            "period": "2025-09",
-            "value": 354.549,
-            "preliminary": false
-          },
-          {
-            "period": "2025-08",
-            "value": 355.341,
-            "preliminary": false
-          },
-          {
-            "period": "2025-07",
-            "value": 355.658,
-            "preliminary": false
-          },
-          {
-            "period": "2025-06",
-            "value": 358.893,
-            "preliminary": false
-          },
-          {
-            "period": "2025-05",
-            "value": 353.878,
-            "preliminary": false
-          },
-          {
-            "period": "2025-04",
-            "value": 352.675,
-            "preliminary": false
-          },
-          {
-            "period": "2025-03",
-            "value": 348.748,
-            "preliminary": false
-          },
-          {
-            "period": "2025-02",
-            "value": 346.547,
-            "preliminary": false
-          },
-          {
-            "period": "2025-01",
-            "value": 346.383,
-            "preliminary": false
-          },
-          {
-            "period": "2024-12",
-            "value": 343.626,
-            "preliminary": false
-          },
-          {
-            "period": "2024-11",
-            "value": 343.856,
-            "preliminary": false
-          },
-          {
-            "period": "2024-10",
-            "value": 343.106,
-            "preliminary": false
-          },
-          {
-            "period": "2024-09",
-            "value": 340.929,
-            "preliminary": false
-          },
-          {
-            "period": "2024-08",
-            "value": 339.666,
-            "preliminary": false
-          },
-          {
-            "period": "2024-07",
-            "value": 334.017,
-            "preliminary": false
-          },
-          {
-            "period": "2024-06",
-            "value": 332.43,
-            "preliminary": false
-          },
-          {
-            "period": "2024-05",
-            "value": 330.954,
-            "preliminary": false
-          },
-          {
-            "period": "2024-04",
-            "value": 329.951,
-            "preliminary": false
-          },
-          {
-            "period": "2024-03",
-            "value": 328.448,
-            "preliminary": false
-          },
-          {
-            "period": "2024-02",
-            "value": 327.928,
-            "preliminary": false
-          },
-          {
-            "period": "2024-01",
-            "value": 328.547,
-            "preliminary": false
-          }
-        ]
-      },
-      "dateType": "Reference period is in the measurement; publication date not inferred",
-      "scope": "Public benchmark, not a Watershed price, volume, contract or operational fact."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.0d81ba6c7d75b40e27e0b70470217fafa28a102b.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued October 8 at 12:52AM CDT by NWS Paducah KY",
-      "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Hardin; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Crittenden; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd: Drier air will filter into the region today, with minimum relative humidity values falling into the 15 to 20 percent range across portions of southern Illinois along and north of Route 13, southwest Indiana, and the Pennyrile region of west Kentucky. Winds will be light out of the east-northeast, generally 5 mph or less. If you are planning outdoor burning today, use extra caution.",
-      "observedAt": "2026-10-08T00:52:00-05:00",
-      "retrievedAt": "2026-10-08T16:34:59.924Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-08T17:00:00-05:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017081",
-          "017191",
-          "017047",
-          "017185",
-          "017145",
-          "017055",
-          "017065",
-          "017193",
-          "017077",
-          "017199",
-          "017165",
-          "017059",
-          "017069",
-          "018051",
-          "018125",
-          "018129",
-          "018163",
-          "018173",
-          "018147",
-          "021055",
-          "021033",
-          "021225",
-          "021233",
-          "021107",
-          "021047",
-          "021101",
-          "021059",
-          "021149",
-          "021177",
-          "021219"
-        ],
-        "UGC": [
-          "ILZ075",
-          "ILZ076",
-          "ILZ077",
-          "ILZ078",
-          "ILZ080",
-          "ILZ081",
-          "ILZ082",
-          "ILZ083",
-          "ILZ084",
-          "ILZ085",
-          "ILZ086",
-          "ILZ087",
-          "ILZ091",
-          "INZ081",
-          "INZ082",
-          "INZ085",
-          "INZ086",
-          "INZ087",
-          "INZ088",
-          "KYZ010",
-          "KYZ013",
-          "KYZ014",
-          "KYZ015",
-          "KYZ016",
-          "KYZ017",
-          "KYZ018",
-          "KYZ019",
-          "KYZ020",
-          "KYZ021",
-          "KYZ022"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-20075",
-      "sourceId": "federal-register",
-      "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Flushing and Storage Solution for Vascular Autografts at Room Temperature",
-      "summary": "The Food and Drug Administration (FDA) is classifying the flushing and storage solution for vascular autografts at room temperature into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the flushing and storage solution for vascular autografts at room temperature. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-      "observedAt": "2026-09-30",
-      "retrievedAt": "2026-10-07T21:20:51.310Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/30/2026-20075/medical-devices-gastroenterology-urology-devices-classification-of-the-flushing-and-storage-solution",
-      "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-20053",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Renewable Fuel Standard (RFS) Program: Standards for 2023-2025 and Other Changes (Renewal)",
-      "summary": "The Environmental Protection Agency (EPA) has submitted an information collection request (ICR), Renewable Fuel Standard (RFS) Program: Standards for 2023-2025 and Other Changes (EPA ICR Number 2722.03, OMB Control Number 2060-0749), to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act. This is a proposed extension of the ICR, which is currently approved through September 30, 2026. This notice allows for an additional 30 days for public comments.",
-      "observedAt": "2026-09-30",
-      "retrievedAt": "2026-10-07T21:20:51.310Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/30/2026-20053/agency-information-collection-activities-proposed-information-collection-request-comment-request",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20046",
-      "sourceId": "federal-register",
-      "title": "Commercial Driver's License Standards: Application for Exemption; Agri-Tech Aviation",
-      "summary": "FMCSA announces its decision to deny the application from Agri-Tech Aviation requesting an exemption to allow its commercial learner's permit (CLP) holders who have passed the commercial driver's license (CDL) skills test but not yet obtained a CDL license to drive its commercial motor vehicles (CMV) without being accompanied by a CDL holder in the passenger seat. FMCSA analyzed the application and public comments and determined there is insufficient basis to conclude the exemption would likely achieve a level of safety that is equivalent to, or greater than, the level that would be achieved absent such exemption.",
-      "observedAt": "2026-09-30",
-      "retrievedAt": "2026-10-07T21:20:51.310Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/30/2026-20046/commercial-drivers-license-standards-application-for-exemption-agri-tech-aviation",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20142",
-      "sourceId": "federal-register",
-      "title": "Advisory Committee; Antimicrobial Drugs Advisory Committee; Renewal",
-      "summary": "The Food and Drug Administration (FDA) is announcing the renewal of the Antimicrobial Drugs Advisory Committee by the Commissioner of Food and Drugs (the Commissioner). The Commissioner has determined that it is in the public interest to renew the Antimicrobial Drugs Advisory Committee for an additional 2 years beyond the charter expiration date. The new charter will be in effect until the October 7, 2028, expiration date.",
-      "observedAt": "2026-10-01",
-      "retrievedAt": "2026-10-07T21:20:51.310Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/01/2026-20142/advisory-committee-antimicrobial-drugs-advisory-committee-renewal",
-      "ruleStage": "Notice"
     }
   ],
-  "attempted": 12,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-29T15:23:02.890Z",
+  "collectedAt": "2026-12-29T16:23:57.410Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118808,7 +118731,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T15:23:14.669Z",
+      "asOf": "2026-12-29T16:23:57.707Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
