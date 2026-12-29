@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T02:38:33.632Z",
-      "hash": "61ea096f8e7163b1ee14c76db7ed49f6d3a030b4d3b8ec755b1ccbf50001a23f",
-      "etag": "W/\"bcaff5536160e3f1fea2487adbc4b524\"",
+      "fetchedAt": "2026-12-29T04:33:45.193Z",
+      "hash": "a9f7ebe91be77d7c7cff47cdd089641f5eab9ffc32beefd3e41a39a495cbd902",
+      "etag": "W/\"a71169b68dbccbb42f007aedbc6e5d65\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T02:38:33.632Z",
-      "hash": "13fbe9d0576aa37d024aa918f456cffc5888a556ccb46d2a7092d18e8f622f5c",
-      "etag": "W/\"93d3bb3d7684edcb53675d6a90de2fc5\"",
+      "fetchedAt": "2026-12-29T04:33:45.193Z",
+      "hash": "78d2e7881bb63b8689ec7242d2ac8c3cc65e3d2432a4f0193f8c672f074d49c8",
+      "etag": "W/\"299290a4dc35223fa7efedbc9ad1b513\"",
       "count": 0,
       "changed": true
     },
@@ -554,8 +554,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-29T00:47:38.212Z",
-      "hash": "b6f561092c4117c68d27caa6ef82b10c2fa44533c46c3e9634d32c17cdf57f73",
+      "fetchedAt": "2026-12-29T04:33:45.193Z",
+      "hash": "7dad837fb17a259161fc51d8c9bb5fc9cf5edc2de36dbdde0d87655b3e5a9407",
       "etag": null,
       "count": 1,
       "changed": true
@@ -649,7 +649,7 @@
       "title": "Freezing Fog Advisory issued December 28 at 8:33PM CST until December 29 at 9:00AM CST by NWS Lincoln IL",
       "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham: * WHAT...Visibility one quarter mile or less in freezing fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From midnight tonight to 9 AM CST Tuesday. * IMPACTS...Low visibility could make driving conditions hazardous, especially during the Tuesday morning commute. * ADDITIONAL DETAILS...Below freezing temperatures in dense fog will result in slipper spots, especially on bridges, elevated and untreated surfaces.",
       "observedAt": "2026-12-28T20:33:00-06:00",
-      "retrievedAt": "2026-12-29T02:38:33.632Z",
+      "retrievedAt": "2026-12-29T04:33:45.193Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -697,6 +697,19 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-29T04:33:45.193Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "miso:page-change",
@@ -1516,19 +1529,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-29T00:47:38.212Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "fda-alerts:page-change",
@@ -36301,9 +36301,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-29T03:32:25.752Z",
+  "collectedAt": "2026-12-29T04:33:45.193Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118210,7 +118210,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T03:32:25.754Z",
+      "asOf": "2026-12-29T04:33:45.579Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
