@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T00:47:38.212Z",
-      "hash": "a3037a7a7f2513534620e1b19bf381640738c55d6c729dc8c2edd3c01bb15573",
-      "etag": "W/\"e5aa2a7737b5d093e2e1a807e11a9e27\"",
-      "count": 0,
+      "fetchedAt": "2026-12-29T02:38:33.632Z",
+      "hash": "61ea096f8e7163b1ee14c76db7ed49f6d3a030b4d3b8ec755b1ccbf50001a23f",
+      "etag": "W/\"bcaff5536160e3f1fea2487adbc4b524\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T00:47:38.212Z",
-      "hash": "bb116eeb19da226e7ac018ea535482951e66d863e6a11464bccd11e485cc1d35",
-      "etag": "W/\"3f858890405f057d5a04462a7b4bdc59\"",
+      "fetchedAt": "2026-12-29T02:38:33.632Z",
+      "hash": "13fbe9d0576aa37d024aa918f456cffc5888a556ccb46d2a7092d18e8f622f5c",
+      "etag": "W/\"93d3bb3d7684edcb53675d6a90de2fc5\"",
       "count": 0,
       "changed": true
     },
@@ -643,6 +643,61 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.22c065ea662587a185ee99bf676f8958f4db7271.001.1",
+      "sourceId": "nws-il",
+      "title": "Freezing Fog Advisory issued December 28 at 8:33PM CST until December 29 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham: * WHAT...Visibility one quarter mile or less in freezing fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From midnight tonight to 9 AM CST Tuesday. * IMPACTS...Low visibility could make driving conditions hazardous, especially during the Tuesday morning commute. * ADDITIONAL DETAILS...Below freezing temperatures in dense fog will result in slipper spots, especially on bridges, elevated and untreated surfaces.",
+      "observedAt": "2026-12-28T20:33:00-06:00",
+      "retrievedAt": "2026-12-29T02:38:33.632Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T04:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017107",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ042",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -36244,24 +36299,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "federal-register:2026-19704",
-      "sourceId": "federal-register",
-      "title": "Robotically-Assisted Surgical Devices-Premarket Submissions; Draft Guidance for Industry and Food and Drug Administration Staff; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of the draft guidance titled \"Robotically-Assisted Surgical Devices--Premarket Submissions.\" This draft guidance provides draft recommendations for premarket submissions for robotically- assisted surgical devices (RASDs). This draft guidance is not final nor is it for implementation at this time.",
-      "observedAt": "2026-09-25",
-      "retrievedAt": "2026-10-05T18:32:52.678Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/09/25/2026-19704/robotically-assisted-surgical-devices-premarket-submissions-draft-guidance-for-industry-and-food-and",
-      "ruleStage": "Notice"
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-29T01:33:23.707Z",
+  "collectedAt": "2026-12-29T02:38:33.632Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118168,7 +118210,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T01:33:35.149Z",
+      "asOf": "2026-12-29T02:38:33.979Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
