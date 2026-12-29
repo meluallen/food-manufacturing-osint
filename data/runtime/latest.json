@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T08:25:32.054Z",
-      "hash": "90bffdef46a38a4bde19a88a36ac639c9bb8a38aab096620f51d7eb388a795cb",
-      "etag": "W/\"05a6ddb8ecf5132c2afc4b741b78dc48\"",
-      "count": 1,
+      "fetchedAt": "2026-12-29T10:22:38.575Z",
+      "hash": "b4baaaf828039aad867b3fe75faa8d7b395e299336350e0bf607e3f349323172",
+      "etag": "W/\"8d72bc2839c5cd3b560d1e455e2644c2\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T08:25:32.054Z",
-      "hash": "b9495ba99e0445141973783987d155c0d218e9c592abf74e018c89214ea48d8f",
-      "etag": "W/\"4043ce2b8f5bb103f2800fd9844e13bb\"",
-      "count": 1,
+      "fetchedAt": "2026-12-29T10:22:38.575Z",
+      "hash": "0666766c7a169f2a7342804eae8c435998fb2b1fc994902b8484ca3f5cce2903",
+      "etag": "W/\"0008db9d46b081d533474ba013c67052\"",
+      "count": 3,
       "changed": true
     },
     {
@@ -642,6 +642,193 @@
   ],
   "candidates": [
     {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.bf5f642fedfcb70e03474f5131e1dc1530c2cc8e.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 2:16AM CST until December 29 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Sauk; Columbia; Iowa; Dane: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Columbia, Dane, Green Lake, Iowa, Marquette, and Sauk Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces. Use caution while traveling.",
+      "observedAt": "2026-12-29T02:16:00-06:00",
+      "retrievedAt": "2026-12-29T10:22:38.575Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055111",
+          "055021",
+          "055049",
+          "055025"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ056",
+          "WIZ057",
+          "WIZ062",
+          "WIZ063"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.13947bc2bcfa7b08dc4c8486f966b3f493a9a297.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 29 at 3:45AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Benton: Areas of freezing fog, mainly impacting southern portions of Iroquois, Ford, and Benton counties, will continue this morning. With temperatures in the 20s, some slick spots may develop, particularly on untreated surfaces, overpasses, and bridge decks. Motorists should use extra caution if traveling this morning. Slow down, use low beam headlights, and leave extra distance ahead of you.",
+      "observedAt": "2026-12-29T03:45:00-06:00",
+      "retrievedAt": "2026-12-29T10:22:38.575Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018007"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ019"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.a096ed25c6aae6ef8d38754b61d01ae11ebbbded.001.1",
+      "sourceId": "nws-il",
+      "title": "Freezing Fog Advisory issued December 29 at 3:28AM CST until December 29 at 9:00AM CST by NWS Lincoln IL",
+      "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham: * WHAT...Visibility restricted to one quarter mile or less at times in freezing fog. * WHERE...Portions of central, east central and southeast Illinois. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Below freezing temperatures in dense fog will result in slippery spots especially on bridges, elevated and untreated surfaces.",
+      "observedAt": "2026-12-29T03:28:00-06:00",
+      "retrievedAt": "2026-12-29T10:22:38.575Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017113",
+          "017107",
+          "017039",
+          "017147",
+          "017019",
+          "017183",
+          "017167",
+          "017021",
+          "017115",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049"
+        ],
+        "UGC": [
+          "ILZ038",
+          "ILZ042",
+          "ILZ043",
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ051",
+          "ILZ052",
+          "ILZ053",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.b0dfcadeca026acc1f81efae458f3b84db6c0b61.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 29 at 2:44AM CST by NWS Green Bay WI",
+      "summary": "Lincoln; Langlade; Menominee; Marathon; Shawano; Wood; Portage; Waupaca; Waushara: Early this morning, surface observations and webcams indicate there are patchy areas of dense fog over parts of central Wisconsin. With temperatures in the mid 20s freezing fog is possible and may create isolated icy spots. If you encounter dense fog while driving, be sure to use your low-beam headlights and maintain plenty of distance between your vehicle and other vehicles. Allow extra time to reach your destination, and drive at a speed that will allow you to safely maneuver your vehicle around any object or animal you unexpectedly encounter on the road.",
+      "observedAt": "2026-12-29T02:44:00-06:00",
+      "retrievedAt": "2026-12-29T10:22:38.575Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055069",
+          "055067",
+          "055078",
+          "055073",
+          "055115",
+          "055141",
+          "055097",
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ018",
+          "WIZ019",
+          "WIZ020",
+          "WIZ030",
+          "WIZ031",
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.63270c7ef27ff3f5783da44b0045da963242f722.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 29 at 2:40AM CST by NWS La Crosse WI",
+      "summary": "Taylor; Clark; Jackson; Monroe; Juneau; Adams: In central and north-central Wisconsin, patchy to areas of freezing fog has developed. This fog is reducing visibilities to a quarter mile or less in some locations. With temperatures below freezing, the moisture deposited by this fog may cause untreated roads become slippery. If driving this morning, slow down and allow extra distance for stopping.",
+      "observedAt": "2026-12-29T02:40:00-06:00",
+      "retrievedAt": "2026-12-29T10:22:38.575Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055119",
+          "055019",
+          "055053",
+          "055081",
+          "055057",
+          "055001"
+        ],
+        "UGC": [
+          "WIZ017",
+          "WIZ029",
+          "WIZ034",
+          "WIZ042",
+          "WIZ043",
+          "WIZ044"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.22c065ea662587a185ee99bf676f8958f4db7271.001.1",
       "sourceId": "nws-il",
       "title": "Freezing Fog Advisory issued December 28 at 8:33PM CST until December 29 at 9:00AM CST by NWS Lincoln IL",
@@ -747,39 +934,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.bf5f642fedfcb70e03474f5131e1dc1530c2cc8e.001.1",
-      "sourceId": "nws-wi",
-      "title": "Dense Fog Advisory issued December 29 at 2:16AM CST until December 29 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
-      "summary": "Marquette; Green Lake; Sauk; Columbia; Iowa; Dane: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Columbia, Dane, Green Lake, Iowa, Marquette, and Sauk Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces. Use caution while traveling.",
-      "observedAt": "2026-12-29T02:16:00-06:00",
-      "retrievedAt": "2026-12-29T08:25:32.054Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055077",
-          "055047",
-          "055111",
-          "055021",
-          "055049",
-          "055025"
-        ],
-        "UGC": [
-          "WIZ046",
-          "WIZ047",
-          "WIZ056",
-          "WIZ057",
-          "WIZ062",
-          "WIZ063"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "cisa-ics:page-change",
@@ -36209,109 +36363,11 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-08-22",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.b09e8676722411d81252a601880786a997676f06.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 5 at 11:32PM CDT until October 7 at 1:00PM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning is extended for the following rivers in Illinois...Missouri... Mississippi River at Louisiana. ...The Flood Warning is cancelled for the following rivers in Illinois...Missouri... Mississippi River at Clarksville. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...Until Wednesday afternoon. * ADDITIONAL DETAILS... - At 11:00 PM CDT Monday the stage was 15.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 11:00 PM CDT Monday was 15.3 feet. - Forecast...The river is expected to rise to a crest of 15.1 feet just after midnight tonight. It will then fall below flood stage tomorrow morning. - Flood stage is ",
-      "observedAt": "2026-10-05T23:32:00-05:00",
-      "retrievedAt": "2026-10-06T07:37:18.901Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-07T11:45:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.893fa8ad0b52ce51fce01d05dae273b8d8961db5.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 5 at 7:56PM CDT until October 7 at 1:00PM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...Observed flooding changed from Minor to Moderate severity for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until Wednesday afternoon. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 7:30 PM CDT Monday the stage was 7.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:30 PM CDT Monday was 7.3 feet. - Forecast...The river is expected to fall below flood stage Wednesday morning and continue falling through the rest of the week. - Flood stage is 7.0 feet. - Flood History...This crest compares to",
-      "observedAt": "2026-10-05T19:56:00-05:00",
-      "retrievedAt": "2026-10-06T07:37:18.901Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-06T14:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.4c60c77291886e4de9a704e959e0f7f1f5ce3a44.002.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 5 at 10:51AM CDT until October 7 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Pike, IL; Pike, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Louisiana. * WHEN...Until late Tuesday night. * IMPACTS...At 15.0 feet, The first quarter mile of Edison Avenue beyond the railroad tracks begins flooding near this height. * ADDITIONAL DETAILS... - At 10:30 AM CDT Monday the stage was 15.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM CDT Monday was 15.3 feet. - Forecast...The river is expected to fall b",
-      "observedAt": "2026-10-05T10:51:00-05:00",
-      "retrievedAt": "2026-10-06T00:51:08.614Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-06T23:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017149",
-          "029163"
-        ],
-        "UGC": [
-          "ILC149",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.4c60c77291886e4de9a704e959e0f7f1f5ce3a44.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 5 at 10:51AM CDT until October 7 at 1:00AM CDT by NWS St Louis MO",
-      "summary": "Calhoun, IL; Pike, MO: ...The Flood Warning is extended for the following rivers in Missouri...Illinois... Mississippi River at Clarksville. ...The Flood Warning continues for the following rivers in Missouri...Illinois... Mississippi River at Louisiana. River forecasts are based on observed precipitation and forecast precipitation for the next 48 hours. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Mississippi River at Clarksville. * WHEN...Until late Tuesday night. * IMPACTS...At 25.3 feet, The road to Port Marmac, a riverside community of about 13 homes just south of Clarksville, begins flooding. * ADDITIONAL DETAILS... - At 10:30 AM CDT Monday the stage was 25.2 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM CDT Monday was 25.2 feet. - Forecast...The river is expec",
-      "observedAt": "2026-10-05T10:51:00-05:00",
-      "retrievedAt": "2026-10-06T00:51:08.614Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-06T23:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017013",
-          "029163"
-        ],
-        "UGC": [
-          "ILC013",
-          "MOC163"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-29T09:23:49.295Z",
+  "collectedAt": "2026-12-29T10:22:38.575Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118218,7 +118274,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T09:23:49.296Z",
+      "asOf": "2026-12-29T10:22:38.861Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
