@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T22:22:08.093Z",
-      "hash": "57c8bc27016fe70a9cc9ab90495bce378c4bad38fb5119c931a7bde506b3f3c2",
-      "etag": "W/\"04b78bf287a77a9917a07a6d2b4a1700\"",
+      "fetchedAt": "2026-12-29T23:22:11.889Z",
+      "hash": "aa5a7c182122448442f69a93970d58e9534b440241aacd21865a1d3109a30174",
+      "etag": "W/\"089f1dcd73ee5890edf2a3c48287e97a\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T22:22:08.093Z",
-      "hash": "e22c937ec253508e30a1712f06fbb9f0d52799fd4cf9e220b0977cf25da1a8d8",
-      "etag": "W/\"7628566a16890cbb100a4d07efb7dfb4\"",
-      "count": 1,
+      "fetchedAt": "2026-12-29T23:22:11.889Z",
+      "hash": "32f23378faae01ca20658ea2886303e56e9fac35cc7b03f6ca01265d40d89353",
+      "etag": "W/\"e895117fc2fbeeec829262aea4861a12\"",
+      "count": 3,
       "changed": true
     },
     {
@@ -641,6 +641,138 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.0344c6ffda03609f56cdefcfd97ff74c7fb16261.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 29 at 3:51PM CST by NWS Green Bay WI",
+      "summary": "Menominee; Northern Oconto County; Door; Shawano; Outagamie; Brown; Kewaunee; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: Areas of fog are being observed over much of northeast and east- central Wisconsin. Visibility for many areas has improved to around 1 mile, but there are still pockets of visibility down to one-quarter mile at times. By later this evening, dense fog is expected to become more widespread again. Road temperatures that are well above freezing right now will be falling as well, so slippery spots may form on untreated roads where dense fog occurs. If traveling this evening, be prepared for rapidly changing visibility. Use the low-beam setting on headlights, and increase following distance.",
+      "observedAt": "2026-12-29T15:51:00-06:00",
+      "retrievedAt": "2026-12-29T23:22:11.889Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T19:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055078",
+          "055083",
+          "055029",
+          "055115",
+          "055087",
+          "055009",
+          "055061",
+          "055139",
+          "055015",
+          "055071",
+          "055075"
+        ],
+        "UGC": [
+          "WIZ020",
+          "WIZ021",
+          "WIZ022",
+          "WIZ031",
+          "WIZ038",
+          "WIZ039",
+          "WIZ040",
+          "WIZ048",
+          "WIZ049",
+          "WIZ050",
+          "WIZ073",
+          "WIZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4246365584777a0db18c5b833cae6f02e386a51c.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 4:43PM CST until December 30 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Vilas; Oneida; Forest; Florence; Lincoln; Langlade; Marathon; Wood; Portage: * WHAT...Visibility one quarter mile or less in dense fog. Moisture from the fog will freeze on untreated roads and sidewalks. * WHERE...Marathon, Portage, Wood, Langlade, Lincoln, Oneida, Vilas, Florence, and Forest Counties. * WHEN...From 9 PM this evening to noon CST Wednesday. * IMPACTS...Low visibility and slippery roads could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T16:43:00-06:00",
+      "retrievedAt": "2026-12-29T23:22:11.889Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-30T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055125",
+          "055085",
+          "055041",
+          "055037",
+          "055069",
+          "055067",
+          "055073",
+          "055141",
+          "055097"
+        ],
+        "UGC": [
+          "WIZ005",
+          "WIZ010",
+          "WIZ011",
+          "WIZ012",
+          "WIZ018",
+          "WIZ019",
+          "WIZ030",
+          "WIZ035",
+          "WIZ036"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4246365584777a0db18c5b833cae6f02e386a51c.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 4:43PM CST until December 30 at 12:00PM CST by NWS Green Bay WI",
+      "summary": "Northern Marinette County; Menominee; Northern Oconto County; Door; Shawano; Waupaca; Outagamie; Brown; Kewaunee; Waushara; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: * WHAT...Visibility one quarter mile or less in dense fog. Moisture from the fog will freeze on untreated roads and sidewalks. * WHERE...Portions of central, east central, and northeast Wisconsin. * WHEN...Until noon CST Wednesday. * IMPACTS...Low visibility and slippery roads could make driving conditions hazardous.",
+      "observedAt": "2026-12-29T16:43:00-06:00",
+      "retrievedAt": "2026-12-29T23:22:11.889Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-30T00:45:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055075",
+          "055078",
+          "055083",
+          "055029",
+          "055115",
+          "055135",
+          "055087",
+          "055009",
+          "055061",
+          "055137",
+          "055139",
+          "055015",
+          "055071"
+        ],
+        "UGC": [
+          "WIZ013",
+          "WIZ020",
+          "WIZ021",
+          "WIZ022",
+          "WIZ031",
+          "WIZ037",
+          "WIZ038",
+          "WIZ039",
+          "WIZ040",
+          "WIZ045",
+          "WIZ048",
+          "WIZ049",
+          "WIZ050",
+          "WIZ073",
+          "WIZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "miso:page-change",
       "sourceId": "miso",
@@ -2359,50 +2491,6 @@
       "dateType": "FDA enforcement report date",
       "recallInitiationDate": "2026-10-30",
       "scope": "Industry recall; report date is not recall initiation. No Watershed product/customer relationship asserted."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.0344c6ffda03609f56cdefcfd97ff74c7fb16261.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued December 29 at 3:51PM CST by NWS Green Bay WI",
-      "summary": "Menominee; Northern Oconto County; Door; Shawano; Outagamie; Brown; Kewaunee; Winnebago; Calumet; Manitowoc; Southern Marinette County; Southern Oconto County: Areas of fog are being observed over much of northeast and east- central Wisconsin. Visibility for many areas has improved to around 1 mile, but there are still pockets of visibility down to one-quarter mile at times. By later this evening, dense fog is expected to become more widespread again. Road temperatures that are well above freezing right now will be falling as well, so slippery spots may form on untreated roads where dense fog occurs. If traveling this evening, be prepared for rapidly changing visibility. Use the low-beam setting on headlights, and increase following distance.",
-      "observedAt": "2026-12-29T15:51:00-06:00",
-      "retrievedAt": "2026-12-29T22:22:08.093Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T19:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055078",
-          "055083",
-          "055029",
-          "055115",
-          "055087",
-          "055009",
-          "055061",
-          "055139",
-          "055015",
-          "055071",
-          "055075"
-        ],
-        "UGC": [
-          "WIZ020",
-          "WIZ021",
-          "WIZ022",
-          "WIZ031",
-          "WIZ038",
-          "WIZ039",
-          "WIZ040",
-          "WIZ048",
-          "WIZ049",
-          "WIZ050",
-          "WIZ073",
-          "WIZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.8b9d56ae6ddd4d85da3c1ca531c7e8a018751d52.001.1",
@@ -36943,37 +37031,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/02/2026-20251/big-cypress-national-preserve-off-road-motor-vehicles",
       "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "federal-register:2026-20237",
-      "sourceId": "federal-register",
-      "title": "Submission for OMB Review; Comment Request",
-      "summary": "Notice",
-      "observedAt": "2026-10-02",
-      "retrievedAt": "2026-10-08T22:09:23.167Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/02/2026-20237/submission-for-omb-review-comment-request",
-      "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20219",
-      "sourceId": "federal-register",
-      "title": "Phosphatidylcholine in Pesticide Formulations; Exemption From the Requirement for a Tolerance",
-      "summary": "This regulation establishes an exemption from the requirement of a tolerance for residues of phosphatidylcholine (CAS Reg. No. 97281- 47-5) when used as an inert ingredient (adjuvant/carrier) in pesticide contraceptive formulations applied to cervid, porcine, raccoon, and bovine. Compliance Services International on behalf of SpayVac-for- Wildlife, Inc., submitted a petition to EPA under the Federal Food, Drug, and Cosmetic Act (FFDCA), requesting establishment of an exemption from the requirement of a tolerance. This regulation eliminates the need to establish a maximum permissible level for residues of phosphatidylcholine, when used in accordance with the terms of that exemption.",
-      "observedAt": "2026-10-02",
-      "retrievedAt": "2026-10-08T22:09:23.167Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/02/2026-20219/phosphatidylcholine-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance",
-      "ruleStage": "Rule"
     }
   ],
-  "attempted": 12,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-29T22:22:08.093Z",
+  "collectedAt": "2026-12-29T23:22:11.889Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118880,7 +118942,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T22:22:17.750Z",
+      "asOf": "2026-12-29T23:22:12.232Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
