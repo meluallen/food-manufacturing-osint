@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T18:26:26.427Z",
-      "hash": "64028237dae212bab71677a1b98ec6b501a5fb76877a55e91bf738b1fefe1b87",
-      "etag": "W/\"f8188de92c8df38d68fc843ed5f71a45\"",
+      "fetchedAt": "2026-12-29T20:22:54.180Z",
+      "hash": "33851cf1d7b2ef476c0c095fdcfea5e2091c94a9875e4426f929946d7a6233b3",
+      "etag": "W/\"3cfaa159247ace3b919c7ec0afbff2f3\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T18:26:26.427Z",
-      "hash": "8a9cb39b08e79711337d3de744be5967c2df72468e168184a6665ef3d7b1efba",
-      "etag": "W/\"da38361eb9c2c78e12dcfd0a0a225f0b\"",
-      "count": 5,
+      "fetchedAt": "2026-12-29T20:22:54.180Z",
+      "hash": "bced49297c94eef0cf5b3bdd26d7aa0b48ee2ce37da183d7145094903fa80267",
+      "etag": "W/\"37e66a3bef354ac0144aa7e32d434193\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -552,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-29T16:23:57.410Z",
-      "hash": "4c69e403573a1f01b95898d9d53dc0dd06220358dd7267f2136c259855d207df",
+      "fetchedAt": "2026-12-29T20:22:54.180Z",
+      "hash": "b51f252d17ccf4f92d08db8778ddaa1c82c5071db2be48bbb725455213272e29",
       "etag": null,
-      "count": 0,
-      "changed": false
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "eia-industrial",
@@ -641,6 +641,50 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8b9d56ae6ddd4d85da3c1ca531c7e8a018751d52.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued December 29 at 12:03PM CST by NWS Green Bay WI",
+      "summary": "Marathon; Wood; Portage; Waupaca; Waushara: Patchy fog remains in place across the region, which will reduce visibility to a mile or less at times. Be prepared for changes in visibility across the region. If you encounter dense fog while driving, be sure to use your low-beam headlights and maintain plenty of distance between your vehicle and other vehicles. Allow extra time to reach your destination, and drive at a speed that will allow you to safely maneuver your vehicle around any object or animal you unexpectedly encounter on the road.",
+      "observedAt": "2026-12-29T12:03:00-06:00",
+      "retrievedAt": "2026-12-29T20:22:54.180Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T15:15:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055073",
+          "055141",
+          "055097",
+          "055135",
+          "055137"
+        ],
+        "UGC": [
+          "WIZ030",
+          "WIZ035",
+          "WIZ036",
+          "WIZ037",
+          "WIZ045"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-29T20:22:54.180Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
     {
       "id": "ustr:page-change",
       "sourceId": "ustr",
@@ -949,37 +993,6 @@
           "WIZ063",
           "WIZ067",
           "WIZ068"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.8b9d56ae6ddd4d85da3c1ca531c7e8a018751d52.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued December 29 at 12:03PM CST by NWS Green Bay WI",
-      "summary": "Marathon; Wood; Portage; Waupaca; Waushara: Patchy fog remains in place across the region, which will reduce visibility to a mile or less at times. Be prepared for changes in visibility across the region. If you encounter dense fog while driving, be sure to use your low-beam headlights and maintain plenty of distance between your vehicle and other vehicles. Allow extra time to reach your destination, and drive at a speed that will allow you to safely maneuver your vehicle around any object or animal you unexpectedly encounter on the road.",
-      "observedAt": "2026-12-29T12:03:00-06:00",
-      "retrievedAt": "2026-12-29T18:26:26.427Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-12-29T15:15:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055073",
-          "055141",
-          "055097",
-          "055135",
-          "055137"
-        ],
-        "UGC": [
-          "WIZ030",
-          "WIZ035",
-          "WIZ036",
-          "WIZ037",
-          "WIZ045"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -2437,19 +2450,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-29T12:26:58.108Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.22c065ea662587a185ee99bf676f8958f4db7271.001.1",
@@ -36940,9 +36940,9 @@
       "ruleStage": "Notice"
     }
   ],
-  "attempted": 0,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2026-12-29T19:22:39.985Z",
+  "collectedAt": "2026-12-29T20:22:54.180Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118849,7 +118849,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T19:22:39.986Z",
+      "asOf": "2026-12-29T20:22:54.553Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
