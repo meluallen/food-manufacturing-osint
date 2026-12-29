@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-29T06:31:45.902Z",
-      "hash": "293cdd5d29b61777276b40a426300d2a340276363776654c6c32e4916fbc5c48",
-      "etag": "W/\"5d772cb7f601b62c1d9f65224b1239fe\"",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "90bffdef46a38a4bde19a88a36ac639c9bb8a38aab096620f51d7eb388a795cb",
+      "etag": "W/\"05a6ddb8ecf5132c2afc4b741b78dc48\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-29T06:31:45.902Z",
-      "hash": "381f3851c6504d2a5e75e89ca43266a00d9ec94d645af9b20f7f8906f3b52e9e",
-      "etag": "W/\"9ae2040eadf689f159206785404010dc\"",
-      "count": 0,
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "b9495ba99e0445141973783987d155c0d218e9c592abf74e018c89214ea48d8f",
+      "etag": "W/\"4043ce2b8f5bb103f2800fd9844e13bb\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "hash": "a2486be4a72334fecfafeac819d2c9721f1bb76c81c22bf848ba868ff84c89a5",
       "etag": "W/\"1f79d-KbBHf1mC+gfUWJYBe5iIq5ZKy2k\"",
       "count": 60,
@@ -48,11 +48,11 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "hash": "064544b5096a35db842b66a90c38cd6f38388380507640fc98fefe19a4fe7ab2",
       "etag": "\"1ecb17-663b6243ef780\"",
-      "count": 60,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "drought",
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "hash": "ad1d9e83de80c978d378a1f97f99dd87abe20e1e4f4ffe88f9bc2f73087942b4",
       "etag": null,
       "count": 0,
@@ -84,9 +84,9 @@
     {
       "sourceId": "usgs",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
-      "hash": "c6f9d528e14785bfd53437d376f1b85aecd0b0e13aa02be2004d0d4e3216be86",
-      "etag": "W/\"16539-1791225934719-gzip\"",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
+      "etag": "W/\"16538-1791226471116-gzip\"",
       "count": 1,
       "changed": true
     },
@@ -143,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
-      "hash": "4a818fc743e43c0273e8b96daba7a127e42929b94bbfc74dbeb9b190ebd553e2",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "33d4a291ad1ea702fb51fc991902998bea1e01642dbce0583140fb8535791448",
       "etag": null,
       "count": 1,
       "changed": true
@@ -181,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -202,14 +202,12 @@
     },
     {
       "sourceId": "fda-alerts",
-      "status": "error",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
-      "hash": "cb0aff0b0c7625288caabbaa59a0132350b6f4f43dd40fea7840c508d9c4f90b",
-      "etag": "\"1798475370\"",
+      "status": "ok",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "cfe17437b825cebac20b881701d2096d3fe7b6390ba741d07cc4de9abf8da26c",
+      "etag": "\"1798499535\"",
       "count": 1,
-      "changed": true,
-      "lastSuccessAt": "2026-12-28T19:21:55.210Z",
-      "error": "HTTP 401"
+      "changed": true
     },
     {
       "sourceId": "fda-warning",
@@ -263,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -271,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -536,11 +534,11 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2026-12-29T01:33:23.707Z",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
       "hash": "4cd5459c035b9d15865b7c47ebe85d2fa1eb3085aeb761d835a141335ea5f988",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "cisa-ransom",
@@ -554,8 +552,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2026-12-29T04:33:45.193Z",
-      "hash": "7dad837fb17a259161fc51d8c9bb5fc9cf5edc2de36dbdde0d87655b3e5a9407",
+      "fetchedAt": "2026-12-29T08:25:32.054Z",
+      "hash": "3e7aa9097d910a4eddeff6612608937bb6c19caccc12537c96608cb1abee95e2",
       "etag": null,
       "count": 1,
       "changed": true
@@ -649,7 +647,7 @@
       "title": "Freezing Fog Advisory issued December 28 at 8:33PM CST until December 29 at 9:00AM CST by NWS Lincoln IL",
       "summary": "McLean; Logan; De Witt; Piatt; Champaign; Vermilion; Sangamon; Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham: * WHAT...Visibility one quarter mile or less in freezing fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...From midnight tonight to 9 AM CST Tuesday. * IMPACTS...Low visibility could make driving conditions hazardous, especially during the Tuesday morning commute. * ADDITIONAL DETAILS...Below freezing temperatures in dense fog will result in slipper spots, especially on bridges, elevated and untreated surfaces.",
       "observedAt": "2026-12-28T20:33:00-06:00",
-      "retrievedAt": "2026-12-29T06:31:45.902Z",
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -704,7 +702,7 @@
       "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-29T04:33:45.193Z",
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -717,7 +715,7 @@
       "title": "MISO |Midcontinent Independent System Operator",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-29T01:33:23.707Z",
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Energy / utilities",
@@ -730,12 +728,58 @@
       "title": "Water Services Web",
       "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
       "observedAt": null,
-      "retrievedAt": "2026-12-29T01:33:23.707Z",
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Transportation / logistics",
       "sourceUrl": "https://waterservices.usgs.gov/",
       "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "fda-alerts:page-change",
+      "sourceId": "fda-alerts",
+      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Food safety / regulatory",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "scope": "Human and animal products; public notices complement enforcement data"
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.bf5f642fedfcb70e03474f5131e1dc1530c2cc8e.001.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued December 29 at 2:16AM CST until December 29 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Sauk; Columbia; Iowa; Dane: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Columbia, Dane, Green Lake, Iowa, Marquette, and Sauk Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous. In addition, with temperatures below freezing, slick spots may develop, particularly on untreated and elevated surfaces. Use caution while traveling.",
+      "observedAt": "2026-12-29T02:16:00-06:00",
+      "retrievedAt": "2026-12-29T08:25:32.054Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2026-12-29T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055111",
+          "055021",
+          "055049",
+          "055025"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ056",
+          "WIZ057",
+          "WIZ062",
+          "WIZ063"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "cisa-ics:page-change",
@@ -1529,19 +1573,6 @@
       "category": "Cyber / OT",
       "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "scope": "Inventory match required. No Watershed installed technology asserted."
-    },
-    {
-      "id": "fda-alerts:page-change",
-      "sourceId": "fda-alerts",
-      "title": "Recalls, Market Withdrawals, &amp; Safety Alerts | FDA",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-28T19:21:55.210Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "scope": "Human and animal products; public notices complement enforcement data"
     },
     {
       "id": "ustr:page-change",
@@ -36276,34 +36307,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.0ab25995d4abedc2735ac4a6afdff7be4c86aeab.001.1",
-      "sourceId": "nws-il",
-      "title": "Flood Warning issued October 5 at 8:59AM CDT until October 7 at 1:00PM CDT by NWS Chicago IL",
-      "summary": "Lake, IL: ...The Flood Warning continues for the following rivers in Illinois... Des Plaines River near Russell affecting Lake IL County. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Des Plaines River from IL/WI state line downstream to US-41 in Gurnee, including the Russell gauge. * WHEN...Until Wednesday afternoon. * IMPACTS...At 7.0 feet, Low-lying wetlands and agricultural land is inundated near the river. * ADDITIONAL DETAILS... - At 8:30 AM CDT Monday the stage was 7.3 feet. - Forecast...The river is expected to fall below flood stage Wednesday morning and continue falling. - Flood stage is 7.0 feet. - http://www.weather.gov/safety/flood",
-      "observedAt": "2026-10-05T08:59:00-05:00",
-      "retrievedAt": "2026-10-06T00:51:08.614Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-05T23:00:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILC097"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2026-12-29T07:24:06.323Z",
+  "collectedAt": "2026-12-29T08:25:32.054Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -118210,7 +118218,7 @@
     },
     {
       "date": "2026-12-29",
-      "asOf": "2026-12-29T07:24:06.324Z",
+      "asOf": "2026-12-29T08:25:38.388Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
