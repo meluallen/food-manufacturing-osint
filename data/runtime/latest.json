@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-30T18:24:51.897Z",
-      "hash": "5077c6d3e500cf7e5fa4f4b716d97ad4035c826ef5f32b81d96adf3fc6ebc1ab",
-      "etag": "W/\"d103a965fd1d100007aa3aee8b6d7ff2\"",
-      "count": 5,
+      "fetchedAt": "2026-12-30T20:22:18.801Z",
+      "hash": "81be645fd8bfcda73f4c05de783161e771c0611f67eab17776faaf3d0851d727",
+      "etag": "W/\"dee4d85842f3bf5a137a465e027f7134\"",
+      "count": 2,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-30T18:24:51.897Z",
-      "hash": "ffbe1fb8ce3e2f03a67cbf8321fa53bba68d38bd3b1d85b632f0909eec8f151b",
-      "etag": "W/\"1fdefc64d8df426d7b247692f4f7987d\"",
-      "count": 1,
+      "fetchedAt": "2026-12-30T20:22:18.801Z",
+      "hash": "6fff2c8d121c2e048d977514c590062d7df2a2720335a1a1c05a43dc6b5c2715",
+      "etag": "W/\"e6e67439b6bb9a879b37960dbe1ff7a5\"",
+      "count": 0,
       "changed": true
     },
     {
@@ -641,6 +641,92 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.41557dafcf343dfca24dc1e61e11aa1d45aaa3d0.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 30 at 12:00PM CST until December 30 at 3:00PM CST by NWS Chicago IL",
+      "summary": "Winnebago; Boone; McHenry; Ogle; Lee; De Kalb: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Boone, De Kalb, Lee, Ogle, Winnebago, and McHenry Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area this morning.",
+      "observedAt": "2026-12-30T12:00:00-06:00",
+      "retrievedAt": "2026-12-30T20:22:18.801Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-30T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017201",
+          "017007",
+          "017111",
+          "017141",
+          "017103",
+          "017037"
+        ],
+        "UGC": [
+          "ILZ003",
+          "ILZ004",
+          "ILZ005",
+          "ILZ008",
+          "ILZ010",
+          "ILZ011"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.e5abe259cb92f9e436d9ba5b222e7259951e4e53.001.2",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 30 at 11:42AM CST until December 30 at 3:00PM CST by NWS Paducah KY",
+      "summary": "Wayne; Edwards; Wabash; Hamilton; White; Saline; Gallatin; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Union; Henderson; Daviess: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of southern Illinois, southwest Indiana, and western Kentucky. * WHEN...Until 3 PM CST /4 PM EST/ this afternoon. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-30T11:42:00-06:00",
+      "retrievedAt": "2026-12-30T20:22:18.801Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-30T15:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017191",
+          "017047",
+          "017185",
+          "017065",
+          "017193",
+          "017165",
+          "017059",
+          "018051",
+          "018125",
+          "018129",
+          "018163",
+          "018173",
+          "018147",
+          "021225",
+          "021101",
+          "021059"
+        ],
+        "UGC": [
+          "ILZ076",
+          "ILZ077",
+          "ILZ078",
+          "ILZ082",
+          "ILZ083",
+          "ILZ086",
+          "ILZ087",
+          "INZ081",
+          "INZ082",
+          "INZ085",
+          "INZ086",
+          "INZ087",
+          "INZ088",
+          "KYZ014",
+          "KYZ018",
+          "KYZ019"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-ilx-outlook:page-change",
       "sourceId": "nws-ilx-outlook",
@@ -2228,39 +2314,6 @@
       "scope": "Inventory match required. No Watershed installed technology asserted."
     },
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.41557dafcf343dfca24dc1e61e11aa1d45aaa3d0.002.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 30 at 12:00PM CST until December 30 at 3:00PM CST by NWS Chicago IL",
-      "summary": "Winnebago; Boone; McHenry; Ogle; Lee; De Kalb: * WHAT...Visibility of one quarter mile or less in dense fog. * WHERE...Boone, De Kalb, Lee, Ogle, Winnebago, and McHenry Counties. * WHEN...Until 3 PM CST this afternoon. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Slick spots may develop, particularly on untreated and elevated surfaces such as bridge decks and overpasses. Motorists should use extra caution if traveling in the area this morning.",
-      "observedAt": "2026-12-30T12:00:00-06:00",
-      "retrievedAt": "2026-12-30T18:24:51.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-30T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017201",
-          "017007",
-          "017111",
-          "017141",
-          "017103",
-          "017037"
-        ],
-        "UGC": [
-          "ILZ003",
-          "ILZ004",
-          "ILZ005",
-          "ILZ008",
-          "ILZ010",
-          "ILZ011"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.2879ecc4b1b2b0c235d37f75a8a4007f2e5e76e4.002.1",
       "sourceId": "nws-il",
       "title": "Dense Fog Advisory issued December 30 at 11:52AM CST until December 30 at 2:00PM CST by NWS Quad Cities IA IL",
@@ -2391,59 +2444,6 @@
           "ILZ060",
           "ILZ064",
           "ILZ065"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.e5abe259cb92f9e436d9ba5b222e7259951e4e53.001.2",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 30 at 11:42AM CST until December 30 at 3:00PM CST by NWS Paducah KY",
-      "summary": "Wayne; Edwards; Wabash; Hamilton; White; Saline; Gallatin; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Union; Henderson; Daviess: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of southern Illinois, southwest Indiana, and western Kentucky. * WHEN...Until 3 PM CST /4 PM EST/ this afternoon. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-30T11:42:00-06:00",
-      "retrievedAt": "2026-12-30T18:24:51.897Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-30T15:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017191",
-          "017047",
-          "017185",
-          "017065",
-          "017193",
-          "017165",
-          "017059",
-          "018051",
-          "018125",
-          "018129",
-          "018163",
-          "018173",
-          "018147",
-          "021225",
-          "021101",
-          "021059"
-        ],
-        "UGC": [
-          "ILZ076",
-          "ILZ077",
-          "ILZ078",
-          "ILZ082",
-          "ILZ083",
-          "ILZ086",
-          "ILZ087",
-          "INZ081",
-          "INZ082",
-          "INZ085",
-          "INZ086",
-          "INZ087",
-          "INZ088",
-          "KYZ014",
-          "KYZ018",
-          "KYZ019"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -38927,9 +38927,9 @@
       "ruleStage": "Notice"
     }
   ],
-  "attempted": 41,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-30T19:22:13.350Z",
+  "collectedAt": "2026-12-30T20:22:18.801Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -121623,7 +121623,7 @@
     },
     {
       "date": "2026-12-30",
-      "asOf": "2026-12-30T19:22:31.603Z",
+      "asOf": "2026-12-30T20:22:19.769Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
