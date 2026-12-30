@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-30T20:22:18.801Z",
-      "hash": "81be645fd8bfcda73f4c05de783161e771c0611f67eab17776faaf3d0851d727",
-      "etag": "W/\"dee4d85842f3bf5a137a465e027f7134\"",
-      "count": 2,
+      "fetchedAt": "2026-12-30T21:22:47.293Z",
+      "hash": "586cdbcfb8c40f055035fdd437ff7509e3725832df924ed641dedd3f4d08aaea",
+      "etag": "W/\"821d27eef397cf47a4c6c4302ac1a966\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-30T20:22:18.801Z",
-      "hash": "6fff2c8d121c2e048d977514c590062d7df2a2720335a1a1c05a43dc6b5c2715",
-      "etag": "W/\"e6e67439b6bb9a879b37960dbe1ff7a5\"",
+      "fetchedAt": "2026-12-30T21:22:47.293Z",
+      "hash": "47bb56cb90dbf1cb6633c26d1cc9e5e553c106a85041cb5678918ec9562bdd86",
+      "etag": "W/\"483f493db56f3b064f92c8a363e93851\"",
       "count": 0,
       "changed": true
     },
@@ -641,6 +641,37 @@
     }
   ],
   "candidates": [
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.f8cbcc3636cf39f444c5a78e44335bb8455fa4d4.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 30 at 2:55PM CST by NWS Chicago IL",
+      "summary": "Winnebago; Boone; McHenry; Ogle; De Kalb: Areas of freezing fog will persist across portions of northwest Illinois for the next couple of hours. This will result in localized visibilities below 1 mile and slippery road conditions, especially on elevated surfaces such as bridges and overpasses. If traveling in this area use caution, slow down, and use your low beams so others can see you.",
+      "observedAt": "2026-12-30T14:55:00-06:00",
+      "retrievedAt": "2026-12-30T21:22:47.293Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-30T17:30:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017201",
+          "017007",
+          "017111",
+          "017141",
+          "017037"
+        ],
+        "UGC": [
+          "ILZ003",
+          "ILZ004",
+          "ILZ005",
+          "ILZ008",
+          "ILZ011"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.41557dafcf343dfca24dc1e61e11aa1d45aaa3d0.002.1",
       "sourceId": "nws-il",
@@ -38912,24 +38943,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/08/2026-20663/agency-information-collection-activities-proposed-collection-comment-request-channels-of-trade",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20661",
-      "sourceId": "federal-register",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Adverse Event Program for Medical Devices: (Medical Product Safety Network (MedSun))",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "observedAt": "2026-10-08",
-      "retrievedAt": "2026-10-15T18:21:38.152Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/08/2026-20661/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "ruleStage": "Notice"
     }
   ],
   "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-30T20:22:18.801Z",
+  "collectedAt": "2026-12-30T21:22:47.293Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -121623,7 +121641,7 @@
     },
     {
       "date": "2026-12-30",
-      "asOf": "2026-12-30T20:22:19.769Z",
+      "asOf": "2026-12-30T21:22:47.612Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
