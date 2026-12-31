@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-31T10:22:57.702Z",
-      "hash": "124cc992a61fb3fbbbb40ed2b9bccee8d17e70361f760bdadab4cf448d76d9a8",
-      "etag": "W/\"f51908a1a595f2bc7a2eaae8f12936ce\"",
-      "count": 7,
+      "fetchedAt": "2026-12-31T12:27:03.030Z",
+      "hash": "724e3c1e6101f3eeeb21cf1a70ba6024ee3d3645e90a48ad0c4a96b3a5dbed65",
+      "etag": "W/\"e711a43cbaeee71255e5a59abc54f633\"",
+      "count": 6,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-31T10:22:57.702Z",
-      "hash": "10bc32dae841e6c7f5a6ef30fc501851809012bf75d4f9ed947404ff2334bec0",
-      "etag": "W/\"2f38c4ccd391c85a40404870b59f8eb7\"",
+      "fetchedAt": "2026-12-31T12:27:03.030Z",
+      "hash": "37809b2b830f0169a2a0dab64f6a885defd08a19a8a890c674ffa21ab590caa4",
+      "etag": "W/\"ee292dd5dd5f6ca9502c47fe7a15e36a\"",
       "count": 1,
       "changed": true
     },
@@ -642,45 +642,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.a3c7412193261e6b9b54d55f9c4e64c7fa3f2c90.001.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 30 at 5:56PM CST until December 31 at 9:00AM CST by NWS St Louis MO",
-      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Bond IL, Clinton IL, Fayette IL, Marion IL, Montgomery IL, and Washington IL Counties. * WHEN...Until 9 AM CST Thursday. * IMPACTS...Low visibility could make driving conditions hazardous.",
-      "observedAt": "2026-12-30T17:56:00-06:00",
-      "retrievedAt": "2026-12-31T10:22:57.702Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-31T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017135",
-          "017005",
-          "017051",
-          "017027",
-          "017121",
-          "017189"
-        ],
-        "UGC": [
-          "ILZ060",
-          "ILZ064",
-          "ILZ065",
-          "ILZ069",
-          "ILZ070",
-          "ILZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.c56dd576b987628df7385c99546c3515b627f81f.002.1",
       "sourceId": "nws-il",
       "title": "Dense Fog Advisory issued December 30 at 10:29PM CST until December 31 at 9:00AM CST by NWS Paducah KY",
       "summary": "Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Williamson; Saline; Gallatin; Johnson; Pope; Hardin; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; McCracken; Livingston; Crittenden; Lyon; Caldwell; Union; Webster; Hopkins; Henderson; Daviess; McLean; Muhlenberg: * WHAT...Visibility less than one-quarter mile in dense fog. Patchy slick spots on elevated roadways. * WHERE...All of southern Illinois, southwest Indiana, and western Kentucky. * WHEN...Until 9 AM CST /10 AM EST/ Thursday. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Be alert for slippery spots on elevated road surfaces and bridges due to freezing fog.",
       "observedAt": "2026-12-30T22:29:00-06:00",
-      "retrievedAt": "2026-12-31T10:22:57.702Z",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -767,7 +734,7 @@
       "title": "Dense Fog Advisory issued December 30 at 10:29PM CST until December 31 at 9:00AM CST by NWS Paducah KY",
       "summary": "Jackson; Union; Alexander; Pulaski; Fulton; Hickman; Carlisle; Ballard; Graves; Marshall; Calloway; Trigg; Christian; Todd: * WHAT...Visibility less than one-quarter mile in dense fog. Patchy slick spots on elevated roadways. * WHERE...All of southern Illinois and western Kentucky. * WHEN...Until 9 AM CST Thursday. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Be alert for slippery spots on elevated road surfaces and bridges due to freezing fog.",
       "observedAt": "2026-12-30T22:29:00-06:00",
-      "retrievedAt": "2026-12-31T10:22:57.702Z",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -816,7 +783,7 @@
       "title": "Dense Fog Advisory issued December 30 at 11:29PM CST until December 31 at 9:00AM CST by NWS Milwaukee/Sullivan WI",
       "summary": "Sheboygan; Dodge; Washington; Ozaukee; Dane; Jefferson; Waukesha; Milwaukee; Green; Rock; Walworth; Racine; Kenosha: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of east central, south central, and southeast Wisconsin. * WHEN...Until 9 AM CST Thursday. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...With temperatures below freezing, a few slicks spots will be possible on untreated and elevated surfaces where fog is dense.",
       "observedAt": "2026-12-30T23:29:00-06:00",
-      "retrievedAt": "2026-12-31T10:22:57.702Z",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -853,6 +820,179 @@
           "WIZ070",
           "WIZ071",
           "WIZ072"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.f050841c941968efd149224b06caab639e68b472.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued December 31 at 4:05AM CST by NWS Chicago IL",
+      "summary": "De Kalb; Kane; DuPage; Kendall: Patches of dense freezing fog, locally reducing visibilities to around one half of a mile, will be possible early this morning. Continue to use caution if out traveling this morning, and be prepared for varying visibilities and isolated slippery conditions.",
+      "observedAt": "2026-12-31T04:05:00-06:00",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T07:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017037",
+          "017089",
+          "017043",
+          "017093"
+        ],
+        "UGC": [
+          "ILZ011",
+          "ILZ012",
+          "ILZ013",
+          "ILZ020"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.e03b9038201b16b8d801fe8eff08ae80d6df0358.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 31 at 6:10AM CST until December 31 at 11:00AM CST by NWS Lincoln IL",
+      "summary": "Piatt; Champaign; Vermilion; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Portions of central, east central, and southeast Illinois. * WHEN...Until 11 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-31T06:10:00-06:00",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T11:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017147",
+          "017019",
+          "017183",
+          "017139",
+          "017041",
+          "017029",
+          "017045",
+          "017173",
+          "017035",
+          "017023",
+          "017049",
+          "017079",
+          "017033",
+          "017025",
+          "017159",
+          "017101"
+        ],
+        "UGC": [
+          "ILZ044",
+          "ILZ045",
+          "ILZ046",
+          "ILZ054",
+          "ILZ055",
+          "ILZ056",
+          "ILZ057",
+          "ILZ061",
+          "ILZ062",
+          "ILZ063",
+          "ILZ066",
+          "ILZ067",
+          "ILZ068",
+          "ILZ071",
+          "ILZ072",
+          "ILZ073"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.62c3a5d432ec194e4b547758bf8f3f8c4c8e8140.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 31 at 6:08AM CST until December 31 at 9:00AM CST by NWS St Louis MO",
+      "summary": "Bond; Fayette; Clinton; Marion; Washington: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Bond IL, Clinton IL, Fayette IL, Marion IL, and Washington IL Counties. * WHEN...Until 9 AM CST this morning. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-31T06:08:00-06:00",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189"
+        ],
+        "UGC": [
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.861aaaea71d48b681aecbb57539d23180ea9d0d0.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 31 at 5:58AM CST until December 31 at 9:00AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Benton: * WHAT...An area of dense fog is expected to expand northward across the advisory area this morning with visibility of one quarter mile or less. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Benton County. * WHEN...Until 9 AM CST /10 AM EST/ this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Below freezing temperatures may result in slippery conditions on elevated surfaces, including bridges and overpasses.",
+      "observedAt": "2026-12-31T05:58:00-06:00",
+      "retrievedAt": "2026-12-31T12:27:03.030Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018007"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ019"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.a3c7412193261e6b9b54d55f9c4e64c7fa3f2c90.001.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 30 at 5:56PM CST until December 31 at 9:00AM CST by NWS St Louis MO",
+      "summary": "Montgomery; Bond; Fayette; Clinton; Marion; Washington: * WHAT...Visibility one quarter mile or less in dense fog. * WHERE...Bond IL, Clinton IL, Fayette IL, Marion IL, Montgomery IL, and Washington IL Counties. * WHEN...Until 9 AM CST Thursday. * IMPACTS...Low visibility could make driving conditions hazardous.",
+      "observedAt": "2026-12-30T17:56:00-06:00",
+      "retrievedAt": "2026-12-31T10:22:57.702Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017135",
+          "017005",
+          "017051",
+          "017027",
+          "017121",
+          "017189"
+        ],
+        "UGC": [
+          "ILZ060",
+          "ILZ064",
+          "ILZ065",
+          "ILZ069",
+          "ILZ070",
+          "ILZ074"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -926,35 +1066,6 @@
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.f050841c941968efd149224b06caab639e68b472.001.1",
-      "sourceId": "nws-il",
-      "title": "Special Weather Statement issued December 31 at 4:05AM CST by NWS Chicago IL",
-      "summary": "De Kalb; Kane; DuPage; Kendall: Patches of dense freezing fog, locally reducing visibilities to around one half of a mile, will be possible early this morning. Continue to use caution if out traveling this morning, and be prepared for varying visibilities and isolated slippery conditions.",
-      "observedAt": "2026-12-31T04:05:00-06:00",
-      "retrievedAt": "2026-12-31T10:22:57.702Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-31T07:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017037",
-          "017089",
-          "017043",
-          "017093"
-        ],
-        "UGC": [
-          "ILZ011",
-          "ILZ012",
-          "ILZ013",
-          "ILZ020"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.2f5e4eb58fa0f6f642ad2dd969c646e946f0b00e.002.1",
@@ -38814,98 +38925,11 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.55fbd1ad965fa78614fd99380226b0dd10df96f6.002.1",
-      "sourceId": "nws-il",
-      "title": "Frost Advisory issued October 16 at 9:23AM CDT until October 17 at 8:00AM CDT by NWS Chicago IL",
-      "summary": "Lake: * WHAT...Temperatures as low as 32 will result in frost formation. * WHERE...Lake IL County. * WHEN...From 5 AM to 8 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-16T09:23:00-05:00",
-      "retrievedAt": "2026-10-16T18:07:38.825Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-16T19:30:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "017097"
-        ],
-        "UGC": [
-          "ILZ006"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.55fbd1ad965fa78614fd99380226b0dd10df96f6.001.1",
-      "sourceId": "nws-il",
-      "title": "Freeze Warning issued October 16 at 9:23AM CDT until October 17 at 8:00AM CDT by NWS Chicago IL",
-      "summary": "Winnebago; Boone; McHenry; Ogle; Lee; De Kalb; Kane: * WHAT...Sub-freezing temperatures are expected. * WHERE...Boone, De Kalb, Lee, Ogle, Winnebago, Kane, and McHenry Counties. * WHEN...From 5 AM to 8 AM CDT Saturday. * IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "observedAt": "2026-10-16T09:23:00-05:00",
-      "retrievedAt": "2026-10-16T18:07:38.825Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-10-16T19:30:00-05:00",
-      "severity": "Severe",
-      "geocodes": {
-        "SAME": [
-          "017201",
-          "017007",
-          "017111",
-          "017141",
-          "017103",
-          "017037",
-          "017089"
-        ],
-        "UGC": [
-          "ILZ003",
-          "ILZ004",
-          "ILZ005",
-          "ILZ008",
-          "ILZ010",
-          "ILZ011",
-          "ILZ012"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.a08e4e44a8cc57ad4706a99a6cf2bf3cfbc5030b.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 16 at 12:13PM CDT until October 17 at 9:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Ozaukee; Milwaukee; Racine; Kenosha: * WHAT...Temperatures as low as 30 degrees will result in frost formation. * WHERE...Kenosha, Milwaukee, Ozaukee, and Racine Counties. * WHEN...From 1 AM to 9 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-16T12:13:00-05:00",
-      "retrievedAt": "2026-10-16T18:07:38.825Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-16T20:15:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055089",
-          "055079",
-          "055101",
-          "055059"
-        ],
-        "UGC": [
-          "WIZ060",
-          "WIZ066",
-          "WIZ071",
-          "WIZ072"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 0,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-31T11:22:15.861Z",
+  "collectedAt": "2026-12-31T12:27:03.030Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -122386,7 +122410,7 @@
     },
     {
       "date": "2026-12-31",
-      "asOf": "2026-12-31T11:22:15.862Z",
+      "asOf": "2026-12-31T12:27:03.294Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
