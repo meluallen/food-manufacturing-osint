@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2026-12-31T12:27:03.030Z",
-      "hash": "724e3c1e6101f3eeeb21cf1a70ba6024ee3d3645e90a48ad0c4a96b3a5dbed65",
-      "etag": "W/\"e711a43cbaeee71255e5a59abc54f633\"",
-      "count": 6,
+      "fetchedAt": "2026-12-31T14:22:39.155Z",
+      "hash": "12e7371b4fc1b3902a716d5b5eb2e56a285ca510b93121597befb09126fa378d",
+      "etag": "W/\"6080742d865410292ae40155b845e6fe\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2026-12-31T12:27:03.030Z",
-      "hash": "37809b2b830f0169a2a0dab64f6a885defd08a19a8a890c674ffa21ab590caa4",
-      "etag": "W/\"ee292dd5dd5f6ca9502c47fe7a15e36a\"",
-      "count": 1,
+      "fetchedAt": "2026-12-31T14:22:39.155Z",
+      "hash": "299381cccd4f22c751ace56bdd336dfacceef63a34800647b87bd7c7414b3361",
+      "etag": "W/\"a309197cf177c7ddd2cadf4b48babf1e\"",
+      "count": 0,
       "changed": true
     },
     {
@@ -642,6 +642,33 @@
   ],
   "candidates": [
     {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.861aaaea71d48b681aecbb57539d23180ea9d0d0.002.1",
+      "sourceId": "nws-il",
+      "title": "Dense Fog Advisory issued December 31 at 5:58AM CST until December 31 at 9:00AM CST by NWS Chicago IL",
+      "summary": "Iroquois; Ford; Benton: * WHAT...An area of dense fog is expected to expand northward across the advisory area this morning with visibility of one quarter mile or less. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Benton County. * WHEN...Until 9 AM CST /10 AM EST/ this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Below freezing temperatures may result in slippery conditions on elevated surfaces, including bridges and overpasses.",
+      "observedAt": "2026-12-31T05:58:00-06:00",
+      "retrievedAt": "2026-12-31T14:22:39.155Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2026-12-31T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "017075",
+          "017053",
+          "018007"
+        ],
+        "UGC": [
+          "ILZ033",
+          "ILZ039",
+          "INZ019"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "nws-ilx-outlook:page-change",
       "sourceId": "nws-ilx-outlook",
       "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
@@ -959,33 +986,6 @@
           "ILZ069",
           "ILZ070",
           "ILZ074"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "nws-il:urn:oid:2.49.0.1.840.0.861aaaea71d48b681aecbb57539d23180ea9d0d0.002.1",
-      "sourceId": "nws-il",
-      "title": "Dense Fog Advisory issued December 31 at 5:58AM CST until December 31 at 9:00AM CST by NWS Chicago IL",
-      "summary": "Iroquois; Ford; Benton: * WHAT...An area of dense fog is expected to expand northward across the advisory area this morning with visibility of one quarter mile or less. * WHERE...In Illinois, Ford and Iroquois Counties. In Indiana, Benton County. * WHEN...Until 9 AM CST /10 AM EST/ this morning. * IMPACTS...Low visibility could make driving conditions hazardous. * ADDITIONAL DETAILS...Below freezing temperatures may result in slippery conditions on elevated surfaces, including bridges and overpasses.",
-      "observedAt": "2026-12-31T05:58:00-06:00",
-      "retrievedAt": "2026-12-31T12:27:03.030Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
-      "expiresAt": "2026-12-31T09:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "017075",
-          "017053",
-          "018007"
-        ],
-        "UGC": [
-          "ILZ033",
-          "ILZ039",
-          "INZ019"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -38927,9 +38927,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 11,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2026-12-31T13:23:33.555Z",
+  "collectedAt": "2026-12-31T14:22:39.155Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -122410,7 +122410,7 @@
     },
     {
       "date": "2026-12-31",
-      "asOf": "2026-12-31T13:23:44.895Z",
+      "asOf": "2026-12-31T14:22:39.480Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
