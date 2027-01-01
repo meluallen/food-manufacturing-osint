@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:30.409Z",
-      "hash": "9a71a5e3ac10c0f4b34fd062fa7d0aa674b0962e0ad1c87067f6d961d831943a",
-      "etag": "W/\"5714ed3c0492a3cba734beba2524597f\"",
-      "count": 1,
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
+      "hash": "124280e2a9d0a6ec267b4ea9163325d6a873e4751a8afcff154f291821749286",
+      "etag": "W/\"eee29d0144d6e9cde4ec8ebef7a987d7\"",
+      "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2027-01-01T14:22:30.409Z",
-      "hash": "b0dbee5dc0903bc946cac32cab16dab3b5516ffae45766f1725366b6c707305f",
-      "etag": "W/\"3b65ef60fa36c6d318d01a05bec8bab2\"",
-      "count": 3,
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
+      "hash": "14614b5500109f358989c51d3c45a4574f633f480dba169bd1a5d5eedc8be8c5",
+      "etag": "W/\"285ffcd9e287d9e99829ae524726bb7a\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -30,7 +30,7 @@
     {
       "sourceId": "fda-recalls",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "ddbfd780257cb5e7f6e4d6242078353eea0467c30a1bdef770a6f4b132253364",
       "etag": "W/\"1a8c3-OM2uAby6rk21JYkmIViYlDEhSbQ\"",
       "count": 60,
@@ -48,7 +48,7 @@
     {
       "sourceId": "cisa-kev",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "a931a62022f81f7c6b89cbfc12ab7bd191e261ff6453c699990927950e33eb1e",
       "etag": "\"1f282f-663f01ea975b8\"",
       "count": 0,
@@ -75,7 +75,7 @@
     {
       "sourceId": "river",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "ad1d9e83de80c978d378a1f97f99dd87abe20e1e4f4ffe88f9bc2f73087942b4",
       "etag": null,
       "count": 0,
@@ -83,14 +83,12 @@
     },
     {
       "sourceId": "usgs",
-      "status": "error",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
-      "hash": "4fab17ed13c7b21b212ba742c35e7f0192c0c9817300b1f4c9eaed49b06cb22a",
-      "etag": "W/\"16540-1791226223891-gzip\"",
-      "count": 0,
-      "changed": false,
-      "lastSuccessAt": "2027-01-01T02:26:07.422Z",
-      "error": "fetch failed"
+      "status": "ok",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
+      "hash": "cb8ff101cc1998afece04c756a07c0280793f3f617ad80c94dbc7f90acc39a55",
+      "etag": "W/\"16538-1791226471116-gzip\"",
+      "count": 1,
+      "changed": true
     },
     {
       "sourceId": "ams-dairy",
@@ -145,8 +143,8 @@
     {
       "sourceId": "miso",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
-      "hash": "78c9a9e5f48403b83a24a124a3f1843ba53ec38836d0af0ad04bfd4b16533d4e",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
+      "hash": "20ae42bddd65a4b556266c18f210e14e57cb582b4d3cc4f0727c386e6bbd2655",
       "etag": null,
       "count": 1,
       "changed": true
@@ -183,7 +181,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "sourceId": "marad",
       "status": "blocked"
     },
@@ -205,11 +203,11 @@
     {
       "sourceId": "fda-alerts",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "60c321607c7a11fdae3fb6db0ee1be5bbd2c3aa9fef59a0012895b7231212db3",
-      "etag": "\"1798758306\"",
-      "count": 1,
-      "changed": true
+      "etag": "\"1798758337\"",
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "fda-warning",
@@ -263,7 +261,7 @@
     {
       "sourceId": "cdc",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "ee61c12cf3daee20592b9e2f59c3bd79dae8fb4e89e3e9a7d124acad060387a3",
       "etag": null,
       "count": 0,
@@ -271,7 +269,7 @@
     },
     {
       "error": "HTTP 403",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "sourceId": "fsis",
       "status": "blocked"
     },
@@ -536,7 +534,7 @@
     {
       "sourceId": "cisa-ics",
       "status": "ok",
-      "fetchedAt": "2027-01-01T09:23:55.926Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "a2f1192ab35bfc68691fc94b0813c1b9a9e7bddca6abc4d7a05537e176d718ad",
       "etag": null,
       "count": 0,
@@ -554,11 +552,11 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2027-01-01T12:27:04.736Z",
+      "fetchedAt": "2027-01-01T16:22:49.385Z",
       "hash": "f77c49702e08d22c8ffd28594502b3c87d6cb9263d1fa1f2ad12a417df5c2efb",
       "etag": null,
-      "count": 1,
-      "changed": true
+      "count": 0,
+      "changed": false
     },
     {
       "sourceId": "eia-industrial",
@@ -643,6 +641,73 @@
     }
   ],
   "candidates": [
+    {
+      "id": "miso:page-change",
+      "sourceId": "miso",
+      "title": "MISO |Midcontinent Independent System Operator",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2027-01-01T16:22:49.385Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Energy / utilities",
+      "sourceUrl": "https://www.misoenergy.org/",
+      "scope": "Regional grid conditions; site balancing area and utility unverified"
+    },
+    {
+      "id": "usgs:page-change",
+      "sourceId": "usgs",
+      "title": "Water Services Web",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2027-01-01T16:22:49.385Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Transportation / logistics",
+      "sourceUrl": "https://waterservices.usgs.gov/",
+      "scope": "Select relevant gauges only after route exposure is validated"
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.c6e20e5247ebe7939628a16f1f0665baf7c067cf.002.1",
+      "sourceId": "nws-wi",
+      "title": "Dense Fog Advisory issued January 1 at 9:36AM CST until January 1 at 12:00PM CST by NWS La Crosse WI",
+      "summary": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Crawford; Grant: * WHAT...Visibility 1/4 mile or less in dense fog. Slippery road conditions possible. * WHERE...In Iowa, Floyd, Mitchell, Allamakee, Chickasaw, Clayton, Fayette, Howard, and Winneshiek Counties. In Wisconsin, Crawford and Grant Counties. * WHEN...Until noon CST today. * IMPACTS...Low visibility could make driving conditions hazardous. Near freezing temperatures can cause slippery road conditions.",
+      "observedAt": "2027-01-01T09:36:00-06:00",
+      "retrievedAt": "2027-01-01T16:22:49.385Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2027-01-01T12:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019131",
+          "019089",
+          "019191",
+          "019005",
+          "019067",
+          "019037",
+          "019065",
+          "019043",
+          "055023",
+          "055043"
+        ],
+        "UGC": [
+          "IAZ008",
+          "IAZ009",
+          "IAZ010",
+          "IAZ011",
+          "IAZ018",
+          "IAZ019",
+          "IAZ029",
+          "IAZ030",
+          "WIZ054",
+          "WIZ061"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4391e37eeef3d4b14f88d1f22d3e11b14b8e9120.001.1",
       "sourceId": "nws-il",
@@ -1174,19 +1239,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "miso:page-change",
-      "sourceId": "miso",
-      "title": "MISO |Midcontinent Independent System Operator",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2027-01-01T09:23:55.926Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Energy / utilities",
-      "sourceUrl": "https://www.misoenergy.org/",
-      "scope": "Regional grid conditions; site balancing area and utility unverified"
     },
     {
       "id": "fda-alerts:page-change",
@@ -3437,19 +3489,6 @@
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
-      "id": "usgs:page-change",
-      "sourceId": "usgs",
-      "title": "Water Services Web",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2026-12-31T07:22:59.762Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Transportation / logistics",
-      "sourceUrl": "https://waterservices.usgs.gov/",
-      "scope": "Select relevant gauges only after route exposure is validated"
     },
     {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.7f0a04cac6b3d6d5cef63883ab6f6001c3150363.002.1",
@@ -38798,24 +38837,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20730/elite-laboratories-inc-et-al-withdrawal-of-approval-of-16-abbreviated-new-drug-applications",
       "ruleStage": "Notice"
-    },
-    {
-      "id": "federal-register:2026-20727",
-      "sourceId": "federal-register",
-      "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the System for Detection of Nucleic Acid From Non-Viral Microorganism(s) Causing Sexually Transmitted Infections Using Home-Collected Specimens",
-      "summary": "The Food and Drug Administration (FDA) is classifying the system for detection of nucleic acid from non-viral microorganism(s) causing sexually transmitted infections using home-collected specimens into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the system for detection of nucleic acid from non-viral microorganism(s) causing sexually transmitted infections using home-collected specimens. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-      "observedAt": "2026-10-09",
-      "retrievedAt": "2026-10-16T21:18:43.225Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20727/medical-devices-immunology-and-microbiology-devices-classification-of-the-system-for-detection-of",
-      "ruleStage": "Rule"
     }
   ],
-  "attempted": 0,
+  "attempted": 13,
   "remaining": 0,
-  "collectedAt": "2027-01-01T15:22:20.539Z",
+  "collectedAt": "2027-01-01T16:22:49.385Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -123083,7 +123109,7 @@
     },
     {
       "date": "2027-01-01",
-      "asOf": "2027-01-01T15:22:20.540Z",
+      "asOf": "2027-01-01T16:22:55.481Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
