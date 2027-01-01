@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2027-01-01T10:22:25.481Z",
-      "hash": "826a40e759a43b1ce2ff0eceee03525a03233be86543fa7a36da3c2f70837916",
-      "etag": "W/\"15d590491a64e8d64f4cfc1feb94cd65\"",
-      "count": 0,
+      "fetchedAt": "2027-01-01T11:22:26.591Z",
+      "hash": "0c34adfafd2c75cc783de2c8ee189aa6cb94542704a05027576e71e73ad81bc4",
+      "etag": "W/\"861d6fa20d23daa6dd4da98e254907cf\"",
+      "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2027-01-01T10:22:25.481Z",
-      "hash": "ca436c9ec7a5a9e38832ba31efae2bb7fb068567ca7ab506067db2bb0cce48ed",
-      "etag": "W/\"b156d659cb356fbb021dbadb25840dbf\"",
-      "count": 1,
+      "fetchedAt": "2027-01-01T11:22:26.591Z",
+      "hash": "0fbd59e272a4782c5aac19ef3f2eaf9b484fb19f007283fe795407f159c79f6b",
+      "etag": "W/\"3c455253dcb030b72122d9eaaea2452a\"",
+      "count": 2,
       "changed": true
     },
     {
@@ -649,7 +649,7 @@
       "title": "Special Weather Statement issued January 1 at 2:21AM CST by NWS Milwaukee/Sullivan WI",
       "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee: Pockets of fog have developed along the leading edge of low clouds moving in from central Wisconsin this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through daybreak, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
       "observedAt": "2027-01-01T02:21:00-06:00",
-      "retrievedAt": "2027-01-01T10:22:25.481Z",
+      "retrievedAt": "2027-01-01T11:22:26.591Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -678,6 +678,90 @@
           "WIZ058",
           "WIZ059",
           "WIZ060"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-il:urn:oid:2.49.0.1.840.0.4391e37eeef3d4b14f88d1f22d3e11b14b8e9120.001.1",
+      "sourceId": "nws-il",
+      "title": "Special Weather Statement issued January 1 at 5:16AM CST by NWS Quad Cities IA IL",
+      "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Iowa; Keokuk; Jo Daviess; Stephenson: Patchy fog with with visibilties under 1 mile, will be possible through mid-morning. Motorists should be on the lookout for areas of lower visibility, especially in low lying areas and river valleys. The fog should lift between 9 and 10 AM.",
+      "observedAt": "2027-01-01T05:16:00-06:00",
+      "retrievedAt": "2027-01-01T11:22:26.591Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=IL",
+      "expiresAt": "2027-01-01T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019019",
+          "019055",
+          "019061",
+          "019011",
+          "019113",
+          "019105",
+          "019097",
+          "019095",
+          "019107",
+          "017085",
+          "017177"
+        ],
+        "UGC": [
+          "IAZ040",
+          "IAZ041",
+          "IAZ042",
+          "IAZ051",
+          "IAZ052",
+          "IAZ053",
+          "IAZ054",
+          "IAZ063",
+          "IAZ076",
+          "ILZ001",
+          "ILZ002"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.4523dca2cce165be51affaf723d931e410723daf.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued January 1 at 5:09AM CST by NWS La Crosse WI",
+      "summary": "Winneshiek; Allamakee; Fayette; Clayton; Houston; La Crosse; Vernon; Crawford; Richland; Grant: Areas of dense fog with near freezing temperatures are impacting travel conditions in parts of southwest Wisconsin and northeast Iowa early this morning. Rapid reductions in visibilities to less than 1 mile are possible as slick spots can form on untreated surfaces and overpasses. Exercise caution if traveling by using low beam headlights, slowing down, and leaving extra distance between vehicles.",
+      "observedAt": "2027-01-01T05:09:00-06:00",
+      "retrievedAt": "2027-01-01T11:22:26.591Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2027-01-01T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "019191",
+          "019005",
+          "019065",
+          "019043",
+          "027055",
+          "055063",
+          "055123",
+          "055023",
+          "055103",
+          "055043"
+        ],
+        "UGC": [
+          "IAZ010",
+          "IAZ011",
+          "IAZ029",
+          "IAZ030",
+          "MNZ096",
+          "WIZ041",
+          "WIZ053",
+          "WIZ054",
+          "WIZ055",
+          "WIZ061"
         ]
       },
       "scope": "Regional alert. County and timing match required before facility attribution."
@@ -38677,53 +38761,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20725/medical-devices-immunology-and-microbiology-devices-classification-of-the-hematopoietic-cell",
       "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-20721",
-      "sourceId": "federal-register",
-      "title": "Requirements for Additional Traceability Records for Certain Foods: Enforcement Policy for Certain Retail Food Establishments and Restaurants; Draft Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, we, or the Agency) is announcing the availability of a draft guidance for industry titled \"Requirements for Additional Traceability Records for Certain Foods: Enforcement Policy for Certain Retail Food Establishments and Restaurants.\" The draft guidance states that, at this time and based on our current understanding of the risks, FDA does not intend to enforce certain regulatory requirements as they apply to certain entities and/or activities. The applicable requirements are established in our regulation titled \"Requirements for Additional Traceability Records for Certain Foods.\"",
-      "observedAt": "2026-10-09",
-      "retrievedAt": "2026-10-16T21:18:43.225Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20721/requirements-for-additional-traceability-records-for-certain-foods-enforcement-policy-for-certain",
-      "ruleStage": "Proposed Rule"
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.78e982d79aedf413aef605bda19c66fc7c131013.002.1",
-      "sourceId": "nws-wi",
-      "title": "Frost Advisory issued October 16 at 3:19PM CDT until October 17 at 9:00AM CDT by NWS Milwaukee/Sullivan WI",
-      "summary": "Ozaukee; Milwaukee; Racine; Kenosha: * WHAT...Temperatures as low as 30 degrees will result in frost formation. * WHERE...Kenosha, Milwaukee, Ozaukee, and Racine Counties. * WHEN...From 1 AM to 9 AM CDT Saturday. * IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive outdoor plants may be killed if left uncovered.",
-      "observedAt": "2026-10-16T15:19:00-05:00",
-      "retrievedAt": "2026-10-16T21:18:43.225Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2026-10-16T23:30:00-05:00",
-      "severity": "Minor",
-      "geocodes": {
-        "SAME": [
-          "055089",
-          "055079",
-          "055101",
-          "055059"
-        ],
-        "UGC": [
-          "WIZ060",
-          "WIZ066",
-          "WIZ071",
-          "WIZ072"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
   "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2027-01-01T10:22:25.481Z",
+  "collectedAt": "2027-01-01T11:22:26.591Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -122991,7 +123033,7 @@
     },
     {
       "date": "2027-01-01",
-      "asOf": "2027-01-01T10:22:25.864Z",
+      "asOf": "2027-01-01T11:22:26.925Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
