@@ -3,18 +3,18 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2027-01-01T11:22:26.591Z",
-      "hash": "0c34adfafd2c75cc783de2c8ee189aa6cb94542704a05027576e71e73ad81bc4",
-      "etag": "W/\"861d6fa20d23daa6dd4da98e254907cf\"",
+      "fetchedAt": "2027-01-01T12:27:04.736Z",
+      "hash": "7572c97ef4f4f184a31f945c4c6f0d61fad834baa535e465ced73560dbfe89fd",
+      "etag": "W/\"1117217f4dd5f5735683da4095facc59\"",
       "count": 1,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2027-01-01T11:22:26.591Z",
-      "hash": "0fbd59e272a4782c5aac19ef3f2eaf9b484fb19f007283fe795407f159c79f6b",
-      "etag": "W/\"3c455253dcb030b72122d9eaaea2452a\"",
+      "fetchedAt": "2027-01-01T12:27:04.736Z",
+      "hash": "dd215ef5f71311c49c496205a614f6b918aa2aec6e1222e41a4b32c07b738ff0",
+      "etag": "W/\"93b37c535ddc471762537971e44158ce\"",
       "count": 2,
       "changed": true
     },
@@ -554,8 +554,8 @@
     {
       "sourceId": "nws-ilx-outlook",
       "status": "ok",
-      "fetchedAt": "2027-01-01T08:25:07.650Z",
-      "hash": "b35534494c7bff0db510d4f7d84836ba2183e24984d5b3e0346250a89caa499e",
+      "fetchedAt": "2027-01-01T12:27:04.736Z",
+      "hash": "f77c49702e08d22c8ffd28594502b3c87d6cb9263d1fa1f2ad12a417df5c2efb",
       "etag": null,
       "count": 1,
       "changed": true
@@ -644,51 +644,12 @@
   ],
   "candidates": [
     {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.871521e6830b51172c7fdcb814572a254a78de44.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued January 1 at 2:21AM CST by NWS Milwaukee/Sullivan WI",
-      "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee: Pockets of fog have developed along the leading edge of low clouds moving in from central Wisconsin this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through daybreak, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
-      "observedAt": "2027-01-01T02:21:00-06:00",
-      "retrievedAt": "2027-01-01T11:22:26.591Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2027-01-01T06:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055077",
-          "055047",
-          "055039",
-          "055117",
-          "055111",
-          "055021",
-          "055027",
-          "055131",
-          "055089"
-        ],
-        "UGC": [
-          "WIZ046",
-          "WIZ047",
-          "WIZ051",
-          "WIZ052",
-          "WIZ056",
-          "WIZ057",
-          "WIZ058",
-          "WIZ059",
-          "WIZ060"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
-    },
-    {
       "id": "nws-il:urn:oid:2.49.0.1.840.0.4391e37eeef3d4b14f88d1f22d3e11b14b8e9120.001.1",
       "sourceId": "nws-il",
       "title": "Special Weather Statement issued January 1 at 5:16AM CST by NWS Quad Cities IA IL",
       "summary": "Buchanan; Delaware; Dubuque; Benton; Linn; Jones; Jackson; Iowa; Keokuk; Jo Daviess; Stephenson: Patchy fog with with visibilties under 1 mile, will be possible through mid-morning. Motorists should be on the lookout for areas of lower visibility, especially in low lying areas and river valleys. The fog should lift between 9 and 10 AM.",
       "observedAt": "2027-01-01T05:16:00-06:00",
-      "retrievedAt": "2027-01-01T11:22:26.591Z",
+      "retrievedAt": "2027-01-01T12:27:04.736Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -731,7 +692,7 @@
       "title": "Special Weather Statement issued January 1 at 5:09AM CST by NWS La Crosse WI",
       "summary": "Winneshiek; Allamakee; Fayette; Clayton; Houston; La Crosse; Vernon; Crawford; Richland; Grant: Areas of dense fog with near freezing temperatures are impacting travel conditions in parts of southwest Wisconsin and northeast Iowa early this morning. Rapid reductions in visibilities to less than 1 mile are possible as slick spots can form on untreated surfaces and overpasses. Exercise caution if traveling by using low beam headlights, slowing down, and leaving extra distance between vehicles.",
       "observedAt": "2027-01-01T05:09:00-06:00",
-      "retrievedAt": "2027-01-01T11:22:26.591Z",
+      "retrievedAt": "2027-01-01T12:27:04.736Z",
       "evidenceClass": "INFERRED",
       "status": "candidate",
       "category": "Facility / weather",
@@ -767,6 +728,89 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
+      "id": "nws-ilx-outlook:page-change",
+      "sourceId": "nws-ilx-outlook",
+      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
+      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
+      "observedAt": null,
+      "retrievedAt": "2027-01-01T12:27:04.736Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
+      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.68ed4dcdee02467dd93431fc9c7537a66de91e18.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued January 1 at 5:57AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Iowa; Dane; Lafayette; Green; Rock: Pockets of fog have developed along the leading edge of low clouds moving in from the north this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through early morning, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
+      "observedAt": "2027-01-01T05:57:00-06:00",
+      "retrievedAt": "2027-01-01T12:27:04.736Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2027-01-01T09:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055049",
+          "055025",
+          "055065",
+          "055045",
+          "055105"
+        ],
+        "UGC": [
+          "WIZ062",
+          "WIZ063",
+          "WIZ067",
+          "WIZ068",
+          "WIZ069"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.871521e6830b51172c7fdcb814572a254a78de44.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued January 1 at 2:21AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee: Pockets of fog have developed along the leading edge of low clouds moving in from central Wisconsin this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through daybreak, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
+      "observedAt": "2027-01-01T02:21:00-06:00",
+      "retrievedAt": "2027-01-01T11:22:26.591Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2027-01-01T06:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055039",
+          "055117",
+          "055111",
+          "055021",
+          "055027",
+          "055131",
+          "055089"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ051",
+          "WIZ052",
+          "WIZ056",
+          "WIZ057",
+          "WIZ058",
+          "WIZ059",
+          "WIZ060"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -791,19 +835,6 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "scope": "Human and animal products; public notices complement enforcement data"
-    },
-    {
-      "id": "nws-ilx-outlook:page-change",
-      "sourceId": "nws-ilx-outlook",
-      "title": "WWA Summary for Hazardous Weather Outlook Issued by ILX",
-      "summary": "Source content changed. Open the primary source and verify release date, units, scope and materiality before assessment.",
-      "observedAt": null,
-      "retrievedAt": "2027-01-01T08:25:07.650Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
-      "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.7fbaa8c1e6dd104ffb5be046a7c111ba7af3751a.001.1",
@@ -38748,24 +38779,11 @@
       "category": "Food safety / regulatory",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20726/medical-devices-cardiovascular-devices-classification-of-the-infant-pulse-rate-and-oxygen-saturation",
       "ruleStage": "Rule"
-    },
-    {
-      "id": "federal-register:2026-20725",
-      "sourceId": "federal-register",
-      "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Hematopoietic Cell Enrichment Kit",
-      "summary": "The Food and Drug Administration (FDA) is classifying the hematopoietic cell enrichment kit into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the hematopoietic cell enrichment kit. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-      "observedAt": "2026-10-09",
-      "retrievedAt": "2026-10-16T21:18:43.225Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Food safety / regulatory",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/09/2026-20725/medical-devices-immunology-and-microbiology-devices-classification-of-the-hematopoietic-cell",
-      "ruleStage": "Rule"
     }
   ],
-  "attempted": 2,
+  "attempted": 3,
   "remaining": 0,
-  "collectedAt": "2027-01-01T11:22:26.591Z",
+  "collectedAt": "2027-01-01T12:27:04.736Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -123033,7 +123051,7 @@
     },
     {
       "date": "2027-01-01",
-      "asOf": "2027-01-01T11:22:26.925Z",
+      "asOf": "2027-01-01T12:27:05.158Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
