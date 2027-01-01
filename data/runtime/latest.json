@@ -3,19 +3,19 @@
     {
       "sourceId": "nws-il",
       "status": "ok",
-      "fetchedAt": "2027-01-01T08:25:07.650Z",
-      "hash": "5a8d8552dede1c0152b5ccbb54deb325432bc35a3c3d72ea7dd5d2edbad16e95",
-      "etag": "W/\"12d4c399d3a08e86bff383536e1ccd2e\"",
+      "fetchedAt": "2027-01-01T10:22:25.481Z",
+      "hash": "826a40e759a43b1ce2ff0eceee03525a03233be86543fa7a36da3c2f70837916",
+      "etag": "W/\"15d590491a64e8d64f4cfc1feb94cd65\"",
       "count": 0,
       "changed": true
     },
     {
       "sourceId": "nws-wi",
       "status": "ok",
-      "fetchedAt": "2027-01-01T08:25:07.650Z",
-      "hash": "3ed94ff4dfb1c3ac1459b05fedff6098b34e32f646231bbd55da739653de7cd7",
-      "etag": "W/\"6d65a0952eeb1e79a8834c4e55fd37ec\"",
-      "count": 3,
+      "fetchedAt": "2027-01-01T10:22:25.481Z",
+      "hash": "ca436c9ec7a5a9e38832ba31efae2bb7fb068567ca7ab506067db2bb0cce48ed",
+      "etag": "W/\"b156d659cb356fbb021dbadb25840dbf\"",
+      "count": 1,
       "changed": true
     },
     {
@@ -644,6 +644,45 @@
   ],
   "candidates": [
     {
+      "id": "nws-wi:urn:oid:2.49.0.1.840.0.871521e6830b51172c7fdcb814572a254a78de44.001.1",
+      "sourceId": "nws-wi",
+      "title": "Special Weather Statement issued January 1 at 2:21AM CST by NWS Milwaukee/Sullivan WI",
+      "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee: Pockets of fog have developed along the leading edge of low clouds moving in from central Wisconsin this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through daybreak, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
+      "observedAt": "2027-01-01T02:21:00-06:00",
+      "retrievedAt": "2027-01-01T10:22:25.481Z",
+      "evidenceClass": "INFERRED",
+      "status": "candidate",
+      "category": "Facility / weather",
+      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
+      "expiresAt": "2027-01-01T06:00:00-06:00",
+      "severity": "Moderate",
+      "geocodes": {
+        "SAME": [
+          "055077",
+          "055047",
+          "055039",
+          "055117",
+          "055111",
+          "055021",
+          "055027",
+          "055131",
+          "055089"
+        ],
+        "UGC": [
+          "WIZ046",
+          "WIZ047",
+          "WIZ051",
+          "WIZ052",
+          "WIZ056",
+          "WIZ057",
+          "WIZ058",
+          "WIZ059",
+          "WIZ060"
+        ]
+      },
+      "scope": "Regional alert. County and timing match required before facility attribution."
+    },
+    {
       "id": "miso:page-change",
       "sourceId": "miso",
       "title": "MISO |Midcontinent Independent System Operator",
@@ -681,45 +720,6 @@
       "category": "Facility / weather",
       "sourceUrl": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=ILX&wwa=hazardous+weather+outlook",
       "scope": "Match Illinois McLean, Woodford and Tazewell zones; outlooks supplement active alerts and are not warnings."
-    },
-    {
-      "id": "nws-wi:urn:oid:2.49.0.1.840.0.871521e6830b51172c7fdcb814572a254a78de44.001.1",
-      "sourceId": "nws-wi",
-      "title": "Special Weather Statement issued January 1 at 2:21AM CST by NWS Milwaukee/Sullivan WI",
-      "summary": "Marquette; Green Lake; Fond Du Lac; Sheboygan; Sauk; Columbia; Dodge; Washington; Ozaukee: Pockets of fog have developed along the leading edge of low clouds moving in from central Wisconsin this morning. While localized, visibilities below 1 mile have been observed within areas of patchy fog. Patchy fog could linger through daybreak, leading to additional areas of reduced visibilities. Within pockets of fog, isolated slick spots will be possible on untreated surfaces. Slow down, use low beam headlights, and allow for extra following distance if encountering fog on the roads.",
-      "observedAt": "2027-01-01T02:21:00-06:00",
-      "retrievedAt": "2027-01-01T08:25:07.650Z",
-      "evidenceClass": "INFERRED",
-      "status": "candidate",
-      "category": "Facility / weather",
-      "sourceUrl": "https://api.weather.gov/alerts/active?area=WI",
-      "expiresAt": "2027-01-01T06:00:00-06:00",
-      "severity": "Moderate",
-      "geocodes": {
-        "SAME": [
-          "055077",
-          "055047",
-          "055039",
-          "055117",
-          "055111",
-          "055021",
-          "055027",
-          "055131",
-          "055089"
-        ],
-        "UGC": [
-          "WIZ046",
-          "WIZ047",
-          "WIZ051",
-          "WIZ052",
-          "WIZ056",
-          "WIZ057",
-          "WIZ058",
-          "WIZ059",
-          "WIZ060"
-        ]
-      },
-      "scope": "Regional alert. County and timing match required before facility attribution."
     },
     {
       "id": "nws-wi:urn:oid:2.49.0.1.840.0.7fbaa8c1e6dd104ffb5be046a7c111ba7af3751a.001.1",
@@ -38721,9 +38721,9 @@
       "scope": "Regional alert. County and timing match required before facility attribution."
     }
   ],
-  "attempted": 10,
+  "attempted": 2,
   "remaining": 0,
-  "collectedAt": "2027-01-01T09:23:55.926Z",
+  "collectedAt": "2027-01-01T10:22:25.481Z",
   "history": [
     {
       "date": "2026-09-17",
@@ -122991,7 +122991,7 @@
     },
     {
       "date": "2027-01-01",
-      "asOf": "2027-01-01T09:24:07.018Z",
+      "asOf": "2027-01-01T10:22:25.864Z",
       "modelVersion": "1.0.0",
       "indicators": [
         {
